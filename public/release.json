@@ -1,1 +1,1 @@
-{"version":"2026.11.29.1","features":["resident-occupancy","stay-billing","active-stays","independent-build"]}
+{"version": "2026.11.29.2", "features": ["resident-occupancy", "stay-billing", "active-stays", "independent-build", "actual-stay-refund"]}

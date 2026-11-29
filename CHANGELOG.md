@@ -1,3 +1,9 @@
+## 2026.11.29.2
+
+- Completed stay charges use actual recorded check-in/out dates in the hotel time zone, including early and late departure. Same-day stays have zero overnight nights.
+- Show balance due and refund due separately, including a settlement preview before checkout. A displayed refund is not a money transfer.
+- Preserve booked dates and payment audit history; no database migration required. Existing completed stays recalculate from their recorded timestamps.
+
 # 2026.11.29.1
 
 - Manager overview counts occupied rooms and checked-in people, independent of login accounts.

@@ -30,6 +30,7 @@ import { moduleEnabled } from "@/lib/business";
 import { marketRules, parseMoneyInput, moneyInputValue, formatBaseMoney } from "@/lib/market";
 import { financeCsv } from "@/lib/finance-csv";
 import { toast } from "sonner";
+import { stayBill } from "@/lib/stay-billing";
 import { matchesStayStatus } from "@/lib/occupancy";
 
 const input =
@@ -59,7 +60,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
       action: string;
       data: Record<string, unknown>;
       title: string;
-      body: string;
+      body: ReactNode;
     } | null>(null);
   const running = useRef(false),
     requestIds = useRef(new Map<string, string>()),
@@ -252,7 +253,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
       void run(action,{...payload,nightly_rate:parseMoneyInput(String(rateInput ?? ""),db.market),paid_amount:parseMoneyInput(String(paidInput ?? "0"),db.market)});
     } catch(e) { toast.error(errorText(e)); }
   }
-  function ask(action: string, payload: Record<string, unknown>, title: string, body: string) {
+  function ask(action: string, payload: Record<string, unknown>, title: string, body: ReactNode) {
     setConfirm({ action, data: payload, title, body });
     setDialog("confirm");
   }
@@ -373,15 +374,14 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
   const dateList = Array.from({ length: days }, (_, i) => addDays(from, i));
   const activeStay = (selected && data?.stays.find((s) => s.id === selected.id)) || selected;
   const amount = (value:number) => formatBaseMoney(value,lang,db.market);
-  function billSummary(rate:number|null|undefined,paid:number,arrival:string,departure:string) {
-    const nights=stayNights(arrival,departure);
-    const total=rate == null || !Number.isFinite(nights) || nights<1 ? null : rate*nights;
-    const balance=total == null ? null : total-paid;
+  function billSummary(stay: Pick<Stay,"arrival"|"departure"> & Partial<Stay>) {
+    const {nights,total,paid,due,refund,actual}=stayBill(stay,db.market);
     return <dl className="grid grid-cols-2 gap-3 rounded-xl border border-border p-3 text-sm">
-      <dt>{l("تعداد شب (طبق تاریخ رزرو)","Gece sayısı (rezervasyon tarihleri)","Nights (booked dates)")}</dt><dd>{Number.isFinite(nights)&&nights>0?num(nights):"—"}</dd>
+      <dt>{actual?l("شب‌های واقعی اقامت","Gerçek konaklama geceleri","Actual nights stayed"):l("شب‌های اقامت (برآورد تا خروج)","Tahmini konaklama geceleri","Estimated nights until checkout")}</dt><dd>{Number.isFinite(nights)?num(nights):"—"}</dd>
       <dt>{l("هزینه کل اقامت","Toplam konaklama ücreti","Total accommodation")}</dt><dd>{total==null?l("نرخ ثبت نشده","Fiyat girilmedi","Rate not set"):amount(total)}</dd>
       <dt>{l("مجموع پرداختی مشتری","Toplam ödenen","Total paid")}</dt><dd>{amount(paid)}</dd>
-      <dt>{balance!=null&&balance<0?l("بستانکاری مشتری","Misafir alacağı","Guest credit"):l("باقی‌مانده پرداخت","Kalan ödeme","Balance due")}</dt><dd className="font-bold">{balance==null?"—":amount(Math.abs(balance))}</dd>
+      <dt>{l("باقی‌مانده پرداخت","Kalan ödeme","Balance due")}</dt><dd className="font-bold">{due==null?"—":amount(due)}</dd>
+      <dt>{l("مبلغ قابل برگشت به مسافر","Misafire iade edilecek tutar","Refund due to guest")}</dt><dd className="font-bold text-primary">{refund==null?"—":amount(refund)}</dd>
     </dl>;
   }
   const billingFields = () => {
@@ -391,7 +391,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
     return <>
       {field(l("قیمت هر شب","Gecelik ücret","Nightly rate")+` (${market.currency})`,"rateInput","text",{required:true,inputMode:"decimal",maxLength:16})}
       {field(l("مجموع پرداختی مشتری","Toplam ödenen","Total paid")+` (${market.currency})`,"paidInput","text",{required:true,inputMode:"decimal",maxLength:16})}
-      <div className="col-span-2">{billSummary(rate,paid,String(draft["arrival"]),String(draft["departure"]))}</div>
+      <div className="col-span-2">{billSummary({...draft,arrival:String(draft["arrival"]),departure:String(draft["departure"]),nightly_rate:rate,paid_amount:paid} as Partial<Stay> & Pick<Stay,"arrival"|"departure">)}</div>
     </>;
   };
   return (
@@ -1092,13 +1092,13 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                   ? confirm?.title
                   : l("جزئیات اقامت","Konaklama ayrıntıları","Stay details")}
           </DialogTitle>
-          <DialogDescription>
+          <DialogDescription asChild><div>
             {dialog === "confirm"
               ? confirm?.body
               : dialog === "room"
                 ? l("شماره اتاق باید یکتا باشد؛ سوابق با غیرفعال‌کردن حفظ می‌شوند.","Oda numarası benzersiz olmalıdır; devre dışı bırakmak geçmişi silmez.","Each room needs a unique number. Deactivating a room preserves its history.")
                 : l("ورود، خروج و جابه‌جایی با ثبت سابقه انجام می‌شود.","Giriş, çıkış ve oda değişiklikleri geçmişe kaydedilir.","Check-ins, checkouts and room changes appear in the history.")}
-          </DialogDescription>
+          </div></DialogDescription>
           {dialog === "room" && (
             <form
               className="grid grid-cols-2 gap-4"
@@ -1213,7 +1213,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                 {manage && activeStay.status==="checked_in" && <ManualAccess key={activeStay.id} stay={activeStay.id}/>}
                 {activeStay.note && <p className="mt-2 text-sm">{activeStay.note}</p>}
               </div>
-              {billSummary(activeStay.nightly_rate,activeStay.paid_amount??0,activeStay.arrival,activeStay.departure)}
+              {billSummary(activeStay)}
               {manage && <Button variant="outline" onClick={()=>billingForm(activeStay)}>{l("ویرایش نرخ و پرداختی","Ücret ve ödemeyi düzenle","Edit rate and payment")}</Button>}
               <div className="flex flex-wrap gap-2">
                 {activeStay.status === "reserved" && (
@@ -1260,7 +1260,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                         "check_out",
                         { id: activeStay.id, version: activeStay.version },
                         l("ثبت خروج مهمان","Misafir çıkışını kaydet","Confirm guest checkout"),
-                        l("تسویه صندوق را جدا بررسی کنید. پس از خروج، اتاق نیازمند نظافت می‌شود.","Kasa hesabını ayrıca kontrol edin. Çıkıştan sonra oda temizlik bekler.","Review the guest balance separately. Checkout adds the room to the cleaning queue."),
+                        <div className="space-y-3">{billSummary({...activeStay,status:"checked_out",checked_out_at:new Date().toISOString()})}<p>{l("مبلغ برگشتی را جدا تسویه کنید؛ ثبت خروج به معنی پرداخت وجه نیست.","İadeyi ayrıca yapın; çıkış kaydı para iadesi yapmaz.","Settle any refund separately; checkout does not transfer money.")}</p></div>,
                       )
                     }
                   >
