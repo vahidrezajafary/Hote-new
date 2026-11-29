@@ -1,0 +1,1769 @@
+[
+  {
+    "id": "fr-01-01",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "اسکارگو بورگونی",
+    "nativeName": "Escargots de Bourgogne",
+    "nativeLanguage": "fr",
+    "price": 480000,
+    "desc": "حلزون خوراکی تنوری با کره سیر و جعفری؛ یک بشقاب پیش‌غذا.",
+    "contents": "حلزون خوراکی، کره، سیر، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "fr-01-02",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تخم‌مرغ مایونز فرانسوی",
+    "nativeName": "Œufs mayonnaise",
+    "nativeLanguage": "fr",
+    "price": 180000,
+    "desc": "تخم‌مرغ آب‌پز با مایونز و خردل، سرو سرد.",
+    "contents": "تخم‌مرغ، روغن، خردل، سرکه",
+    "cat": "food"
+  },
+  {
+    "id": "fr-01-03",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تره‌فرنگی وینگرت",
+    "nativeName": "Poireaux vinaigrette",
+    "nativeLanguage": "fr",
+    "price": 210000,
+    "desc": "تره‌فرنگی پخته با چاشنی سرکه و خردل.",
+    "contents": "تره‌فرنگی، سرکه، خردل، روغن زیتون، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "fr-01-04",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ریّت خوک",
+    "nativeName": "Rillettes de porc",
+    "nativeLanguage": "fr",
+    "price": 320000,
+    "desc": "گوشت خوک آرام‌پز و رشته‌شده، سرد با نان و خیارشور.",
+    "contents": "گوشت و چربی خوک، نان گندم، خیارشور",
+    "cat": "food"
+  },
+  {
+    "id": "fr-01-05",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پاته روستایی فرانسوی",
+    "nativeName": "Pâté de campagne",
+    "nativeLanguage": "fr",
+    "price": 340000,
+    "desc": "پاته تنوری و سرد گوشت و جگر خوک؛ نمونه حاوی کنیاک است.",
+    "contents": "گوشت و جگر خوک، تخم‌مرغ، پیاز، کنیاک، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "fr-01-06",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "فوآگرا با نان تست",
+    "nativeName": "Foie gras sur toast",
+    "nativeLanguage": "fr",
+    "price": 690000,
+    "desc": "برش جگر چرب اردک روی نان تست؛ نمونه با شراب شیرین تهیه می‌شود.",
+    "contents": "جگر چرب اردک، نان گندم، شراب شیرین، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-01-07",
+    "groups": [
+      "پیش‌غذاهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "گوژر پنیری",
+    "nativeName": "Gougères",
+    "nativeLanguage": "fr",
+    "price": 230000,
+    "desc": "لقمه‌های خمیر شو پخته با پنیر؛ پیش‌غذای گرم.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، شیر، پنیر گرویر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-02-01",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سوپ پیاز فرانسوی",
+    "nativeName": "Soupe à l'oignon gratinée",
+    "nativeLanguage": "fr",
+    "price": 290000,
+    "desc": "سوپ پیاز کاراملی با نان و پنیر گراتینه؛ نمونه حاوی شراب سفید است.",
+    "contents": "پیاز، عصاره گاو، کره، نان گندم، گرویر، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "fr-02-02",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ویشیسواز",
+    "nativeName": "Vichyssoise",
+    "nativeLanguage": "fr",
+    "price": 250000,
+    "desc": "سوپ نرم سیب‌زمینی و تره‌فرنگی با خامه، سرو سرد.",
+    "contents": "سیب‌زمینی، تره‌فرنگی، کره، خامه، عصاره سبزیجات",
+    "cat": "food"
+  },
+  {
+    "id": "fr-02-03",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سوپ پیستو پرووانس",
+    "nativeName": "Soupe au pistou",
+    "nativeLanguage": "fr",
+    "price": 260000,
+    "desc": "سوپ سبزیجات و لوبیا با پاستا و سس ریحان و سیر.",
+    "contents": "لوبیا، کدو، گوجه، پاستای گندم، ریحان، سیر، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "fr-02-04",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "بیسک لابستر",
+    "nativeName": "Bisque de homard",
+    "nativeLanguage": "fr",
+    "price": 490000,
+    "desc": "سوپ غلیظ لابستر با خامه؛ دستور نمونه حاوی کنیاک است.",
+    "contents": "لابستر، خامه، گوجه، هویج، کرفس، پیاز، کنیاک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-02-05",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ولوتۀ شاه‌بلوط",
+    "nativeName": "Velouté de châtaignes",
+    "nativeLanguage": "fr",
+    "price": 280000,
+    "desc": "سوپ نرم شاه‌بلوط با خامه؛ یک کاسه.",
+    "contents": "شاه‌بلوط، پیاز، خامه، کره، عصاره سبزیجات",
+    "cat": "food"
+  },
+  {
+    "id": "fr-03-01",
+    "groups": [
+      "سالادهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سالاد نیسوآز",
+    "nativeName": "Salade niçoise",
+    "nativeLanguage": "fr",
+    "price": 360000,
+    "desc": "سالاد گوجه و تن و تخم‌مرغ با زیتون و آنچوی؛ ترکیب نمونه.",
+    "contents": "گوجه، تن ماهی، تخم‌مرغ، زیتون، آنچوی، لوبیای سبز، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "fr-03-02",
+    "groups": [
+      "سالادهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سالاد لیونی",
+    "nativeName": "Salade lyonnaise",
+    "nativeLanguage": "fr",
+    "price": 330000,
+    "desc": "سالاد برگ فریزه با تخم‌مرغ پوچ و لاردون خوک.",
+    "contents": "فریزه، تخم‌مرغ، لاردون خوک، نان گندم، خردل، سرکه",
+    "cat": "food"
+  },
+  {
+    "id": "fr-03-03",
+    "groups": [
+      "سالادهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سالاد پنیر بز گرم",
+    "nativeName": "Salade de chèvre chaud",
+    "nativeLanguage": "fr",
+    "price": 340000,
+    "desc": "سالاد برگ سبز با پنیر بز گرم روی نان تست و گردو.",
+    "contents": "برگ سبز، پنیر بز، نان گندم، گردو، عسل، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "fr-03-04",
+    "groups": [
+      "سالادهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سالاد اندیو و روکفور",
+    "nativeName": "Salade d'endives au roquefort",
+    "nativeLanguage": "fr",
+    "price": 320000,
+    "desc": "سالاد اندیو با پنیر روکفور، گردو و سیب.",
+    "contents": "اندیو، روکفور، گردو، سیب، سرکه، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "fr-03-05",
+    "groups": [
+      "سالادهای فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "هویج رنده‌شده فرانسوی",
+    "nativeName": "Carottes râpées",
+    "nativeLanguage": "fr",
+    "price": 160000,
+    "desc": "سالاد هویج رنده‌شده با لیمو و خردل.",
+    "contents": "هویج، لیمو، خردل، جعفری، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-01",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کیش لورن",
+    "nativeName": "Quiche lorraine",
+    "nativeLanguage": "fr",
+    "price": 320000,
+    "desc": "تارت نمکی تخم‌مرغ و خامه با لاردون خوک؛ یک برش.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، خامه، لاردون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-02",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کیش تره‌فرنگی",
+    "nativeName": "Quiche aux poireaux",
+    "nativeLanguage": "fr",
+    "price": 290000,
+    "desc": "تارت نمکی تره‌فرنگی با کرم تخم‌مرغ و خامه.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، خامه، تره‌فرنگی",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-03",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کروک موسیو",
+    "nativeName": "Croque-monsieur",
+    "nativeLanguage": "fr",
+    "price": 330000,
+    "desc": "ساندویچ تنوری ژامبون خوک و پنیر با بشامل.",
+    "contents": "نان گندم، ژامبون خوک، پنیر، شیر، آرد، کره",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-04",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کروک مادام",
+    "nativeName": "Croque-madame",
+    "nativeLanguage": "fr",
+    "price": 360000,
+    "desc": "کروک موسیو با تخم‌مرغ روی ساندویچ؛ حاوی ژامبون خوک.",
+    "contents": "نان گندم، ژامبون خوک، پنیر، شیر، آرد، کره، تخم‌مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-05",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ژامبون بور",
+    "nativeName": "Jambon-beurre",
+    "nativeLanguage": "fr",
+    "price": 280000,
+    "desc": "باگت با کره و ژامبون پخته خوک.",
+    "contents": "باگت گندم، کره، ژامبون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-06",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پیسالادیر",
+    "nativeName": "Pissaladière",
+    "nativeLanguage": "fr",
+    "price": 290000,
+    "desc": "نان تخت پیاز کاراملی با زیتون و آنچوی؛ یک برش.",
+    "contents": "آرد گندم، پیاز، آنچوی، زیتون، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "fr-04-07",
+    "groups": [
+      "کیش، تارت و ساندویچ فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "فلامکوش",
+    "nativeName": "Flammekueche",
+    "nativeLanguage": "fr",
+    "price": 390000,
+    "desc": "خمیر نازک تنوری با خامه، پیاز و لاردون خوک.",
+    "contents": "آرد گندم، خامه، پنیر فرماژ بلان، پیاز، لاردون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-01",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "بوف بورگینیون",
+    "nativeName": "Bœuf bourguignon",
+    "nativeLanguage": "fr",
+    "price": 650000,
+    "desc": "خوراک آرام‌پز گاو با قارچ؛ نمونه حاوی شراب قرمز و لاردون خوک است.",
+    "contents": "گوشت گاو، شراب قرمز، لاردون خوک، قارچ، پیاز، هویج، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-02",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "بلانکت گوساله",
+    "nativeName": "Blanquette de veau",
+    "nativeLanguage": "fr",
+    "price": 620000,
+    "desc": "خوراک گوساله با سس سفید و قارچ؛ یک پرس.",
+    "contents": "گوساله، قارچ، هویج، پیاز، کرفس، کره، آرد گندم، خامه، زرده تخم‌مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-03",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پوتوفو",
+    "nativeName": "Pot-au-feu",
+    "nativeLanguage": "fr",
+    "price": 580000,
+    "desc": "گوشت گاو آرام‌پز با سبزیجات ریشه‌ای و عصاره روشن.",
+    "contents": "گوشت گاو، هویج، شلغم، تره‌فرنگی، کرفس، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-04",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "استیک فریت فرانسوی",
+    "nativeName": "Steak frites",
+    "nativeLanguage": "fr",
+    "price": 690000,
+    "desc": "استیک گاو با سیب‌زمینی سرخ‌شده؛ کره معطر در نمونه.",
+    "contents": "استیک گاو، سیب‌زمینی، کره، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-05",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "استیک فلفلی فرانسوی",
+    "nativeName": "Steak au poivre",
+    "nativeLanguage": "fr",
+    "price": 740000,
+    "desc": "استیک با سس خامه و فلفل؛ نمونه حاوی کنیاک است.",
+    "contents": "گوشت گاو، فلفل سیاه، خامه، کره، کنیاک، عصاره گاو",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-06",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "هاشی پارمانتیه",
+    "nativeName": "Hachis parmentier",
+    "nativeLanguage": "fr",
+    "price": 460000,
+    "desc": "لایه گوشت گاو و پوره سیب‌زمینی گراتینه.",
+    "contents": "گوشت گاو، پیاز، سیب‌زمینی، شیر، کره، پنیر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-07",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کاسوله",
+    "nativeName": "Cassoulet",
+    "nativeLanguage": "fr",
+    "price": 590000,
+    "desc": "خوراک لوبیای سفید با اردک و سوسیس خوک در دستور نمونه.",
+    "contents": "لوبیای سفید، اردک، سوسیس خوک، شکم خوک، گوجه، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-08",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "شوکرُوت گارنی",
+    "nativeName": "Choucroute garnie",
+    "nativeLanguage": "fr",
+    "price": 590000,
+    "desc": "کلم ترش پخته با فرآورده‌های خوک؛ نمونه با شراب سفید.",
+    "contents": "کلم ترش، سوسیس خوک، شکم خوک، سیب‌زمینی، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "fr-05-09",
+    "groups": [
+      "گوشت و خوراک‌های فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ناوارن بره",
+    "nativeName": "Navarin d'agneau",
+    "nativeLanguage": "fr",
+    "price": 650000,
+    "desc": "خوراک بره با سبزیجات بهاری و سس گوجه.",
+    "contents": "گوشت بره، هویج، شلغم، نخودفرنگی، گوجه، پیاز، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "fr-06-01",
+    "groups": [
+      "مرغ و اردک فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کوک او ون",
+    "nativeName": "Coq au vin",
+    "nativeLanguage": "fr",
+    "price": 550000,
+    "desc": "مرغ آرام‌پز در شراب قرمز با قارچ و لاردون خوک.",
+    "contents": "مرغ، شراب قرمز، قارچ، لاردون خوک، پیاز، کره، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "fr-06-02",
+    "groups": [
+      "مرغ و اردک فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "مرغ باسکی",
+    "nativeName": "Poulet basquaise",
+    "nativeLanguage": "fr",
+    "price": 490000,
+    "desc": "مرغ در سس گوجه و فلفل؛ نمونه با شراب سفید.",
+    "contents": "مرغ، گوجه، فلفل، پیاز، سیر، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "fr-06-03",
+    "groups": [
+      "مرغ و اردک فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "مرغ رُست فرانسوی",
+    "nativeName": "Poulet rôti",
+    "nativeLanguage": "fr",
+    "price": 480000,
+    "desc": "مرغ برشته با سیب‌زمینی و سبزی معطر؛ یک پرس.",
+    "contents": "مرغ، سیب‌زمینی، کره، سیر، آویشن",
+    "cat": "food"
+  },
+  {
+    "id": "fr-06-04",
+    "groups": [
+      "مرغ و اردک فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کانفی اردک",
+    "nativeName": "Confit de canard",
+    "nativeLanguage": "fr",
+    "price": 690000,
+    "desc": "ران اردک آرام‌پز در چربی اردک، سپس برشته‌شده.",
+    "contents": "ران اردک، چربی اردک، سیر، آویشن، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "fr-06-05",
+    "groups": [
+      "مرغ و اردک فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سینه اردک با عسل",
+    "nativeName": "Magret de canard au miel",
+    "nativeLanguage": "fr",
+    "price": 720000,
+    "desc": "سینه اردک با سس عسل و سرکه بالزامیک.",
+    "contents": "سینه اردک، عسل، سرکه بالزامیک، عصاره اردک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-06-06",
+    "groups": [
+      "مرغ و اردک فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "اردک با پرتقال",
+    "nativeName": "Canard à l'orange",
+    "nativeLanguage": "fr",
+    "price": 750000,
+    "desc": "اردک با سس پرتقال؛ نمونه حاوی لیکور پرتقال است.",
+    "contents": "اردک، پرتقال، شکر، سرکه، عصاره اردک، لیکور پرتقال",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-01",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "بویابس مارسی",
+    "nativeName": "Bouillabaisse",
+    "nativeLanguage": "fr",
+    "price": 850000,
+    "desc": "خوراک ماهی‌های دریایی با زعفران، همراه نان و سس رویّ نمونه.",
+    "contents": "ماهی دریایی، عصاره ماهی، رازیانه، گوجه، زعفران، نان گندم؛ سس سیر و تخم‌مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-02",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سول مونیر",
+    "nativeName": "Sole meunière",
+    "nativeLanguage": "fr",
+    "price": 790000,
+    "desc": "ماهی سول با کره قهوه‌ای و لیمو و جعفری.",
+    "contents": "ماهی سول، آرد گندم، کره، لیمو، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-03",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "صدف مارینیر فرانسوی",
+    "nativeName": "Moules marinières",
+    "nativeLanguage": "fr",
+    "price": 490000,
+    "desc": "صدف در سس موسیر و شراب سفید با جعفری.",
+    "contents": "صدف، شراب سفید، موسیر، کره، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-04",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "صدف با سیب‌زمینی فرانسوی",
+    "nativeName": "Moules-frites",
+    "nativeLanguage": "fr",
+    "price": 550000,
+    "desc": "صدف مارینیر همراه سیب‌زمینی سرخ‌شده؛ نمونه حاوی شراب سفید است.",
+    "contents": "صدف، شراب سفید، موسیر، کره، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-05",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سالمون در کاغذ",
+    "nativeName": "Saumon en papillote",
+    "nativeLanguage": "fr",
+    "price": 630000,
+    "desc": "سالمون پخته در پاکت کاغذ با سبزیجات و لیمو.",
+    "contents": "سالمون، کدو، هویج، لیمو، شوید، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-06",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "اسکالوپ تفت‌داده فرانسوی",
+    "nativeName": "Noix de Saint-Jacques poêlées",
+    "nativeLanguage": "fr",
+    "price": 720000,
+    "desc": "گوشت صدف اسکالوپ با کره و پوره گل‌کلم.",
+    "contents": "اسکالوپ، کره، گل‌کلم، خامه، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "fr-07-07",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "لابستر ترمیدور",
+    "nativeName": "Homard Thermidor",
+    "nativeLanguage": "fr",
+    "price": 1100000,
+    "desc": "لابستر تنوری با سس خامه و پنیر؛ نمونه حاوی کنیاک است.",
+    "contents": "لابستر، خامه، خردل، پنیر گرویر، کره، کنیاک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-08-01",
+    "groups": [
+      "سبزیجات و مخلفات فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "راتاتویی",
+    "nativeName": "Ratatouille",
+    "nativeLanguage": "fr",
+    "price": 290000,
+    "desc": "خوراک بادمجان و کدو و فلفل با گوجه و سبزی معطر.",
+    "contents": "بادمجان، کدو، فلفل، گوجه، پیاز، سیر، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "fr-08-02",
+    "groups": [
+      "سبزیجات و مخلفات فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "گراتن دوفینوا",
+    "nativeName": "Gratin dauphinois",
+    "nativeLanguage": "fr",
+    "price": 280000,
+    "desc": "سیب‌زمینی ورقه‌ای پخته در خامه و شیر؛ نمونه بدون پنیر.",
+    "contents": "سیب‌زمینی، خامه، شیر، سیر، کره، جوز هندی",
+    "cat": "food"
+  },
+  {
+    "id": "fr-08-03",
+    "groups": [
+      "سبزیجات و مخلفات فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "الیگو",
+    "nativeName": "Aligot",
+    "nativeLanguage": "fr",
+    "price": 320000,
+    "desc": "پوره سیب‌زمینی کش‌دار با پنیر توم تازه.",
+    "contents": "سیب‌زمینی، پنیر توم تازه، خامه، کره، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-08-04",
+    "groups": [
+      "سبزیجات و مخلفات فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "لوبیاسبز بادامی",
+    "nativeName": "Haricots verts amandine",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "لوبیاسبز با کره و بادام ورقه‌شده.",
+    "contents": "لوبیاسبز، بادام، کره، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "fr-08-05",
+    "groups": [
+      "سبزیجات و مخلفات فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پوره موسلین",
+    "nativeName": "Purée mousseline",
+    "nativeLanguage": "fr",
+    "price": 210000,
+    "desc": "پوره نرم سیب‌زمینی با کره و شیر.",
+    "contents": "سیب‌زمینی، کره، شیر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-08-06",
+    "groups": [
+      "سبزیجات و مخلفات فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تیان پرووانسی",
+    "nativeName": "Tian provençal",
+    "nativeLanguage": "fr",
+    "price": 270000,
+    "desc": "سبزیجات ورقه‌ای تنوری با روغن زیتون و آویشن.",
+    "contents": "گوجه، کدو، بادمجان، سیر، روغن زیتون، آویشن",
+    "cat": "food"
+  },
+  {
+    "id": "fr-09-01",
+    "groups": [
+      "پنیر و غذاهای پنیری فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "بشقاب پنیر فرانسوی",
+    "nativeName": "Plateau de fromages",
+    "nativeLanguage": "fr",
+    "price": 440000,
+    "desc": "مجموعه پنیر فرانسوی با گردو و نان؛ اندازه نمونه مناسب اشتراک.",
+    "contents": "بری، کاممبر، کُنتِه، روکفور، گردو، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "fr-09-02",
+    "groups": [
+      "پنیر و غذاهای پنیری فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کاممبر تنوری",
+    "nativeName": "Camembert rôti",
+    "nativeLanguage": "fr",
+    "price": 380000,
+    "desc": "کاممبر گرم تنوری همراه نان و عسل.",
+    "contents": "کاممبر، نان گندم، عسل، آویشن",
+    "cat": "food"
+  },
+  {
+    "id": "fr-09-03",
+    "groups": [
+      "پنیر و غذاهای پنیری فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تارتیفلت",
+    "nativeName": "Tartiflette",
+    "nativeLanguage": "fr",
+    "price": 460000,
+    "desc": "گراتن سیب‌زمینی و پنیر روبلوشون با لاردون خوک و شراب سفید.",
+    "contents": "سیب‌زمینی، روبلوشون، لاردون خوک، پیاز، خامه، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "fr-09-04",
+    "groups": [
+      "پنیر و غذاهای پنیری فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "فوندو ساوویارد",
+    "nativeName": "Fondue savoyarde",
+    "nativeLanguage": "fr",
+    "price": 520000,
+    "desc": "پنیرهای ذوب‌شده با شراب سفید و تکه‌های نان؛ سهم یک نفر.",
+    "contents": "کُنتِه، بوفور، امنتال، شراب سفید، سیر، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "fr-09-05",
+    "groups": [
+      "پنیر و غذاهای پنیری فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "راکلت فرانسوی",
+    "nativeName": "Raclette",
+    "nativeLanguage": "fr",
+    "price": 490000,
+    "desc": "پنیر ذوب‌شده با سیب‌زمینی و خیارشور؛ نمونه همراه ژامبون خوک.",
+    "contents": "پنیر راکلت، سیب‌زمینی، خیارشور، ژامبون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "fr-10-01",
+    "groups": [
+      "کرپ و گالت فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "گالت کامل برتانی",
+    "nativeName": "Galette complète",
+    "nativeLanguage": "fr",
+    "price": 330000,
+    "desc": "گالت گندم سیاه با ژامبون خوک، پنیر و تخم‌مرغ.",
+    "contents": "آرد گندم سیاه، آب، تخم‌مرغ، ژامبون خوک، پنیر، کره",
+    "cat": "food"
+  },
+  {
+    "id": "fr-10-02",
+    "groups": [
+      "کرپ و گالت فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "گالت قارچ و پنیر",
+    "nativeName": "Galette champignons fromage",
+    "nativeLanguage": "fr",
+    "price": 310000,
+    "desc": "گالت گندم سیاه با قارچ تفت‌خورده و پنیر.",
+    "contents": "آرد گندم سیاه، آب، قارچ، پنیر، کره",
+    "cat": "food"
+  },
+  {
+    "id": "fr-10-03",
+    "groups": [
+      "کرپ و گالت فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کرپ کره و شکر",
+    "nativeName": "Crêpe beurre sucre",
+    "nativeLanguage": "fr",
+    "price": 170000,
+    "desc": "کرپ نازک با کره و شکر؛ یک سهم.",
+    "contents": "آرد گندم، تخم‌مرغ، شیر، کره، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-10-04",
+    "groups": [
+      "کرپ و گالت فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کرپ سوزت",
+    "nativeName": "Crêpes Suzette",
+    "nativeLanguage": "fr",
+    "price": 260000,
+    "desc": "کرپ در سس کره و پرتقال؛ نمونه حاوی لیکور پرتقال است.",
+    "contents": "آرد گندم، تخم‌مرغ، شیر، کره، شکر، پرتقال، لیکور پرتقال",
+    "cat": "food"
+  },
+  {
+    "id": "fr-10-05",
+    "groups": [
+      "کرپ و گالت فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کرپ شکلات و موز",
+    "nativeName": "Crêpe chocolat banane",
+    "nativeLanguage": "fr",
+    "price": 230000,
+    "desc": "کرپ با موز و سس شکلات.",
+    "contents": "آرد گندم، تخم‌مرغ، شیر، کره، شکلات، موز",
+    "cat": "food"
+  },
+  {
+    "id": "fr-10-06",
+    "groups": [
+      "کرپ و گالت فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کرپ کارامل کره شور",
+    "nativeName": "Crêpe caramel au beurre salé",
+    "nativeLanguage": "fr",
+    "price": 220000,
+    "desc": "کرپ با کارامل خامه‌ای و کره شور.",
+    "contents": "آرد گندم، تخم‌مرغ، شیر، کره شور، خامه، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-11-01",
+    "groups": [
+      "صبحانه و نان فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "صبحانه کروسان و مربا",
+    "nativeName": "Petit déjeuner croissant confiture",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "کروسان کره‌ای با مربا، کره و نوشیدنی جداگانه.",
+    "contents": "آرد گندم، مخمر، کره، شیر، شکر، تخم‌مرغ رومال، مربا",
+    "cat": "food"
+  },
+  {
+    "id": "fr-11-02",
+    "groups": [
+      "صبحانه و نان فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پن او شکولا",
+    "nativeName": "Pain au chocolat",
+    "nativeLanguage": "fr",
+    "price": 160000,
+    "desc": "نان لایه‌ای کره‌ای با مغز شکلات؛ یک عدد.",
+    "contents": "آرد گندم، کره، شیر، مخمر، شکلات، تخم‌مرغ رومال",
+    "cat": "food"
+  },
+  {
+    "id": "fr-11-03",
+    "groups": [
+      "صبحانه و نان فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تارتین کره و مربا",
+    "nativeName": "Tartines beurre confiture",
+    "nativeLanguage": "fr",
+    "price": 150000,
+    "desc": "برش باگت با کره و مربا؛ یک سبد.",
+    "contents": "نان گندم، کره، مربا",
+    "cat": "food"
+  },
+  {
+    "id": "fr-11-04",
+    "groups": [
+      "صبحانه و نان فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "املت سبزی فرانسوی",
+    "nativeName": "Omelette aux fines herbes",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "املت نرم با سبزی‌های معطر؛ یک پرس.",
+    "contents": "تخم‌مرغ، کره، جعفری، پیازچه، ترخون",
+    "cat": "food"
+  },
+  {
+    "id": "fr-11-05",
+    "groups": [
+      "صبحانه و نان فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تخم‌مرغ کوکوت",
+    "nativeName": "Œufs cocotte",
+    "nativeLanguage": "fr",
+    "price": 250000,
+    "desc": "تخم‌مرغ تنوری در ظرف کوچک با خامه و قارچ.",
+    "contents": "تخم‌مرغ، خامه، کره، قارچ، پیازچه",
+    "cat": "food"
+  },
+  {
+    "id": "fr-11-06",
+    "groups": [
+      "صبحانه و نان فرانسوی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پن پردو",
+    "nativeName": "Pain perdu",
+    "nativeLanguage": "fr",
+    "price": 220000,
+    "desc": "نان آغشته به شیر و تخم‌مرغ و برشته‌شده با کره.",
+    "contents": "نان گندم، تخم‌مرغ، شیر، کره، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-01",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کرم بروله",
+    "nativeName": "Crème brûlée",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "کرم وانیلی سرد با لایه نازک شکر کاراملی.",
+    "contents": "خامه، زرده تخم‌مرغ، شکر، وانیل",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-04",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تارت تاتن",
+    "nativeName": "Tarte Tatin",
+    "nativeLanguage": "fr",
+    "price": 260000,
+    "desc": "تارت وارونه سیب کاراملی؛ یک برش.",
+    "contents": "سیب، آرد گندم، کره، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-05",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پروفیترول",
+    "nativeName": "Profiteroles",
+    "nativeLanguage": "fr",
+    "price": 250000,
+    "desc": "نان شو با بستنی وانیلی و سس شکلات.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، شیر، بستنی وانیلی، شکلات",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-06",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ایل فلوتانت",
+    "nativeName": "Île flottante",
+    "nativeLanguage": "fr",
+    "price": 220000,
+    "desc": "مرنگ پخته روی کرم انگلیسی با کارامل.",
+    "contents": "تخم‌مرغ، شیر، شکر، وانیل",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-07",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "فوندان شکلات",
+    "nativeName": "Fondant au chocolat",
+    "nativeLanguage": "fr",
+    "price": 270000,
+    "desc": "کیک شکلاتی با مرکز نرم؛ یک عدد.",
+    "contents": "شکلات، کره، تخم‌مرغ، آرد گندم، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-08",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کلافوتی گیلاس",
+    "nativeName": "Clafoutis aux cerises",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "دسر تنوری گیلاس در مایه تخم‌مرغ و شیر.",
+    "contents": "گیلاس، تخم‌مرغ، شیر، آرد گندم، شکر، کره",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-09",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "تارت لیمو مرنگی",
+    "nativeName": "Tarte au citron meringuée",
+    "nativeLanguage": "fr",
+    "price": 260000,
+    "desc": "تارت کره‌ای با کرم لیمو و رویه مرنگ.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، لیمو، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-10",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پاری برست",
+    "nativeName": "Paris-Brest",
+    "nativeLanguage": "fr",
+    "price": 280000,
+    "desc": "حلقه خمیر شو با کرم پرالینه فندق و بادام.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، شیر، شکر، فندق، بادام",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-11",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "اکلر شکلاتی",
+    "nativeName": "Éclair au chocolat",
+    "nativeLanguage": "fr",
+    "price": 210000,
+    "desc": "شیرینی شو با کرم شکلاتی و روکش شکلات.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، شیر، شکلات، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "fr-12-12",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "ماکارون فرانسوی",
+    "nativeName": "Macarons",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "مجموعه کوچک ماکارون بادامی با مغز شکلات و میوه.",
+    "contents": "بادام، سفیده تخم‌مرغ، شکر، خامه، شکلات، میوه",
+    "cat": "food"
+  },
+  {
+    "id": "fr-13-01",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کافه کرم فرانسوی",
+    "nativeName": "Café crème",
+    "nativeLanguage": "fr",
+    "price": 135000,
+    "desc": "قهوه با شیر گرم؛ یک فنجان.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "fr-13-02",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کافه نواست",
+    "nativeName": "Café noisette",
+    "nativeLanguage": "fr",
+    "price": 110000,
+    "desc": "اسپرسو با کمی شیر؛ نام نواست به رنگ اشاره دارد، نمونه فندق ندارد.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "fr-13-03",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "شکلات گرم پاریسی",
+    "nativeName": "Chocolat chaud",
+    "nativeLanguage": "fr",
+    "price": 160000,
+    "desc": "نوشیدنی شکلاتی غلیظ با شیر و خامه.",
+    "contents": "شکلات، شیر، خامه، شکر",
+    "cat": "hot"
+  },
+  {
+    "id": "fr-13-04",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "چای وربنا فرانسوی",
+    "nativeName": "Infusion de verveine",
+    "nativeLanguage": "fr",
+    "price": 95000,
+    "desc": "دم‌نوش برگ به‌لیمو، سرو گرم.",
+    "contents": "برگ به‌لیمو، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "fr-14-01",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "دیابولو نعنا",
+    "nativeName": "Diabolo menthe",
+    "nativeLanguage": "fr",
+    "price": 120000,
+    "desc": "نوشیدنی غیرالکلی لیموناد گازدار و شربت نعنا.",
+    "contents": "لیموناد گازدار، شربت نعنا، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-14-02",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سیترون پرسه",
+    "nativeName": "Citron pressé",
+    "nativeLanguage": "fr",
+    "price": 110000,
+    "desc": "آب لیموی تازه با آب و شکر جداگانه.",
+    "contents": "آب لیمو، آب، شکر",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-14-03",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "اورانژ پرسه",
+    "nativeName": "Orange pressée",
+    "nativeLanguage": "fr",
+    "price": 130000,
+    "desc": "آب پرتقال تازه؛ یک لیوان.",
+    "contents": "پرتقال",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-14-04",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "شربت گرنادین فرانسوی",
+    "nativeName": "Sirop de grenadine à l'eau",
+    "nativeLanguage": "fr",
+    "price": 95000,
+    "desc": "شربت میوه قرمز رقیق‌شده با آب؛ غیرالکلی.",
+    "contents": "شربت گرنادین طبق برچسب تولیدکننده، آب، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-15-01",
+    "groups": [
+      "نوشیدنی‌های الکلی فرانسه"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کیر",
+    "nativeName": "Kir",
+    "nativeLanguage": "fr",
+    "price": 230000,
+    "desc": "نوشیدنی الکلی شراب سفید و لیکور انگورفرنگی سیاه.",
+    "contents": "شراب سفید، کرم دو کاسیس",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-15-02",
+    "groups": [
+      "نوشیدنی‌های الکلی فرانسه"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "کیر رویال",
+    "nativeName": "Kir royal",
+    "nativeLanguage": "fr",
+    "price": 310000,
+    "desc": "نوشیدنی الکلی شامپاین و لیکور انگورفرنگی سیاه.",
+    "contents": "شامپاین، کرم دو کاسیس",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-15-03",
+    "groups": [
+      "نوشیدنی‌های الکلی فرانسه"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "شامپاین فرانسوی",
+    "nativeName": "Champagne",
+    "nativeLanguage": "fr",
+    "price": 390000,
+    "desc": "شراب گازدار منطقه شامپاین؛ قیمت نمونه یک لیوان.",
+    "contents": "شراب شامپاین",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-15-04",
+    "groups": [
+      "نوشیدنی‌های الکلی فرانسه"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "پاستیس",
+    "nativeName": "Pastis",
+    "nativeLanguage": "fr",
+    "price": 240000,
+    "desc": "نوشیدنی الکلی انیسونی، همراه آب سرد برای رقیق‌کردن.",
+    "contents": "پاستیس، آب سرد",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-15-05",
+    "groups": [
+      "نوشیدنی‌های الکلی فرانسه"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "سیدر برتانی",
+    "nativeName": "Cidre breton",
+    "nativeLanguage": "fr",
+    "price": 220000,
+    "desc": "سیدر الکلی سیب به سبک برتانی؛ یک لیوان.",
+    "contents": "سیدر سیب الکلی",
+    "cat": "cold"
+  },
+  {
+    "id": "fr-15-06",
+    "groups": [
+      "نوشیدنی‌های الکلی فرانسه"
+    ],
+    "cuisines": [
+      "fr"
+    ],
+    "markets": [
+      "fr"
+    ],
+    "name": "شراب قرمز بوردو",
+    "nativeName": "Vin rouge de Bordeaux",
+    "nativeLanguage": "fr",
+    "price": 290000,
+    "desc": "شراب قرمز بوردو؛ قیمت نمونه یک لیوان.",
+    "contents": "شراب قرمز بوردو",
+    "cat": "cold"
+  }
+]

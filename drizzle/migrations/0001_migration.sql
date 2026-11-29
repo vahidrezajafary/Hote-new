@@ -1,0 +1,11 @@
+DROP POLICY IF EXISTS "demo read config" ON public.app_config;
+DROP POLICY IF EXISTS "demo insert config" ON public.app_config;
+DROP POLICY IF EXISTS "demo update config" ON public.app_config;
+DROP POLICY IF EXISTS "demo read tickets" ON public.tickets;
+DROP POLICY IF EXISTS "demo insert tickets" ON public.tickets;
+DROP POLICY IF EXISTS "demo update tickets" ON public.tickets;
+DROP POLICY IF EXISTS "demo delete tickets" ON public.tickets;
+REVOKE ALL ON public.app_config FROM anon, authenticated;
+REVOKE ALL ON public.tickets FROM anon, authenticated;
+ALTER PUBLICATION supabase_realtime DROP TABLE public.app_config;
+ALTER PUBLICATION supabase_realtime DROP TABLE public.tickets;

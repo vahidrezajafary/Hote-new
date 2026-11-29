@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "sa-01-01",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "کبسه مرغ",
+    "nativeName": "كبسة دجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "chicken kabsa"
+    ],
+    "price": 490000,
+    "desc": "مرغ با برنج ادویه‌دار و سس دقوس جداگانه؛ سهم یک نفر.",
+    "contents": "مرغ، برنج، گوجه، پیاز، هل، دارچین، لیموعمانی",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-02",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "کبسه گوشت",
+    "nativeName": "كبسة لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "lamb kabsa"
+    ],
+    "price": 690000,
+    "desc": "گوشت بره با برنج پخته در عصاره گوشت؛ سهم یک نفر.",
+    "contents": "بره، برنج، گوجه، پیاز، هل، میخک، لیموعمانی",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-03",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مندی مرغ",
+    "nativeName": "مندي دجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "chicken mandi"
+    ],
+    "price": 510000,
+    "desc": "مرغ و برنج معطر به سبک مندی، از غذاهای رایج رستورانی منطقه.",
+    "contents": "مرغ، برنج، هل، دارچین، میخک، زعفران، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-04",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مندی گوشت",
+    "nativeName": "مندي لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "lamb mandi"
+    ],
+    "price": 720000,
+    "desc": "گوشت بره نرم با برنج معطر به سبک مندی؛ سهم یک نفر.",
+    "contents": "بره، برنج، هل، دارچین، میخک، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-05",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مضغوط مرغ",
+    "nativeName": "مضغوط دجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "madghout chicken"
+    ],
+    "price": 480000,
+    "desc": "مرغ و برنج ادویه‌دار پخته با هم در دیگ تحت فشار.",
+    "contents": "مرغ، برنج، گوجه، پیاز، فلفل، هل، زیره",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-06",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "برنج بخاری با مرغ",
+    "nativeName": "رز بخاري بالدجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "bukhari rice chicken"
+    ],
+    "price": 490000,
+    "desc": "برنج با هویج و کشمش در نمونه، همراه مرغ برشته.",
+    "contents": "برنج، مرغ، هویج، کشمش، گوجه، پیاز، زیره",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-07",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سلیق طائفی با مرغ",
+    "nativeName": "سليق طائفي بالدجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "saleeg saleeq"
+    ],
+    "price": 510000,
+    "desc": "برنج نرم و شیری با عصاره مرغ، همراه مرغ برشته.",
+    "contents": "برنج، شیر، مرغ، کره حیوانی، هل، عصاره مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-08",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "برنج حسّاوی با گوشت",
+    "nativeName": "أرز حساوي باللحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "hasawi rice"
+    ],
+    "price": 690000,
+    "desc": "برنج بومی احساء با گوشت بره و ادویه؛ سهم یک نفر.",
+    "contents": "برنج حساوی، بره، پیاز، گوجه، هل، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "sa-01-09",
+    "groups": [
+      "کبسه و برنج‌های عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "برنج مدینی با گوشت",
+    "nativeName": "أرز مديني باللحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "madini rice"
+    ],
+    "price": 670000,
+    "desc": "برنج با گوشت و ادویه به سبک مدینه؛ نمونه با بره.",
+    "contents": "برنج، بره، پیاز، گوجه، دارچین، هل، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-01",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "جریش",
+    "nativeName": "جريش",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "jareesh jarish"
+    ],
+    "price": 330000,
+    "desc": "گندم خردشده آرام‌پز با لبن و پیاز؛ نمونه بدون گوشت.",
+    "contents": "گندم خردشده، لبن، پیاز، کره حیوانی، زیره",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-02",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مرقوق",
+    "nativeName": "مرقوق",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "marqooq margoog"
+    ],
+    "price": 480000,
+    "desc": "ورقه‌های نازک خمیر گندم پخته در خوراک گوشت و سبزیجات.",
+    "contents": "آرد گندم، گوشت بره، کدو، بادمجان، گوجه، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-03",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مطازیز",
+    "nativeName": "مطازيز",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "matazeez"
+    ],
+    "price": 480000,
+    "desc": "تکه‌های گرد خمیر گندم در خوراک بره و سبزیجات.",
+    "contents": "آرد گندم، بره، لوبیاسبز، کدو، گوجه، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-04",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "قرصان",
+    "nativeName": "قرصان",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "qursan"
+    ],
+    "price": 450000,
+    "desc": "نان نازک گندم نرم‌شده در عصاره گوشت و سبزیجات.",
+    "contents": "نان گندم، بره، کدو، هویج، لوبیاسبز، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-05",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "هریس گوشت",
+    "nativeName": "هريس لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "harees"
+    ],
+    "price": 390000,
+    "desc": "گندم و گوشت آرام‌پز و کوبیده با کره حیوانی.",
+    "contents": "گندم، گوشت بره، کره حیوانی، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-06",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "ثرید گوشت",
+    "nativeName": "ثريد لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "thareed"
+    ],
+    "price": 460000,
+    "desc": "نان با خوراک بره و سبزیجات و عصاره آن.",
+    "contents": "نان گندم، بره، سیب‌زمینی، کدو، گوجه، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-07",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "رقش نجرانی",
+    "nativeName": "رقش نجراني",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "raqsh"
+    ],
+    "price": 490000,
+    "desc": "نان گندم خردشده با عصاره و گوشت، به سبک نجران.",
+    "contents": "نان گندم، گوشت بره، عصاره گوشت، گوجه، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "sa-02-08",
+    "groups": [
+      "غذاهای سنتی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مغش جیزانی",
+    "nativeName": "مغش جيزاني",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "maghsh"
+    ],
+    "price": 530000,
+    "desc": "گوشت و سبزیجات آرام‌پز در ظرف سنگی به سبک جیزان.",
+    "contents": "گوشت بره، سیب‌زمینی، کدو، گوجه، پیاز، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-01",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "حنیذ بره",
+    "nativeName": "حنيذ لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "haneeth"
+    ],
+    "price": 750000,
+    "desc": "بره آرام‌پز با حرارت ملایم به سبک جنوب، همراه برنج نمونه.",
+    "contents": "گوشت بره، برنج، هل، زیره، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-02",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مظبی مرغ",
+    "nativeName": "مظبي دجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "madhbi"
+    ],
+    "price": 520000,
+    "desc": "مرغ ادویه‌دار کبابی به سبک مظبی، همراه برنج.",
+    "contents": "مرغ، برنج، زیره، گشنیز، فلفل، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-03",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مدفون گوشت",
+    "nativeName": "مدفون لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "madfoon"
+    ],
+    "price": 720000,
+    "desc": "گوشت بره آرام‌پز در تنور به سبک مدفون، همراه برنج.",
+    "contents": "بره، برنج، پیاز، گوجه، زیره، هل",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-04",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "کباب میرو",
+    "nativeName": "كباب ميرو",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "kabab miro"
+    ],
+    "price": 420000,
+    "desc": "کوفته‌های کوچک حجازی با آرد دُخن و گوشت، سرخ‌شده.",
+    "contents": "گوشت گاو، آرد ارزن، سیر، زیره، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-05",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مرغ زغالی عربی",
+    "nativeName": "دجاج على الفحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "charcoal chicken"
+    ],
+    "price": 470000,
+    "desc": "مرغ مزه‌دارشده با لیمو و ادویه، گریل روی زغال.",
+    "contents": "مرغ، لیمو، سیر، زیره، گشنیز، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-06",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "شیش‌طاووق",
+    "nativeName": "شيش طاووق",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "shish tawook"
+    ],
+    "price": 450000,
+    "desc": "سیخ مرغ مزه‌دارشده با ماست و سیر؛ غذای مشترک رایج رستورانی.",
+    "contents": "مرغ، ماست، لیمو، سیر، پاپریکا",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-07",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مشاوی مخلوط",
+    "nativeName": "مشاوي مشكلة",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mixed grill"
+    ],
+    "price": 650000,
+    "desc": "بشقاب سیخ بره، کباب چرخ‌کرده و مرغ با سبزیجات گریل.",
+    "contents": "بره، گوشت گاو، مرغ، ماست، پیاز، گوجه، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "sa-03-08",
+    "groups": [
+      "گوشت، مرغ و گریل عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "بروست مرغ",
+    "nativeName": "بروست دجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "broast chicken"
+    ],
+    "price": 390000,
+    "desc": "مرغ با پوشش ترد و سیب‌زمینی؛ سس سیر نمونه حاوی تخم‌مرغ است.",
+    "contents": "مرغ، آرد گندم، تخم‌مرغ، شیر، ادویه، سیب‌زمینی؛ سس سیر",
+    "cat": "food"
+  },
+  {
+    "id": "sa-04-01",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "صیادیه ماهی",
+    "nativeName": "صيادية سمك",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "sayadiyah"
+    ],
+    "price": 590000,
+    "desc": "برنج با پیاز تیره‌شده و ادویه، همراه ماهی سرخ‌شده.",
+    "contents": "ماهی، برنج، پیاز، زیره، گشنیز، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "sa-04-02",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "هامور گریل",
+    "nativeName": "هامور مشوي",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "grilled hammour"
+    ],
+    "price": 690000,
+    "desc": "ماهی هامور گریل‌شده با لیمو و ادویه؛ سهم یک نفر.",
+    "contents": "هامور، لیمو، سیر، زیره، گشنیز، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-04-03",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "ناجل سرخ‌شده",
+    "nativeName": "ناجل مقلي",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "najil fish"
+    ],
+    "price": 720000,
+    "desc": "ماهی ناجل با پوشش آردی سبک و لیمو؛ سهم یک نفر.",
+    "contents": "ماهی ناجل، آرد گندم، لیمو، زیره، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-04-04",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "میگوی زغالی عربی",
+    "nativeName": "روبيان مشوي",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "grilled shrimp"
+    ],
+    "price": 610000,
+    "desc": "میگوی گریل‌شده با لیمو، سیر و ادویه.",
+    "contents": "میگو، لیمو، سیر، پاپریکا، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-04-05",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "میگوی تند حجازی",
+    "nativeName": "روبيان حار",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "spicy shrimp"
+    ],
+    "price": 590000,
+    "desc": "میگو در سس تند گوجه و فلفل؛ یک پرس.",
+    "contents": "میگو، گوجه، فلفل تند، سیر، پیاز، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-04-06",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مرسه جیزانی با ماهی",
+    "nativeName": "مرسة جيزانية مع السمك",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "marsah"
+    ],
+    "price": 630000,
+    "desc": "نان گندم له‌شده با موز و عسل، همراه ماهی؛ ترکیب شیرین و شور نمونه.",
+    "contents": "نان گندم، موز، عسل، کره حیوانی، ماهی",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-02",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "متبل بادمجان",
+    "nativeName": "متبل باذنجان",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mutabbal"
+    ],
+    "price": 190000,
+    "desc": "بادمجان دودی با ارده و ماست در دستور نمونه.",
+    "contents": "بادمجان، ارده کنجد، ماست، لیمو، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-03",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "باباغنوج",
+    "nativeName": "بابا غنوج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "baba ghanoush"
+    ],
+    "price": 190000,
+    "desc": "بادمجان دودی با سبزیجات خردشده؛ نمونه بدون ارده.",
+    "contents": "بادمجان، گوجه، فلفل، جعفری، لیمو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-04",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سمبوسک گوشت",
+    "nativeName": "سمبوسة لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "meat sambousa"
+    ],
+    "price": 220000,
+    "desc": "لقمه خمیر ترد با گوشت گاو و پیاز؛ یک بشقاب.",
+    "contents": "آرد گندم، گوشت گاو، پیاز، جعفری، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-05",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سمبوسک پنیر",
+    "nativeName": "سمبوسة جبن",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "cheese sambousa"
+    ],
+    "price": 200000,
+    "desc": "لقمه خمیر ترد با پنیر و سبزی معطر.",
+    "contents": "آرد گندم، پنیر، جعفری، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-06",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سمبوسک سبزیجات",
+    "nativeName": "سمبوسة خضار",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "vegetable sambousa"
+    ],
+    "price": 180000,
+    "desc": "خمیر ترد با سیب‌زمینی، نخودفرنگی و هویج.",
+    "contents": "آرد گندم، سیب‌زمینی، نخودفرنگی، هویج، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-07",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "بلّیله حجازی",
+    "nativeName": "بليلة حجازية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "balila"
+    ],
+    "price": 170000,
+    "desc": "نخود گرم با زیره و سرکه؛ چاشنی ترشی در نمونه جداگانه.",
+    "contents": "نخود، زیره، سرکه، خیارشور، چغندر ترشی",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-08",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "منتو حجازی",
+    "nativeName": "منتو حجازي",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mantu"
+    ],
+    "price": 320000,
+    "desc": "دامپلینگ بخارپز با گوشت و پیاز، رایج در رستوران‌های حجاز.",
+    "contents": "آرد گندم، گوشت گاو، پیاز، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-05-09",
+    "groups": [
+      "پیش‌غذا و لقمه‌های عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "یغمش",
+    "nativeName": "يغمش",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "yaghmush"
+    ],
+    "price": 290000,
+    "desc": "نان کوچک تنوری با مغز گوشت و پیاز.",
+    "contents": "آرد گندم، گوشت گاو، پیاز، روغن، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-06-03",
+    "groups": [
+      "سالادها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سالاد عربی",
+    "nativeName": "سلطة عربية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "arabic salad"
+    ],
+    "price": 170000,
+    "desc": "خیار، گوجه و پیاز خردشده با لیمو.",
+    "contents": "خیار، گوجه، پیاز، جعفری، لیمو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "sa-06-04",
+    "groups": [
+      "سالادها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سالاد جرجیر",
+    "nativeName": "سلطة جرجير",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "arugula salad"
+    ],
+    "price": 190000,
+    "desc": "جرجیر با پیاز و گوجه و چاشنی لیمو.",
+    "contents": "جرجیر، گوجه، پیاز، لیمو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "sa-06-05",
+    "groups": [
+      "سالادها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "ماست و خیار عربی",
+    "nativeName": "سلطة زبادي بالخيار",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "yogurt cucumber"
+    ],
+    "price": 150000,
+    "desc": "ماست و خیار با نعنا و سیر؛ یک کاسه کنار غذا.",
+    "contents": "ماست، خیار، نعنا، سیر، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-07-01",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سوپ گندم حجازی",
+    "nativeName": "شوربة حب حجازية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "shorbat hab"
+    ],
+    "price": 240000,
+    "desc": "سوپ گندم با گوشت و گوجه، مناسب شروع وعده.",
+    "contents": "گندم، گوشت گاو، گوجه، پیاز، دارچین، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-07-02",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سوپ عدس عربی",
+    "nativeName": "شوربة عدس",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "lentil soup"
+    ],
+    "price": 190000,
+    "desc": "سوپ نرم عدس قرمز با زیره و لیمو.",
+    "contents": "عدس قرمز، هویج، پیاز، زیره، لیمو، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-07-03",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سوپ جو دوسر با مرغ",
+    "nativeName": "شوربة شوفان بالدجاج",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "oat chicken soup"
+    ],
+    "price": 230000,
+    "desc": "سوپ جو دوسر و مرغ با گوجه در دستور نمونه.",
+    "contents": "جو دوسر، مرغ، گوجه، پیاز، هویج",
+    "cat": "food"
+  },
+  {
+    "id": "sa-07-04",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سوپ فریکه",
+    "nativeName": "شوربة فريكة",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "freekeh soup"
+    ],
+    "price": 240000,
+    "desc": "سوپ گندم سبز برشته با مرغ؛ غذای مشترک منطقه.",
+    "contents": "فریکه گندم، مرغ، پیاز، هل، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-01",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "فول تمیس",
+    "nativeName": "فول مع تميس",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "ful tamees"
+    ],
+    "price": 230000,
+    "desc": "خوراک باقلا با نان تمیس؛ یک وعده صبحانه.",
+    "contents": "باقلا، گوجه، زیره، لیمو، روغن زیتون؛ نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-02",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "شکشوکه عربی",
+    "nativeName": "شكشوكة",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "shakshuka"
+    ],
+    "price": 240000,
+    "desc": "تخم‌مرغ پخته در گوجه و فلفل و پیاز.",
+    "contents": "تخم‌مرغ، گوجه، فلفل، پیاز، زیره، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-03",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "کبدۀ حجازی",
+    "nativeName": "كبدة حجازية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "hijazi liver"
+    ],
+    "price": 330000,
+    "desc": "جگر بره تفت‌داده با پیاز و فلفل، همراه نان.",
+    "contents": "جگر بره، پیاز، فلفل، زیره، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-04",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "معصوب",
+    "nativeName": "معصوب",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "masoub"
+    ],
+    "price": 290000,
+    "desc": "نان گندم خردشده با موز و عسل؛ نمونه با خامه.",
+    "contents": "نان گندم، موز، عسل، کره حیوانی، خامه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-05",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "عریکه",
+    "nativeName": "عريكة",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "areekah"
+    ],
+    "price": 310000,
+    "desc": "نان یا خمیر پخته گندم ورزداده با خرما و کره حیوانی.",
+    "contents": "آرد گندم، خرما، کره حیوانی، عسل",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-06",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مطبق گوشت",
+    "nativeName": "مطبق لحم",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mutabbaq meat"
+    ],
+    "price": 280000,
+    "desc": "خمیر نازک تاخورده و برشته با گوشت، تخم‌مرغ و تره.",
+    "contents": "آرد گندم، گوشت گاو، تخم‌مرغ، تره، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-07",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مطبق پنیر",
+    "nativeName": "مطبق جبن",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mutabbaq cheese"
+    ],
+    "price": 250000,
+    "desc": "خمیر نازک برشته با پنیر و تخم‌مرغ.",
+    "contents": "آرد گندم، پنیر، تخم‌مرغ، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-08-08",
+    "groups": [
+      "صبحانه و مطبق"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مطبق موز",
+    "nativeName": "مطبق موز",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mutabbaq banana"
+    ],
+    "price": 240000,
+    "desc": "مطبق شیرین با موز و شکر و تخم‌مرغ در نمونه.",
+    "contents": "آرد گندم، موز، شکر، تخم‌مرغ، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "sa-09-01",
+    "groups": [
+      "نان، سس و مخلفات عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "نان تمیس",
+    "nativeName": "خبز تميس",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "tamees bread"
+    ],
+    "price": 95000,
+    "desc": "نان تنوری پهن و نرم؛ یک عدد.",
+    "contents": "آرد گندم، مخمر، آب، روغن، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-09-02",
+    "groups": [
+      "نان، سس و مخلفات عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "نان خبز عربی",
+    "nativeName": "خبز عربي",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "arabic bread"
+    ],
+    "price": 70000,
+    "desc": "نان گرد عربی برای همراهی غذا؛ یک سبد.",
+    "contents": "آرد گندم، آب، مخمر، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-09-03",
+    "groups": [
+      "نان، سس و مخلفات عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "برنج سفید عربی",
+    "nativeName": "أرز أبيض",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "white rice"
+    ],
+    "price": 160000,
+    "desc": "برنج سفید ساده با هل و کره حیوانی در نمونه.",
+    "contents": "برنج، هل، کره حیوانی، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-09-04",
+    "groups": [
+      "نان، سس و مخلفات عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سس دقوس",
+    "nativeName": "دقوس",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "daqqus"
+    ],
+    "price": 60000,
+    "desc": "چاشنی گوجه، سیر و فلفل برای برنج و گوشت.",
+    "contents": "گوجه، سیر، فلفل، لیمو، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-09-05",
+    "groups": [
+      "نان، سس و مخلفات عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سس طحینه",
+    "nativeName": "صلصة طحينة",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "tahini sauce"
+    ],
+    "price": 65000,
+    "desc": "سس ارده و لیمو و سیر، سرو کنار غذا.",
+    "contents": "ارده کنجد، لیمو، سیر، آب",
+    "cat": "food"
+  },
+  {
+    "id": "sa-09-06",
+    "groups": [
+      "نان، سس و مخلفات عربی"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "ترشی عربی مخلوط",
+    "nativeName": "مخلل مشكل",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mixed pickles"
+    ],
+    "price": 80000,
+    "desc": "بشقاب ترشی شلغم، خیار و هویج.",
+    "contents": "شلغم، خیار، هویج، سرکه، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-01",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "لقیمات",
+    "nativeName": "لقيمات",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "luqaimat"
+    ],
+    "price": 180000,
+    "desc": "توپ‌های خمیر سرخ‌شده با شیره خرما در نمونه.",
+    "contents": "آرد گندم، مخمر، شکر، روغن، شیره خرما",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-02",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "کلیجای قصیم",
+    "nativeName": "كليجا قصيمية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "kleija"
+    ],
+    "price": 190000,
+    "desc": "شیرینی مغزدار ادویه‌ای قصیم با شیره خرما.",
+    "contents": "آرد گندم، کره حیوانی، شیره خرما، هل، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-03",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مقشوش",
+    "nativeName": "مقشوش",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "maqshush"
+    ],
+    "price": 210000,
+    "desc": "لقمه‌های خمیری پخته با کره حیوانی و عسل.",
+    "contents": "آرد گندم، تخم‌مرغ، شیر، مخمر، کره حیوانی، عسل",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-04",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "حنینی",
+    "nativeName": "حنيني",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "hininy"
+    ],
+    "price": 230000,
+    "desc": "نان گندم خردشده و خرما با کره حیوانی.",
+    "contents": "نان گندم، خرما، کره حیوانی",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-05",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "مصابیب با عسل",
+    "nativeName": "مصابيب بالعسل",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "masabeeb"
+    ],
+    "price": 200000,
+    "desc": "پنکیک‌های کوچک گندمی با عسل و کره حیوانی.",
+    "contents": "آرد گندم، تخم‌مرغ، شیر، مخمر، عسل، کره حیوانی",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-06",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "دبیازه حجازی",
+    "nativeName": "دبيازة حجازية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "debyaza"
+    ],
+    "price": 260000,
+    "desc": "دسر زردآلو و میوه خشک با مغزها، سرو در کاسه.",
+    "contents": "زردآلوی خشک، خرما، کشمش، بادام، پسته، کره حیوانی، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-07",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "کنافه پنیر عربی",
+    "nativeName": "كنافة بالجبن",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "kunafa cheese"
+    ],
+    "price": 250000,
+    "desc": "رشته کنافه با پنیر و شربت؛ غذای شیرین مشترک منطقه.",
+    "contents": "رشته گندم، پنیر، کره، شکر، پسته",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-08",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "بسبوسه عربی",
+    "nativeName": "بسبوسة",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "basbousa"
+    ],
+    "price": 190000,
+    "desc": "کیک سمولینا با شربت؛ نمونه با ماست و بادام.",
+    "contents": "سمولینای گندم، ماست، شکر، کره، بادام",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-09",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "محلبیه",
+    "nativeName": "مهلبية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "muhallabia"
+    ],
+    "price": 170000,
+    "desc": "پودینگ شیر با هل و پسته در نمونه.",
+    "contents": "شیر، نشاسته ذرت، شکر، هل، پسته",
+    "cat": "food"
+  },
+  {
+    "id": "sa-10-10",
+    "groups": [
+      "دسر و شیرینی عربستان"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "معمول خرما",
+    "nativeName": "معمول تمر",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "date maamoul"
+    ],
+    "price": 180000,
+    "desc": "شیرینی کوچک با مغز خرما؛ یک بشقاب.",
+    "contents": "آرد گندم، سمولینا، کره حیوانی، خرما، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "sa-11-01",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "قهوه سعودی",
+    "nativeName": "قهوة سعودية",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "saudi coffee gahwa"
+    ],
+    "price": 130000,
+    "desc": "قهوه روشن با هل و زعفران در نمونه؛ یک قوری کوچک، خرما جداگانه.",
+    "contents": "قهوه، هل، زعفران، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "sa-11-02",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "چای نعنا عربی",
+    "nativeName": "شاي بالنعناع",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mint tea"
+    ],
+    "price": 80000,
+    "desc": "چای سیاه با نعنای تازه، شکر جداگانه.",
+    "contents": "چای سیاه، نعنا، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "sa-11-03",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "چای کرک",
+    "nativeName": "شاي كرك",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "karak tea"
+    ],
+    "price": 110000,
+    "desc": "چای شیری ادویه‌دار، رایج در کافه‌های منطقه.",
+    "contents": "چای سیاه، شیر، هل، شکر",
+    "cat": "hot"
+  },
+  {
+    "id": "sa-11-04",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "سحلب عربی",
+    "nativeName": "سحلب",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "sahlab"
+    ],
+    "price": 130000,
+    "desc": "نوشیدنی غلیظ شیری با دارچین و پسته؛ ترکیب پودر مطابق تولیدکننده.",
+    "contents": "شیر، پودر سحلب، شکر، دارچین، پسته",
+    "cat": "hot"
+  },
+  {
+    "id": "sa-11-05",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "زنجبیل با شیر",
+    "nativeName": "حليب بالزنجبيل",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "ginger milk"
+    ],
+    "price": 110000,
+    "desc": "شیر گرم با زنجبیل و شکر جداگانه.",
+    "contents": "شیر، زنجبیل، شکر",
+    "cat": "hot"
+  },
+  {
+    "id": "sa-12-01",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "لبن سرد",
+    "nativeName": "لبن بارد",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "laban"
+    ],
+    "price": 80000,
+    "desc": "نوشیدنی لبنی تخمیری، سرو سرد؛ یک لیوان.",
+    "contents": "لبن تهیه‌شده از شیر",
+    "cat": "cold"
+  },
+  {
+    "id": "sa-12-02",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "آب لیمو و نعنا عربی",
+    "nativeName": "ليمون بالنعناع",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "lemon mint"
+    ],
+    "price": 120000,
+    "desc": "نوشیدنی لیموی تازه با نعنا و یخ.",
+    "contents": "آب لیمو، نعنا، شکر، آب، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "sa-12-03",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "نوشیدنی تمرهندی عربی",
+    "nativeName": "تمر هندي",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "tamarind"
+    ],
+    "price": 110000,
+    "desc": "نوشیدنی خنک ترش‌وشیرین تمرهندی.",
+    "contents": "تمرهندی، آب، شکر",
+    "cat": "cold"
+  },
+  {
+    "id": "sa-12-04",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "قمرالدین",
+    "nativeName": "قمر الدين",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "qamar al din"
+    ],
+    "price": 120000,
+    "desc": "نوشیدنی زردآلوی خشک یا لواشک زردآلو، سرو سرد.",
+    "contents": "زردآلوی خشک، آب، شکر",
+    "cat": "cold"
+  },
+  {
+    "id": "sa-12-05",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "آب انبه عربی",
+    "nativeName": "عصير مانجو",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "mango juice"
+    ],
+    "price": 140000,
+    "desc": "آب انبه غلیظ؛ یک لیوان.",
+    "contents": "انبه، آب، یخ؛ شکر اختیاری",
+    "cat": "cold"
+  },
+  {
+    "id": "sa-12-06",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "sa"
+    ],
+    "markets": [
+      "sa"
+    ],
+    "name": "میلک‌شیک خرما",
+    "nativeName": "حليب بالتمر",
+    "nativeLanguage": "ar",
+    "searchTerms": [
+      "date milk"
+    ],
+    "price": 140000,
+    "desc": "شیر و خرمای مخلوط‌شده با هل، سرو سرد.",
+    "contents": "شیر، خرما، هل، یخ",
+    "cat": "cold"
+  }
+]

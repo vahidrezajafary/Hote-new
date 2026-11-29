@@ -1,0 +1,30 @@
+import { useState } from "react";
+import { Pencil, Plus, Save, X, KeyRound, Trash2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Checkbox } from "@/components/ui/checkbox";
+import { useStore } from "@/lib/store";
+import { useLang, LANGS, type Lang, type TKey } from "@/lib/i18n";
+import type { AccountInput } from "@/lib/account-rules";
+import type { Role } from "@/lib/seed";
+export const roleKey=(role:Role):TKey=>role==="department_manager"?"role_department_manager":role==="admin"?"role_admin":role==="staff"?"role_staff":"role_guest";
+export function AccountManager({setup=false}:{setup?:boolean}){
+  const {db,saveAccount,deleteAccount,me}=useStore();const {t,tl}=useLang();const empty:AccountInput={username:"",name:"",role:setup?"admin":"guest",deptId:db.depts[0]?.id??"",room:"",lang:db.market?.staffLanguage??"fa",active:true};
+  const [form,setForm]=useState<AccountInput>(empty);const [password,setPassword]=useState("");const [busy,setBusy]=useState(false);const [error,setError]=useState("");const [search,setSearch]=useState("");
+  const save=async()=>{setBusy(true);setError("");try{await saveAccount({...form,lang:form.role==="guest"?form.lang:db.market?.staffLanguage??"fa",...(password?{password}:{})});setForm(empty);setPassword("");}catch(e){setError(e instanceof Error?e.message:"account_save_failed");}finally{setBusy(false);}};
+  return <div className="grid items-start gap-6 lg:grid-cols-[1fr_340px]">
+    <div className="admin-tile min-w-0 p-4"><Input value={search} onChange={e=>setSearch(e.target.value)} placeholder={t("search_accounts")} aria-label={t("search_accounts")} className="mb-4"/><div className="overflow-x-auto"><table className="w-full text-sm"><thead className="border-b border-border text-start text-muted-foreground"><tr>{["name","username","role","dept","account_active"].map(k=><th key={k} className="p-3 text-start">{t(k as TKey)}</th>)}<th/></tr></thead><tbody>{db.users.filter(u=>u.username&&`${u.name} ${u.username} ${u.room}`.toLowerCase().includes(search.toLowerCase())).map(u=><tr key={u.id} className="border-b border-border"><td className="p-3">{u.name}</td><td className="p-3" dir="ltr">{u.username}{u.managedStay&&<span className="block text-xs text-muted-foreground">دسترسی مدت‌دار اتاق</span>}</td><td className="p-3">{t(roleKey(u.role))}</td><td className="p-3">{u.role==="guest"?`${t("room")} ${u.room}`:tl(db.depts.find(d=>d.id===u.deptId)?.name)||"—"}</td><td className="p-3"><span className={u.active?"rounded-full bg-primary/15 px-2 py-0.5 text-xs text-primary":"rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground"}>{t(u.active?"account_enabled":"account_disabled")}</span></td><td className="whitespace-nowrap p-1 text-end"><Button disabled={u.managedStay} title={u.managedStay?"مدیریت از پذیرش و دسترسی مهمان":undefined} variant="ghost" size="icon" aria-label={`${t("edit_details")} ${u.username}`} onClick={()=>{setForm({id:u.id,username:u.username,name:u.name,role:u.role,deptId:u.deptId??"",room:u.room??"",lang:u.lang,active:u.active??true});setPassword("");}}><Pencil/></Button>{u.id!==me?.id&&<Button variant="ghost" size="icon" className="text-destructive" aria-label={`${t("delete")} ${u.username}`} onClick={async()=>{if(!window.confirm(`${t("delete")} ${u.username}?`))return;setError("");try{await deleteAccount(u.id);if(form.id===u.id)setForm(empty);}catch(e){setError(e instanceof Error?e.message:"account_delete_failed");}}}><Trash2/></Button>}</td></tr>)}</tbody></table></div></div>
+    <form onSubmit={e=>{e.preventDefault();void save();}} className="admin-tile space-y-4 p-4"><h2 className="admin-section-title"><KeyRound/>{t(form.id?"edit_account":"new_user")}</h2>
+    <label className="block text-sm">{t("name")}<Input required value={form.name} onChange={e=>setForm({...form,name:e.target.value})}/></label>
+    <label className="block text-sm">{t("username")}<Input required dir="ltr" disabled={!!form.id} pattern="[a-zA-Z0-9_.-]{3,50}" value={form.username} onChange={e=>setForm({...form,username:e.target.value})}/></label>
+    <label className="block text-sm">{t(form.id?"reset_password":"password")}<Input type="password" autoComplete="new-password" minLength={6} required={!form.id} value={password} onChange={e=>setPassword(e.target.value)}/></label>
+    <Select value={form.role} onValueChange={value=>setForm({...form,role:value as Role})}><SelectTrigger aria-label={t("role")}><SelectValue/></SelectTrigger><SelectContent>{(["admin","department_manager","staff","guest"] as Role[]).map(r=><SelectItem key={r} value={r}>{t(roleKey(r))}</SelectItem>)}</SelectContent></Select>
+    {["staff","department_manager"].includes(form.role)&&<Select value={form.deptId ?? ""} onValueChange={value=>setForm({...form,deptId:value})}><SelectTrigger aria-label={t("dept")}><SelectValue/></SelectTrigger><SelectContent>{db.depts.map(d=><SelectItem key={d.id} value={d.id}>{tl(d.name)}</SelectItem>)}</SelectContent></Select>}
+    {form.role==="guest"&&<label className="block text-sm">{t("room")}<Input required value={form.room} onChange={e=>setForm({...form,room:e.target.value})}/></label>}
+    {form.role==="guest"&&<Select value={form.lang} onValueChange={value=>setForm({...form,lang:value as Lang})}><SelectTrigger aria-label={t("language")}><SelectValue/></SelectTrigger><SelectContent>{LANGS.map(l=><SelectItem key={l.code} value={l.code}>{l.label}</SelectItem>)}</SelectContent></Select>}
+    <label className="flex items-center gap-2 text-sm"><Checkbox checked={form.active} onCheckedChange={v=>setForm({...form,active:v===true})}/>{t("account_active")}</label>
+    {error&&<p role="alert" className="text-sm text-destructive">{t(error.includes("last_admin")?"last_admin_error":"account_error")}</p>}
+    <div className="flex gap-2"><Button disabled={busy} type="submit">{form.id?<Save/>:<Plus/>}{t("save")}</Button><Button variant="outline" type="button" onClick={()=>{setForm(empty);setPassword("");}}><X/>{t("cancel")}</Button></div></form>
+  </div>;
+}

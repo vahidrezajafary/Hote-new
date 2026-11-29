@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "us-01-01",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "همبرگر کلاسیک آمریکایی",
+    "nativeName": "Classic hamburger",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "برگر گوشت گاو با کاهو، گوجه و خیارشور؛ یک عدد.",
+    "contents": "گوشت گاو، نان گندم با کنجد، کاهو، گوجه، پیاز، خیارشور، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "us-01-02",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چیزبرگر آمریکایی",
+    "nativeName": "Cheeseburger",
+    "nativeLanguage": "en",
+    "price": 420000,
+    "desc": "برگر گاو با پنیر و سبزیجات؛ یک عدد.",
+    "contents": "گوشت گاو، پنیر چدار، نان گندم با کنجد، کاهو، گوجه، خیارشور، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "us-01-03",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "دبل اسمش‌برگر",
+    "nativeName": "Double smash burger",
+    "nativeLanguage": "en",
+    "price": 490000,
+    "desc": "دو پتی نازک برشته گاو با پنیر و سس مخصوص نمونه.",
+    "contents": "گوشت گاو، پنیر، نان گندم، پیاز، خیارشور؛ سس مایونز تخم‌مرغی و خردل",
+    "cat": "food"
+  },
+  {
+    "id": "us-01-04",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بیکن چیزبرگر",
+    "nativeName": "Bacon cheeseburger",
+    "nativeLanguage": "en",
+    "price": 480000,
+    "desc": "برگر گاو و پنیر با بیکن خوک در دستور نمونه.",
+    "contents": "گوشت گاو، بیکن خوک، پنیر، نان گندم، کاهو، گوجه، مایونز",
+    "cat": "food"
+  },
+  {
+    "id": "us-01-05",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "برگر قارچ و سوئیس",
+    "nativeName": "Mushroom Swiss burger",
+    "nativeLanguage": "en",
+    "price": 450000,
+    "desc": "برگر گاو با قارچ تفت‌خورده و پنیر سوئیسی.",
+    "contents": "گوشت گاو، قارچ، پنیر سوئیسی، نان گندم، کره، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "us-01-06",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "برگر لوبیای سیاه",
+    "nativeName": "Black bean burger",
+    "nativeLanguage": "en",
+    "price": 350000,
+    "desc": "پتی لوبیای سیاه و سبزیجات؛ نمونه حاوی تخم‌مرغ است.",
+    "contents": "لوبیای سیاه، پیاز، فلفل، تخم‌مرغ، پودر نان گندم، نان گندم، کاهو",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-01",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "فیلی چیزاستیک",
+    "nativeName": "Philly cheesesteak",
+    "nativeLanguage": "en",
+    "price": 490000,
+    "desc": "ساندویچ گوشت گاو ورقه‌ای با پیاز و پنیر.",
+    "contents": "گوشت گاو، پیاز، پنیر پروولون، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-02",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "روبن",
+    "nativeName": "Reuben sandwich",
+    "nativeLanguage": "en",
+    "price": 470000,
+    "desc": "ساندویچ کورندبیف گاو، پنیر و کلم ترش در نان چاودار.",
+    "contents": "گوشت گاو نمک‌سود، پنیر سوئیسی، کلم ترش، نان چاودار و گندم؛ سس مایونز و خردل",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-03",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پاسترامی نیویورکی",
+    "nativeName": "Pastrami on rye",
+    "nativeLanguage": "en",
+    "price": 490000,
+    "desc": "پاسترامی گاو با خردل در نان چاودار.",
+    "contents": "پاسترامی گاو، خردل، نان چاودار و گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-04",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کلاب ساندویچ آمریکایی",
+    "nativeName": "Club sandwich",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "ساندویچ چندلایه بوقلمون با بیکن خوک و سبزیجات.",
+    "contents": "بوقلمون، بیکن خوک، نان گندم، کاهو، گوجه، مایونز تخم‌مرغی",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-05",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بی‌ال‌تی",
+    "nativeName": "BLT sandwich",
+    "nativeLanguage": "en",
+    "price": 330000,
+    "desc": "ساندویچ بیکن خوک، کاهو و گوجه.",
+    "contents": "بیکن خوک، کاهو، گوجه، نان گندم، مایونز تخم‌مرغی",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-06",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "گریلد چیز",
+    "nativeName": "Grilled cheese sandwich",
+    "nativeLanguage": "en",
+    "price": 260000,
+    "desc": "ساندویچ پنیر ذوب‌شده و نان برشته در کره.",
+    "contents": "نان گندم، پنیر چدار، کره",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-07",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "هات‌داگ شیکاگویی",
+    "nativeName": "Chicago-style hot dog",
+    "nativeLanguage": "en",
+    "price": 350000,
+    "desc": "هات‌داگ گاو با پیاز، ترشی، گوجه و خردل در نان.",
+    "contents": "سوسیس گاو، نان گندم با دانه خشخاش، خردل، پیاز، گوجه، خیارشور، فلفل ترشی",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-08",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چیلی داگ",
+    "nativeName": "Chili dog",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "هات‌داگ با خوراک گوشت چیلی و پنیر؛ سوسیس نمونه از گاو است.",
+    "contents": "سوسیس گاو، گوشت گاو، گوجه، ادویه چیلی، پنیر، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-02-09",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "ساندویچ کوبایی فلوریدا",
+    "nativeName": "Cuban sandwich",
+    "nativeLanguage": "en",
+    "price": 450000,
+    "desc": "ساندویچ فشرده گوشت خوک و ژامبون خوک با پنیر و خیارشور.",
+    "contents": "گوشت خوک، ژامبون خوک، پنیر سوئیسی، خیارشور، خردل، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-01",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بریسکت تگزاسی",
+    "nativeName": "Texas smoked brisket",
+    "nativeLanguage": "en",
+    "price": 750000,
+    "desc": "سینه گاو دودی و آرام‌پز؛ قیمت نمونه یک پرس.",
+    "contents": "بریسکت گاو، نمک، فلفل سیاه، سس باربیکیو نمونه گوجه‌ای",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-02",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "دنده گاو باربیکیو",
+    "nativeName": "Smoked beef ribs",
+    "nativeLanguage": "en",
+    "price": 820000,
+    "desc": "دنده گاو دودی با سس باربیکیو؛ سهم یک نفر.",
+    "contents": "دنده گاو، پاپریکا، فلفل، نمک، سس گوجه‌ای باربیکیو",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-03",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "دنده خوک باربیکیو",
+    "nativeName": "BBQ pork ribs",
+    "nativeLanguage": "en",
+    "price": 690000,
+    "desc": "دنده خوک آرام‌پز و دودی با سس باربیکیو.",
+    "contents": "دنده خوک، شکر قهوه‌ای، پاپریکا، سس باربیکیو",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-04",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پولد پورک کارولینا",
+    "nativeName": "Carolina pulled pork",
+    "nativeLanguage": "en",
+    "price": 540000,
+    "desc": "گوشت خوک رشته‌شده با چاشنی سرکه و فلفل؛ یک پرس.",
+    "contents": "شانه خوک، سرکه، فلفل، شکر، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-05",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "برنت‌اندز کانزاس‌سیتی",
+    "nativeName": "Kansas City burnt ends",
+    "nativeLanguage": "en",
+    "price": 720000,
+    "desc": "تکه‌های برشته بریسکت گاو با سس باربیکیو شیرین.",
+    "contents": "بریسکت گاو، سس گوجه‌ای باربیکیو، شکر قهوه‌ای، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-06",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "استیک ریب‌آی آمریکایی",
+    "nativeName": "Ribeye steak",
+    "nativeLanguage": "en",
+    "price": 890000,
+    "desc": "استیک ریب‌آی گاو با کره معطر و سیب‌زمینی.",
+    "contents": "گوشت گاو، کره، سیر، آویشن، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-07",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "استیک نیویورک استریپ",
+    "nativeName": "New York strip steak",
+    "nativeLanguage": "en",
+    "price": 850000,
+    "desc": "استیک گاو گریل‌شده با سبزیجات؛ یک پرس.",
+    "contents": "گوشت گاو، روغن، نمک، فلفل، سبزیجات فصلی",
+    "cat": "food"
+  },
+  {
+    "id": "us-03-08",
+    "groups": [
+      "باربیکیو و استیک آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "میت‌لوف آمریکایی",
+    "nativeName": "Meatloaf",
+    "nativeLanguage": "en",
+    "price": 490000,
+    "desc": "گوشت قالبی تنوری؛ نمونه با گاو و خوک و سس گوجه است.",
+    "contents": "گوشت گاو و خوک، نان گندم، تخم‌مرغ، پیاز، شیر، سس گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "us-04-01",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "مرغ سوخاری جنوبی",
+    "nativeName": "Southern fried chicken",
+    "nativeLanguage": "en",
+    "price": 450000,
+    "desc": "مرغ مزه‌دارشده در باترمیلک و سرخ‌شده با پوشش ادویه‌دار.",
+    "contents": "مرغ، باترمیلک، آرد گندم، تخم‌مرغ، پاپریکا، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "us-04-02",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "مرغ تند نشویل",
+    "nativeName": "Nashville hot chicken",
+    "nativeLanguage": "en",
+    "price": 470000,
+    "desc": "مرغ سوخاری با روغن فلفلی تند؛ همراه نان و خیارشور.",
+    "contents": "مرغ، باترمیلک، آرد گندم، تخم‌مرغ، فلفل کاین، نان گندم، خیارشور",
+    "cat": "food"
+  },
+  {
+    "id": "us-04-03",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بال بوفالو",
+    "nativeName": "Buffalo wings",
+    "nativeLanguage": "en",
+    "price": 350000,
+    "desc": "بال مرغ با سس فلفلی و کره؛ دیپ پنیر آبی نمونه جداگانه.",
+    "contents": "بال مرغ، سس فلفل، کره؛ پنیر آبی، خامه ترش، مایونز تخم‌مرغی",
+    "cat": "food"
+  },
+  {
+    "id": "us-04-04",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چیکن تندرز",
+    "nativeName": "Chicken tenders",
+    "nativeLanguage": "en",
+    "price": 360000,
+    "desc": "فیله‌های مرغ با پوشش سوخاری، همراه سس نمونه.",
+    "contents": "مرغ، آرد گندم، تخم‌مرغ، باترمیلک، پودر سوخاری؛ سس خردل و عسل",
+    "cat": "food"
+  },
+  {
+    "id": "us-04-05",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "مرغ و وافل",
+    "nativeName": "Chicken and waffles",
+    "nativeLanguage": "en",
+    "price": 490000,
+    "desc": "مرغ سوخاری روی وافل، همراه شربت افرا.",
+    "contents": "مرغ، آرد گندم، تخم‌مرغ، شیر، کره، شربت افرا",
+    "cat": "food"
+  },
+  {
+    "id": "us-04-06",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "ساندویچ مرغ سوخاری آمریکایی",
+    "nativeName": "Fried chicken sandwich",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "فیله مرغ ترد در نان با خیارشور و مایونز.",
+    "contents": "مرغ، آرد گندم، تخم‌مرغ، باترمیلک، نان گندم، خیارشور، مایونز",
+    "cat": "food"
+  },
+  {
+    "id": "us-05-01",
+    "groups": [
+      "غذاهای جنوبی و کِریول"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "گامبوی مرغ و سوسیس",
+    "nativeName": "Chicken and sausage gumbo",
+    "nativeLanguage": "en",
+    "price": 470000,
+    "desc": "خوراک غلیظ لوئیزیانایی با رو و برنج؛ سوسیس نمونه از خوک است.",
+    "contents": "مرغ، سوسیس آندویی خوک، آرد گندم، روغن، کرفس، فلفل، پیاز، بامیه، برنج",
+    "cat": "food"
+  },
+  {
+    "id": "us-05-02",
+    "groups": [
+      "غذاهای جنوبی و کِریول"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "جامبالایا",
+    "nativeName": "Jambalaya",
+    "nativeLanguage": "en",
+    "price": 510000,
+    "desc": "برنج ادویه‌دار با مرغ، میگو و سوسیس خوک در نمونه.",
+    "contents": "برنج، مرغ، میگو، سوسیس خوک، کرفس، فلفل، پیاز، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "us-05-03",
+    "groups": [
+      "غذاهای جنوبی و کِریول"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "میگو و گریتس",
+    "nativeName": "Shrimp and grits",
+    "nativeLanguage": "en",
+    "price": 560000,
+    "desc": "میگو روی پوره ذرت؛ نمونه با بیکن خوک و پنیر.",
+    "contents": "میگو، آرد ذرت درشت، شیر، کره، پنیر، بیکن خوک",
+    "cat": "food"
+  },
+  {
+    "id": "us-05-04",
+    "groups": [
+      "غذاهای جنوبی و کِریول"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "لوبیای قرمز و برنج",
+    "nativeName": "Red beans and rice",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "خوراک لوبیا با برنج و سوسیس خوک در نمونه.",
+    "contents": "لوبیای قرمز، برنج، سوسیس خوک، کرفس، پیاز، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "us-05-05",
+    "groups": [
+      "غذاهای جنوبی و کِریول"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "اتوفه میگو",
+    "nativeName": "Shrimp étouffée",
+    "nativeLanguage": "en",
+    "price": 550000,
+    "desc": "میگو در سس غلیظ ادویه‌دار با برنج.",
+    "contents": "میگو، کره، آرد گندم، پیاز، کرفس، فلفل، عصاره دریایی، برنج",
+    "cat": "food"
+  },
+  {
+    "id": "us-05-06",
+    "groups": [
+      "غذاهای جنوبی و کِریول"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چیکن‌فراید استیک",
+    "nativeName": "Chicken-fried steak",
+    "nativeLanguage": "en",
+    "price": 570000,
+    "desc": "استیک گاو با پوشش سوخاری و سس سفید؛ نام غذا به مرغ اشاره به روش دارد.",
+    "contents": "گوشت گاو، آرد گندم، تخم‌مرغ، شیر، کره، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "us-06-01",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "لابستر رول مین",
+    "nativeName": "Maine lobster roll",
+    "nativeLanguage": "en",
+    "price": 790000,
+    "desc": "گوشت لابستر سرد با مایونز در نان کره‌ای.",
+    "contents": "لابستر، مایونز تخم‌مرغی، کرفس، نان گندم، کره، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "us-06-02",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "لابستر رول کنتیکت",
+    "nativeName": "Connecticut lobster roll",
+    "nativeLanguage": "en",
+    "price": 790000,
+    "desc": "گوشت لابستر گرم با کره در نان؛ یک ساندویچ.",
+    "contents": "لابستر، کره، نان گندم، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "us-06-03",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کیک خرچنگ مریلند",
+    "nativeName": "Maryland crab cakes",
+    "nativeLanguage": "en",
+    "price": 680000,
+    "desc": "کیک گوشت خرچنگ با چاشنی و پوشش سبک.",
+    "contents": "خرچنگ، تخم‌مرغ، خردل، مایونز، پودر نان گندم، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "us-06-04",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کت‌فیش سوخاری",
+    "nativeName": "Fried catfish",
+    "nativeLanguage": "en",
+    "price": 490000,
+    "desc": "گربه‌ماهی با پوشش آرد ذرت، همراه لیمو.",
+    "contents": "گربه‌ماهی، آرد ذرت، آرد گندم، باترمیلک، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "us-06-05",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پوبوی میگو",
+    "nativeName": "Shrimp po'boy",
+    "nativeLanguage": "en",
+    "price": 510000,
+    "desc": "ساندویچ میگوی سوخاری با کاهو و گوجه.",
+    "contents": "میگو، آرد گندم، آرد ذرت، تخم‌مرغ، نان گندم، کاهو، گوجه، مایونز",
+    "cat": "food"
+  },
+  {
+    "id": "us-06-06",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سالمون گریل آمریکایی",
+    "nativeName": "Grilled salmon",
+    "nativeLanguage": "en",
+    "price": 640000,
+    "desc": "سالمون گریل‌شده با سبزیجات و لیمو.",
+    "contents": "سالمون، روغن زیتون، لیمو، کدو، هویج",
+    "cat": "food"
+  },
+  {
+    "id": "us-07-01",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چیلی کان کارنه تگزاسی",
+    "nativeName": "Texas chili con carne",
+    "nativeLanguage": "en",
+    "price": 450000,
+    "desc": "خوراک گوشت گاو و فلفل چیلی؛ نمونه بدون لوبیا.",
+    "contents": "گوشت گاو، فلفل چیلی، پیاز، سیر، زیره، عصاره گاو",
+    "cat": "food"
+  },
+  {
+    "id": "us-07-02",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "فاهیتای مرغ",
+    "nativeName": "Chicken fajitas",
+    "nativeLanguage": "en",
+    "price": 450000,
+    "desc": "مرغ و فلفل تفت‌خورده با نان ترتیلا و چاشنی‌ها.",
+    "contents": "مرغ، فلفل، پیاز، نان گندم، زیره، لیمو، خامه ترش",
+    "cat": "food"
+  },
+  {
+    "id": "us-07-03",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "فاهیتای استیک",
+    "nativeName": "Steak fajitas",
+    "nativeLanguage": "en",
+    "price": 560000,
+    "desc": "گوشت گاو ورقه‌ای و سبزیجات با نان ترتیلا.",
+    "contents": "گوشت گاو، فلفل، پیاز، نان گندم، زیره، لیمو، خامه ترش",
+    "cat": "food"
+  },
+  {
+    "id": "us-07-04",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کسادیای پنیر",
+    "nativeName": "Cheese quesadilla",
+    "nativeLanguage": "en",
+    "price": 290000,
+    "desc": "ترتیلای برشته با پنیر و سالسای گوجه.",
+    "contents": "نان گندم، پنیر، گوجه، پیاز، گشنیز، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "us-07-05",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "ناچوی گوشت",
+    "nativeName": "Loaded beef nachos",
+    "nativeLanguage": "en",
+    "price": 360000,
+    "desc": "چیپس ذرت با گوشت ادویه‌دار، پنیر و چاشنی.",
+    "contents": "چیپس ذرت، گوشت گاو، پنیر، لوبیا، گوجه، فلفل هالوپینو، خامه ترش",
+    "cat": "food"
+  },
+  {
+    "id": "us-07-06",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بوریتوی مرغ آمریکایی",
+    "nativeName": "Chicken burrito",
+    "nativeLanguage": "en",
+    "price": 410000,
+    "desc": "ترتیلای بزرگ با مرغ، برنج و لوبیا.",
+    "contents": "نان گندم، مرغ، برنج، لوبیا، پنیر، سالسا، خامه ترش",
+    "cat": "food"
+  },
+  {
+    "id": "us-08-03",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پیتزای پنیری نیویورکی",
+    "nativeName": "New York-style cheese pizza",
+    "nativeLanguage": "en",
+    "price": 420000,
+    "desc": "پیتزای نازک و قابل تا کردن با گوجه و موزارلا؛ یک پیتزای متوسط.",
+    "contents": "خمیر گندم، گوجه، موزارلا، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "us-08-04",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پیتزای دیپ‌دیش شیکاگو",
+    "nativeName": "Chicago deep-dish pizza",
+    "nativeLanguage": "en",
+    "price": 570000,
+    "desc": "پیتزای عمیق با پنیر و سس گوجه؛ نمونه حاوی سوسیس خوک است.",
+    "contents": "خمیر گندم، کره، موزارلا، گوجه، سوسیس خوک",
+    "cat": "food"
+  },
+  {
+    "id": "us-08-05",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پیتزای دیترویت",
+    "nativeName": "Detroit-style pizza",
+    "nativeLanguage": "en",
+    "price": 540000,
+    "desc": "پیتزای مستطیلی با خمیر ضخیم و لبه پنیری؛ نمونه با پپرونی گاو و خوک.",
+    "contents": "خمیر گندم، پنیر، گوجه، پپرونی گاو و خوک",
+    "cat": "food"
+  },
+  {
+    "id": "us-09-01",
+    "groups": [
+      "سوپ و سالاد آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چودر صدف نیوانگلند",
+    "nativeName": "New England clam chowder",
+    "nativeLanguage": "en",
+    "price": 350000,
+    "desc": "سوپ خامه‌ای صدف و سیب‌زمینی؛ نمونه با بیکن خوک.",
+    "contents": "صدف، سیب‌زمینی، خامه، شیر، بیکن خوک، پیاز، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-09-02",
+    "groups": [
+      "سوپ و سالاد آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چودر ذرت آمریکایی",
+    "nativeName": "Corn chowder",
+    "nativeLanguage": "en",
+    "price": 260000,
+    "desc": "سوپ خامه‌ای ذرت و سیب‌زمینی؛ نمونه بدون گوشت.",
+    "contents": "ذرت، سیب‌زمینی، شیر، خامه، پیاز، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-09-03",
+    "groups": [
+      "سوپ و سالاد آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سوپ بروکلی و چدار",
+    "nativeName": "Broccoli cheddar soup",
+    "nativeLanguage": "en",
+    "price": 280000,
+    "desc": "سوپ غلیظ بروکلی و پنیر چدار.",
+    "contents": "بروکلی، چدار، شیر، کره، آرد گندم، هویج",
+    "cat": "food"
+  },
+  {
+    "id": "us-09-04",
+    "groups": [
+      "سوپ و سالاد آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سالاد کاب",
+    "nativeName": "Cobb salad",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "سالاد مرغ، آووکادو و تخم‌مرغ؛ نمونه با بیکن خوک و پنیر آبی.",
+    "contents": "کاهو، مرغ، آووکادو، تخم‌مرغ، گوجه، بیکن خوک، پنیر آبی، سرکه",
+    "cat": "food"
+  },
+  {
+    "id": "us-09-05",
+    "groups": [
+      "سوپ و سالاد آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سالاد والدورف",
+    "nativeName": "Waldorf salad",
+    "nativeLanguage": "en",
+    "price": 260000,
+    "desc": "سالاد سیب، کرفس و گردو با انگور و مایونز.",
+    "contents": "سیب، کرفس، گردو، انگور، مایونز تخم‌مرغی",
+    "cat": "food"
+  },
+  {
+    "id": "us-09-06",
+    "groups": [
+      "سوپ و سالاد آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سالاد وج",
+    "nativeName": "Wedge salad",
+    "nativeLanguage": "en",
+    "price": 290000,
+    "desc": "برش کاهو با سس پنیر آبی، گوجه و بیکن خوک.",
+    "contents": "کاهو، پنیر آبی، خامه ترش، مایونز، گوجه، بیکن خوک",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-01",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "مک‌اندچیز",
+    "nativeName": "Mac and cheese",
+    "nativeLanguage": "en",
+    "price": 290000,
+    "desc": "ماکارونی در سس پنیر، گراتینه در فر.",
+    "contents": "پاستای گندم، چدار، شیر، کره، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-02",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "حلقه پیاز سوخاری",
+    "nativeName": "Onion rings",
+    "nativeLanguage": "en",
+    "price": 190000,
+    "desc": "حلقه‌های پیاز با پوشش ترد؛ نمونه بدون آبجو.",
+    "contents": "پیاز، آرد گندم، شیر، تخم‌مرغ، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-03",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "موزارلا استیکس",
+    "nativeName": "Mozzarella sticks",
+    "nativeLanguage": "en",
+    "price": 250000,
+    "desc": "پنیر موزارلای سوخاری با سس گوجه.",
+    "contents": "موزارلا، آرد گندم، تخم‌مرغ، پودر سوخاری، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-04",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "نان ذرت جنوبی",
+    "nativeName": "Cornbread",
+    "nativeLanguage": "en",
+    "price": 170000,
+    "desc": "نان ذرت نرم و تنوری؛ یک سهم.",
+    "contents": "آرد ذرت، آرد گندم، باترمیلک، تخم‌مرغ، کره",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-05",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بیسکویت باترمیلک",
+    "nativeName": "Buttermilk biscuits",
+    "nativeLanguage": "en",
+    "price": 170000,
+    "desc": "نان‌های کوچک لایه‌ای با کره و باترمیلک.",
+    "contents": "آرد گندم، باترمیلک، کره، بیکینگ‌پودر",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-06",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "هاش‌پاپیز",
+    "nativeName": "Hush puppies",
+    "nativeLanguage": "en",
+    "price": 180000,
+    "desc": "لقمه‌های سرخ‌شده آرد ذرت و پیاز.",
+    "contents": "آرد ذرت، آرد گندم، پیاز، تخم‌مرغ، باترمیلک",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-07",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سیب‌زمینی لودد بیکد",
+    "nativeName": "Loaded baked potato",
+    "nativeLanguage": "en",
+    "price": 240000,
+    "desc": "سیب‌زمینی تنوری با پنیر و خامه ترش و بیکن خوک.",
+    "contents": "سیب‌زمینی، چدار، خامه ترش، بیکن خوک، پیازچه",
+    "cat": "food"
+  },
+  {
+    "id": "us-10-08",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "سبزی کولارد جنوبی",
+    "nativeName": "Collard greens",
+    "nativeLanguage": "en",
+    "price": 230000,
+    "desc": "برگ کولارد آرام‌پز؛ نمونه با بوقلمون دودی.",
+    "contents": "کولارد، بوقلمون دودی، پیاز، سرکه، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-01",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پنکیک باترمیلک",
+    "nativeName": "Buttermilk pancakes",
+    "nativeLanguage": "en",
+    "price": 260000,
+    "desc": "پنکیک نرم با کره و شربت افرا.",
+    "contents": "آرد گندم، باترمیلک، تخم‌مرغ، کره، شکر، شربت افرا",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-02",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "وافل آمریکایی",
+    "nativeName": "American waffles",
+    "nativeLanguage": "en",
+    "price": 270000,
+    "desc": "وافل ترد با کره و شربت افرا.",
+    "contents": "آرد گندم، شیر، تخم‌مرغ، کره، شکر، شربت افرا",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-03",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "اگ بندیکت",
+    "nativeName": "Eggs Benedict",
+    "nativeLanguage": "en",
+    "price": 350000,
+    "desc": "تخم‌مرغ پوچ روی مافین با بیکن کانادایی خوک و سس هلندیز.",
+    "contents": "نان گندم، تخم‌مرغ، بیکن خوک، کره، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-04",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "املت دنور",
+    "nativeName": "Denver omelet",
+    "nativeLanguage": "en",
+    "price": 290000,
+    "desc": "املت ژامبون خوک، فلفل و پیاز با پنیر در نمونه.",
+    "contents": "تخم‌مرغ، ژامبون خوک، فلفل، پیاز، چدار، کره",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-05",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بیسکویت و گریوی",
+    "nativeName": "Biscuits and gravy",
+    "nativeLanguage": "en",
+    "price": 290000,
+    "desc": "بیسکویت باترمیلک با سس سفید سوسیس خوک.",
+    "contents": "آرد گندم، باترمیلک، کره، شیر، سوسیس خوک، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-06",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بیگل سالمون دودی",
+    "nativeName": "Bagel with lox",
+    "nativeLanguage": "en",
+    "price": 390000,
+    "desc": "بیگل با سالمون دودی، پنیر خامه‌ای و کیپر.",
+    "contents": "نان بیگل گندم با کنجد، سالمون دودی، پنیر خامه‌ای، کیپر، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "us-11-07",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "هاش‌براون",
+    "nativeName": "Hash browns",
+    "nativeLanguage": "en",
+    "price": 170000,
+    "desc": "سیب‌زمینی رنده‌شده و برشته؛ یک سهم کنار صبحانه.",
+    "contents": "سیب‌زمینی، روغن، نمک، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-03",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پای سیب آمریکایی",
+    "nativeName": "Apple pie",
+    "nativeLanguage": "en",
+    "price": 240000,
+    "desc": "پای دوپوسته با سیب و دارچین؛ یک برش.",
+    "contents": "آرد گندم، کره، سیب، شکر، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-04",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پای پکان",
+    "nativeName": "Pecan pie",
+    "nativeLanguage": "en",
+    "price": 270000,
+    "desc": "پای مغز پکان با مواد میانی شیرین؛ نمونه بدون الکل.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، پکان، شکر قهوه‌ای، شربت ذرت",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-05",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کی‌لایم پای",
+    "nativeName": "Key lime pie",
+    "nativeLanguage": "en",
+    "price": 250000,
+    "desc": "پای لیموترش با شیر تغلیظ‌شده و پایه بیسکویت.",
+    "contents": "شیر تغلیظ‌شده، زرده تخم‌مرغ، لیموترش، بیسکویت گندم، کره",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-06",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پای کدوحلوایی",
+    "nativeName": "Pumpkin pie",
+    "nativeLanguage": "en",
+    "price": 240000,
+    "desc": "پای کدوحلوایی با ادویه‌های گرم؛ یک برش.",
+    "contents": "آرد گندم، کره، کدوحلوایی، تخم‌مرغ، شیر، دارچین، زنجبیل",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-07",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کیک ردولوت",
+    "nativeName": "Red velvet cake",
+    "nativeLanguage": "en",
+    "price": 270000,
+    "desc": "کیک قرمز کاکائویی با روکش پنیر خامه‌ای.",
+    "contents": "آرد گندم، تخم‌مرغ، باترمیلک، کره، کاکائو، رنگ خوراکی، پنیر خامه‌ای",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-08",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "پودینگ موز آمریکایی",
+    "nativeName": "Banana pudding",
+    "nativeLanguage": "en",
+    "price": 220000,
+    "desc": "پودینگ وانیلی لایه‌ای با موز و بیسکویت.",
+    "contents": "شیر، تخم‌مرغ، شکر، نشاسته، موز، بیسکویت گندم",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-09",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "کابلر هلو",
+    "nativeName": "Peach cobbler",
+    "nativeLanguage": "en",
+    "price": 240000,
+    "desc": "هلو پخته زیر لایه خمیر نرم؛ یک سهم.",
+    "contents": "هلو، آرد گندم، شیر، کره، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "us-12-10",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "بنیه نیواورلئان",
+    "nativeName": "New Orleans beignets",
+    "nativeLanguage": "en",
+    "price": 210000,
+    "desc": "خمیر پف‌دار سرخ‌شده با پودر قند.",
+    "contents": "آرد گندم، مخمر، شیر، تخم‌مرغ، شکر، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "us-13-01",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "قهوه فیلتری آمریکایی",
+    "nativeName": "Drip coffee",
+    "nativeLanguage": "en",
+    "price": 100000,
+    "desc": "قهوه دم‌شده با فیلتر؛ یک فنجان.",
+    "contents": "قهوه، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "us-13-02",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "قهوه کلدبرو",
+    "nativeName": "Cold brew coffee",
+    "nativeLanguage": "en",
+    "price": 130000,
+    "desc": "قهوه دم‌آوری‌شده سرد، سرو با یخ و بدون شیر در نمونه.",
+    "contents": "قهوه، آب، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "us-13-03",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "لاته وانیلی آمریکایی",
+    "nativeName": "Vanilla latte",
+    "nativeLanguage": "en",
+    "price": 150000,
+    "desc": "اسپرسو با شیر گرم و شربت وانیل.",
+    "contents": "قهوه، شیر، شربت وانیل",
+    "cat": "hot"
+  },
+  {
+    "id": "us-13-04",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "موکای آمریکایی",
+    "nativeName": "Caffè mocha",
+    "nativeLanguage": "en",
+    "price": 160000,
+    "desc": "اسپرسو با شیر و شکلات، سرو گرم.",
+    "contents": "قهوه، شیر، شکلات",
+    "cat": "hot"
+  },
+  {
+    "id": "us-14-01",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "میلک‌شیک وانیلی آمریکایی",
+    "nativeName": "Vanilla milkshake",
+    "nativeLanguage": "en",
+    "price": 170000,
+    "desc": "شیر و بستنی وانیلی، سرو سرد.",
+    "contents": "شیر، بستنی وانیلی",
+    "cat": "cold"
+  },
+  {
+    "id": "us-14-02",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "میلک‌شیک شکلاتی آمریکایی",
+    "nativeName": "Chocolate milkshake",
+    "nativeLanguage": "en",
+    "price": 180000,
+    "desc": "شیر و بستنی شکلاتی با سس شکلات.",
+    "contents": "شیر، بستنی شکلاتی، سس شکلات",
+    "cat": "cold"
+  },
+  {
+    "id": "us-14-03",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "روت‌بیر فلوت",
+    "nativeName": "Root beer float",
+    "nativeLanguage": "en",
+    "price": 170000,
+    "desc": "نوشابه روت‌بیر غیرالکلی با بستنی وانیلی.",
+    "contents": "روت‌بیر غیرالکلی طبق برچسب، بستنی وانیلی حاوی شیر",
+    "cat": "cold"
+  },
+  {
+    "id": "us-14-04",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "چای شیرین جنوبی",
+    "nativeName": "Southern sweet tea",
+    "nativeLanguage": "en",
+    "price": 100000,
+    "desc": "چای سرد شیرین با یخ و لیمو.",
+    "contents": "چای سیاه، شکر، آب، یخ، لیمو",
+    "cat": "cold"
+  },
+  {
+    "id": "us-14-05",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "لیموناد آمریکایی",
+    "nativeName": "American lemonade",
+    "nativeLanguage": "en",
+    "price": 110000,
+    "desc": "لیموناد تازه غیرگازدار، سرو با یخ.",
+    "contents": "آب لیمو، شکر، آب، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "us-14-06",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "آرنولد پالمر",
+    "nativeName": "Arnold Palmer",
+    "nativeLanguage": "en",
+    "price": 110000,
+    "desc": "ترکیب چای سرد و لیموناد، بدون الکل.",
+    "contents": "چای سیاه، آب لیمو، شکر، آب، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "us-15-01",
+    "groups": [
+      "نوشیدنی‌های الکلی آمریکا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "اولد فشن",
+    "nativeName": "Old Fashioned",
+    "nativeLanguage": "en",
+    "price": 310000,
+    "desc": "کوکتل الکلی ویسکی، شکر و بیتر.",
+    "contents": "ویسکی بوربن، شکر، بیتر، پوست پرتقال، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "us-15-02",
+    "groups": [
+      "نوشیدنی‌های الکلی آمریکا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "منهتن",
+    "nativeName": "Manhattan",
+    "nativeLanguage": "en",
+    "price": 320000,
+    "desc": "کوکتل الکلی ویسکی و ورموت شیرین و بیتر.",
+    "contents": "ویسکی رای، ورموت شیرین، بیتر، گیلاس تزئینی",
+    "cat": "cold"
+  },
+  {
+    "id": "us-15-03",
+    "groups": [
+      "نوشیدنی‌های الکلی آمریکا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "مینت جولپ",
+    "nativeName": "Mint Julep",
+    "nativeLanguage": "en",
+    "price": 290000,
+    "desc": "کوکتل الکلی بوربن، نعنا و یخ خردشده.",
+    "contents": "بوربن، نعنا، شکر، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "us-15-04",
+    "groups": [
+      "نوشیدنی‌های الکلی آمریکا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "ویسکی ساور",
+    "nativeName": "Whiskey Sour",
+    "nativeLanguage": "en",
+    "price": 300000,
+    "desc": "کوکتل الکلی ویسکی و لیمو؛ نمونه با سفیده پاستوریزه.",
+    "contents": "ویسکی، آب لیمو، شکر، سفیده تخم‌مرغ پاستوریزه",
+    "cat": "cold"
+  },
+  {
+    "id": "us-15-05",
+    "groups": [
+      "نوشیدنی‌های الکلی آمریکا"
+    ],
+    "cuisines": [
+      "us"
+    ],
+    "markets": [
+      "us"
+    ],
+    "name": "آبجوی آی‌پی‌ای آمریکایی",
+    "nativeName": "American IPA",
+    "nativeLanguage": "en",
+    "price": 220000,
+    "desc": "آبجوی الکلی پررازک؛ یک لیوان.",
+    "contents": "مالت جو، رازک، آب، مخمر",
+    "cat": "cold"
+  }
+]

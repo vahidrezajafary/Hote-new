@@ -1,0 +1,21 @@
+import { describe, expect, it } from "vitest";
+import { CONVERSATION_LANGUAGES, DEFAULT_ASSISTANT, assistantSettings, assistantSettingsSchema, orderWasSaved, rotatingFlags, FLAG_ROTATION_MS, setAllFlagVisibility, setFlagVisibility, matchesCountrySearch } from "./assistant-settings";
+import { BELL_STRIKES } from "./assistant-bell";
+describe("conversation settings", () => {
+  it("opens all 99 conversation languages for legacy three-language settings without changing manager flags", () => { const s = assistantSettings({ languages: ["fa", "ar", "en"], flags: { en: "US" }, hiddenFlags: ["de", "fr"] }); expect(s.languages).toHaveLength(99); expect(s.languages).toContain("de"); expect(s.languages).toContain("fr"); expect(s.flags["en"]).toBe("US"); expect(s.hiddenFlags).toEqual(["de", "fr"]); });
+  it("selects all 99 flags regardless of prior selection", () => { expect(rotatingFlags(setAllFlagVisibility({ ...DEFAULT_ASSISTANT, hiddenFlags: ["fa", "en"] }, true))).toHaveLength(99); });
+  it("disables all 99 flags without changing conversation languages", () => { const s = setAllFlagVisibility(DEFAULT_ASSISTANT, false); expect(rotatingFlags(s)).toHaveLength(0); expect(s.languages).toEqual(DEFAULT_ASSISTANT.languages); });
+  it("can select exactly five flags after disabling all", () => { let s = setAllFlagVisibility(DEFAULT_ASSISTANT, false); for (const c of ["fa", "ar", "en", "fr", "de"]) s = setFlagVisibility(s, c, true); expect(rotatingFlags(assistantSettings(s)).map((l) => l.code)).toEqual(["fa", "ar", "en", "fr", "de"]); });
+  it("searches countries in Persian and English regardless of interface language", () => { expect(matchesCountrySearch("IR", "ایران", "en")).toBe(true); expect(matchesCountrySearch("IR", "Iran", "fa")).toBe(true); expect(matchesCountrySearch("DE", "ایران", "fa")).toBe(false); });
+  it("provides 99 unique conversation languages", () => { expect(new Set(CONVERSATION_LANGUAGES.map((l) => l.code)).size).toBe(99); });
+  it("enables all 99 entries by default with Persian, Arabic and English first", () => { expect(DEFAULT_ASSISTANT.languages).toHaveLength(99); expect(DEFAULT_ASSISTANT.languages.slice(0, 3)).toEqual(["fa", "ar", "en"]); expect(Object.keys(DEFAULT_ASSISTANT.flags)).toHaveLength(99); expect(rotatingFlags(DEFAULT_ASSISTANT)).toHaveLength(99); });
+  it("rotates flags every three seconds", () => { expect(FLAG_ROTATION_MS).toBe(3000); });
+  it("rings the bell three times consecutively", () => { expect(BELL_STRIKES).toEqual([0, .3, .6]); });
+  it("hides only manager-disabled belly flags without disabling conversation", () => { const s = { ...DEFAULT_ASSISTANT, hiddenFlags: ["en"] }; expect(rotatingFlags(s).some((l) => l.code === "en")).toBe(false); expect(s.languages).toContain("en"); });
+  it("shows all flags by default for existing settings", () => { expect(rotatingFlags(assistantSettings({ languages: ["fa", "ar", "en"], flags: {} }))).toHaveLength(99); });
+  it("accepts a manager-selected language and country flag", () => { expect(assistantSettingsSchema.parse({ languages: ["fa", "en", "fr"], flags: { en: "US", fr: "FR" } }).flags["en"]).toBe("US"); });
+  it("rejects an empty language selection", () => { expect(assistantSettingsSchema.safeParse({ languages: [], flags: {} }).success).toBe(false); });
+  it("rejects languages outside the catalog", () => { expect(assistantSettingsSchema.safeParse({ languages: ["invalid"], flags: {} }).success).toBe(false); });
+  it("rejects invalid flag countries", () => { expect(assistantSettingsSchema.safeParse({ languages: ["en"], flags: { en: "XX" } }).success).toBe(false); });
+  it("approves only an order actually saved with an order number", () => { expect(orderWasSaved({ ok: true, orderNumber: 1001 })).toBe(true); expect(orderWasSaved({ ok: false, orderNumber: 1001 })).toBe(false); expect(orderWasSaved({ ok: true })).toBe(false); });
+});

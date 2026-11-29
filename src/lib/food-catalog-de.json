@@ -1,0 +1,1630 @@
+[
+  {
+    "id": "de-01-01",
+    "name": "اوباتزدا",
+    "nativeName": "Obatzda",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "obatzda"
+    ],
+    "groups": [
+      "پیش‌غذا و نان آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 230000,
+    "desc": "دیپ پنیر باواریا با پاپریکا، همراه نان؛ نمونه بدون آبجو.",
+    "contents": "کاممبر، کره، پیاز، پاپریکا، زیره، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "de-01-02",
+    "name": "برتسل آلمانی",
+    "nativeName": "Brezel",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "brezel"
+    ],
+    "groups": [
+      "پیش‌غذا و نان آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 120000,
+    "desc": "نان گره‌ای با پوسته قهوه‌ای و نمک درشت؛ یک عدد.",
+    "contents": "آرد گندم، مخمر، آب، کره، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "de-01-03",
+    "name": "هاندکِزه با پیاز",
+    "nativeName": "Handkäse mit Musik",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "handkaese mit musik"
+    ],
+    "groups": [
+      "پیش‌غذا و نان آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 240000,
+    "desc": "پنیر شیر ترش با چاشنی پیاز و سرکه، همراه نان.",
+    "contents": "پنیر هاندکزه، پیاز، سرکه، زیره، روغن، نان چاودار و گندم",
+    "cat": "food"
+  },
+  {
+    "id": "de-01-04",
+    "name": "کوارک سبزی با نان",
+    "nativeName": "Kräuterquark mit Brot",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "kraeuterquark mit brot"
+    ],
+    "groups": [
+      "پیش‌غذا و نان آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 190000,
+    "desc": "پنیر کوارک با سبزی معطر و نان؛ یک بشقاب.",
+    "contents": "کوارک، پیازچه، جعفری، شوید، نان چاودار و گندم",
+    "cat": "food"
+  },
+  {
+    "id": "de-01-05",
+    "name": "تارت پیاز آلمانی",
+    "nativeName": "Zwiebelkuchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "zwiebelkuchen"
+    ],
+    "groups": [
+      "پیش‌غذا و نان آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 290000,
+    "desc": "تارت نمکی پیاز با خامه و اشپک خوک در نمونه.",
+    "contents": "آرد گندم، پیاز، اشپک خوک، خامه ترش، تخم‌مرغ، زیره",
+    "cat": "food"
+  },
+  {
+    "id": "de-01-06",
+    "name": "بروت‌تسایت آلمانی",
+    "nativeName": "Brotzeitplatte",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "brotzeitplatte"
+    ],
+    "groups": [
+      "پیش‌غذا و نان آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 440000,
+    "desc": "بشقاب نان، پنیر و فرآورده‌های گوشت؛ نمونه شامل ژامبون خوک است.",
+    "contents": "نان چاودار و گندم، پنیر، ژامبون و سالامی خوک، خیارشور، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-02-01",
+    "name": "سوپ سیب‌زمینی آلمانی",
+    "nativeName": "Kartoffelsuppe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "kartoffelsuppe"
+    ],
+    "groups": [
+      "سوپ‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 250000,
+    "desc": "سوپ سیب‌زمینی و سبزیجات؛ نمونه بدون گوشت.",
+    "contents": "سیب‌زمینی، هویج، کرفس، تره‌فرنگی، خامه، مرزنجوش",
+    "cat": "food"
+  },
+  {
+    "id": "de-02-02",
+    "name": "سوپ نخود آلمانی",
+    "nativeName": "Erbsensuppe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "erbsensuppe"
+    ],
+    "groups": [
+      "سوپ‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 280000,
+    "desc": "سوپ غلیظ نخود خشک با سوسیس خوک در نمونه.",
+    "contents": "نخود خشک، سیب‌زمینی، هویج، کرفس، سوسیس خوک",
+    "cat": "food"
+  },
+  {
+    "id": "de-02-03",
+    "name": "سوپ عدس آلمانی",
+    "nativeName": "Linsensuppe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "linsensuppe"
+    ],
+    "groups": [
+      "سوپ‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 270000,
+    "desc": "خوراک سوپی عدس و سبزیجات؛ نمونه حاوی بیکن خوک است.",
+    "contents": "عدس، هویج، کرفس، سیب‌زمینی، بیکن خوک، سرکه",
+    "cat": "food"
+  },
+  {
+    "id": "de-02-04",
+    "name": "سوپ مارچوبه سفید",
+    "nativeName": "Spargelcremesuppe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "spargelcremesuppe"
+    ],
+    "groups": [
+      "سوپ‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 290000,
+    "desc": "سوپ نرم مارچوبه سفید و خامه؛ یک کاسه.",
+    "contents": "مارچوبه سفید، خامه، کره، آرد گندم، عصاره سبزیجات",
+    "cat": "food"
+  },
+  {
+    "id": "de-02-05",
+    "name": "سوپ عروسی آلمانی",
+    "nativeName": "Hochzeitssuppe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "hochzeitssuppe"
+    ],
+    "groups": [
+      "سوپ‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 290000,
+    "desc": "عصاره مرغ با کوفته ریز و کاسترد تخم‌مرغ؛ نمونه گوشت گاو و خوک.",
+    "contents": "عصاره مرغ، گوشت گاو و خوک، تخم‌مرغ، شیر، نان گندم، هویج",
+    "cat": "food"
+  },
+  {
+    "id": "de-03-01",
+    "name": "کوری‌وورست برلینی",
+    "nativeName": "Berliner Currywurst",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "berliner currywurst"
+    ],
+    "groups": [
+      "سوسیس‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 330000,
+    "desc": "سوسیس خوک با سس گوجه و کاری و سیب‌زمینی.",
+    "contents": "سوسیس خوک، گوجه، ادویه کاری، شکر، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "de-03-02",
+    "name": "وایس‌وورست مونیخی",
+    "nativeName": "Münchner Weißwurst",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "muenchner weisswurst"
+    ],
+    "groups": [
+      "سوسیس‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 350000,
+    "desc": "سوسیس سفید گرم با خردل شیرین و برتسل؛ نمونه گوساله و خوک.",
+    "contents": "گوساله، چربی خوک، جعفری، خردل شیرین، برتسل گندم",
+    "cat": "food"
+  },
+  {
+    "id": "de-03-03",
+    "name": "برات‌وورست نورنبرگ",
+    "nativeName": "Nürnberger Rostbratwürste",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "nuernberger rostbratwuerste"
+    ],
+    "groups": [
+      "سوسیس‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 360000,
+    "desc": "سوسیس‌های کوچک گریل خوک با کلم ترش.",
+    "contents": "سوسیس خوک، مرزنجوش، کلم ترش، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-03-04",
+    "name": "روست‌برات‌وورست تورینگن",
+    "nativeName": "Thüringer Rostbratwurst",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "thueringer rostbratwurst"
+    ],
+    "groups": [
+      "سوسیس‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 340000,
+    "desc": "سوسیس گریل به سبک تورینگن؛ نمونه با گوشت خوک.",
+    "contents": "سوسیس خوک، مرزنجوش، زیره، سیر، نان گندم، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-03-05",
+    "name": "بوک‌وورست",
+    "nativeName": "Bockwurst",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "bockwurst"
+    ],
+    "groups": [
+      "سوسیس‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 300000,
+    "desc": "سوسیس گرم با نان و خردل؛ نمونه از گاو و خوک است.",
+    "contents": "سوسیس گاو و خوک، نان گندم، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-03-06",
+    "name": "کراکائر گریل",
+    "nativeName": "Krakauer vom Grill",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "krakauer vom grill"
+    ],
+    "groups": [
+      "سوسیس‌های آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 340000,
+    "desc": "سوسیس دودی گریل با سیب‌زمینی؛ نمونه از خوک و گاو.",
+    "contents": "سوسیس خوک و گاو، سیب‌زمینی، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-01",
+    "name": "یاگرشنیتسل با سس قارچ",
+    "nativeName": "Jägerschnitzel mit Pilzrahm",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "jaegerschnitzel mit pilzrahm"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 570000,
+    "desc": "شنیتسل خوک با پوشش سوخاری و سس قارچ و خامه در نمونه.",
+    "contents": "گوشت خوک، آرد گندم، تخم‌مرغ، پودر سوخاری، قارچ، خامه",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-02",
+    "name": "راهم‌شنیتسل",
+    "nativeName": "Rahmschnitzel",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "rahmschnitzel"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 550000,
+    "desc": "برش گوشت خوک در سس خامه، بدون پوشش سوخاری در نمونه.",
+    "contents": "گوشت خوک، خامه، پیاز، کره، آرد گندم، عصاره گوشت",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-03",
+    "name": "زاوربراتن راین",
+    "nativeName": "Rheinischer Sauerbraten",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "rheinischer sauerbraten"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 650000,
+    "desc": "گوشت گاو مزه‌دارشده در سرکه و آرام‌پز؛ نمونه حاوی شراب قرمز است.",
+    "contents": "گاو، سرکه، شراب قرمز، پیاز، هویج، کشمش، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-04",
+    "name": "رولادن گاو",
+    "nativeName": "Rinderrouladen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "rinderrouladen"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 660000,
+    "desc": "رول گوشت گاو با خردل، خیارشور و بیکن خوک.",
+    "contents": "گوشت گاو، خردل، خیارشور، بیکن خوک، پیاز، عصاره گاو",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-05",
+    "name": "شُواین‌هاکسه باواریا",
+    "nativeName": "Bayerische Schweinshaxe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "bayerische schweinshaxe"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 720000,
+    "desc": "ماهیچه خوک تنوری با پوست برشته؛ نمونه با سس آبجو.",
+    "contents": "ماهیچه خوک، زیره، پیاز، آبجوی جو، عصاره گوشت",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-06",
+    "name": "آیس‌باین برلینی",
+    "nativeName": "Berliner Eisbein",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "berliner eisbein"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 680000,
+    "desc": "ماهیچه خوک نمک‌سود و آب‌پز با کلم ترش و پوره نخود.",
+    "contents": "ماهیچه خوک، کلم ترش، نخود خشک، پیاز، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-07",
+    "name": "کونیگسبرگر کلوپس",
+    "nativeName": "Königsberger Klopse",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "koenigsberger klopse"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 510000,
+    "desc": "کوفته در سس سفید کیپر؛ نمونه با گاو، خوک و آنچوی.",
+    "contents": "گاو، خوک، آنچوی، نان گندم، تخم‌مرغ، کیپر، خامه، کره",
+    "cat": "food"
+  },
+  {
+    "id": "de-04-08",
+    "name": "فریکادله آلمانی",
+    "nativeName": "Frikadellen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "frikadellen"
+    ],
+    "groups": [
+      "شنیتسل و غذاهای گوشتی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 390000,
+    "desc": "کوفته تخت سرخ‌شده؛ نمونه از گوشت گاو و خوک.",
+    "contents": "گوشت گاو و خوک، نان گندم، تخم‌مرغ، پیاز، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-01",
+    "name": "ماولتاشن در عصاره",
+    "nativeName": "Maultaschen in Brühe",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "maultaschen in bruehe"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 440000,
+    "desc": "پاکت پاستای شوابی با گوشت و اسفناج؛ نمونه حاوی خوک است.",
+    "contents": "آرد گندم، تخم‌مرغ، گوشت گاو و خوک، اسفناج، نان گندم، عصاره گوشت",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-02",
+    "name": "عدس و اشپتسله شوابی",
+    "nativeName": "Linsen mit Spätzle",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "linsen mit spaetzle"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 420000,
+    "desc": "عدس با نودل تخم‌مرغی و سوسیس خوک در نمونه.",
+    "contents": "عدس، آرد گندم، تخم‌مرغ، کرفس، هویج، سرکه، سوسیس خوک",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-03",
+    "name": "شوپف‌نودلن با کلم ترش",
+    "nativeName": "Schupfnudeln mit Sauerkraut",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "schupfnudeln mit sauerkraut"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 390000,
+    "desc": "نودل سیب‌زمینی با کلم ترش و اشپک خوک.",
+    "contents": "سیب‌زمینی، آرد گندم، تخم‌مرغ، کلم ترش، اشپک خوک",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-04",
+    "name": "کلم کیل و پینکل",
+    "nativeName": "Grünkohl mit Pinkel",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "gruenkohl mit pinkel"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 490000,
+    "desc": "کلم کیل آرام‌پز با سوسیس پینکل؛ نمونه حاوی خوک و جو دوسر.",
+    "contents": "کیل، سوسیس خوک و جو دوسر، پیاز، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-05",
+    "name": "لابسکاوس",
+    "nativeName": "Labskaus",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "labskaus"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 470000,
+    "desc": "پوره گوشت نمک‌سود گاو و سیب‌زمینی؛ با چغندر، تخم‌مرغ و شاه‌ماهی در نمونه.",
+    "contents": "گاو نمک‌سود، سیب‌زمینی، چغندر، تخم‌مرغ، شاه‌ماهی، خیارشور",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-06",
+    "name": "هیمل اون اِرد",
+    "nativeName": "Himmel un Ääd",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "himmel un aeaed"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 420000,
+    "desc": "پوره سیب‌زمینی و سیب با سوسیس خونی خوک و پیاز.",
+    "contents": "سیب‌زمینی، سیب، سوسیس خونی خوک، پیاز، کره",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-07",
+    "name": "مرغ تنوری آلمانی",
+    "nativeName": "Brathähnchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "brathaehnchen"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 470000,
+    "desc": "مرغ برشته با پاپریکا و سیب‌زمینی.",
+    "contents": "مرغ، پاپریکا، کره، نمک، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "de-05-08",
+    "name": "غاز تنوری آلمانی",
+    "nativeName": "Gänsebraten",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "gaensebraten"
+    ],
+    "groups": [
+      "خوراک و غذاهای محلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 790000,
+    "desc": "غاز تنوری با کلم قرمز و دامپلینگ سیب‌زمینی.",
+    "contents": "غاز، سیب، پیاز، کلم قرمز، سیب‌زمینی، نشاسته",
+    "cat": "food"
+  },
+  {
+    "id": "de-06-01",
+    "name": "ماتیاس با سس خانگی",
+    "nativeName": "Matjes nach Hausfrauenart",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "matjes nach hausfrauenart"
+    ],
+    "groups": [
+      "ماهی و غذاهای شمال آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 490000,
+    "desc": "فیله شاه‌ماهی عمل‌آوری‌شده با سس خامه، سیب و پیاز.",
+    "contents": "شاه‌ماهی ماتیاس، خامه ترش، سیب، پیاز، خیارشور",
+    "cat": "food"
+  },
+  {
+    "id": "de-06-02",
+    "name": "پان‌فیش هامبورگی",
+    "nativeName": "Hamburger Pannfisch",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "hamburger pannfisch"
+    ],
+    "groups": [
+      "ماهی و غذاهای شمال آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 550000,
+    "desc": "ماهی تفت‌داده با سیب‌زمینی و سس خردل.",
+    "contents": "ماهی سفید، سیب‌زمینی، خردل، خامه، کره، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "de-06-03",
+    "name": "فیله پلیس فینکن‌وردر",
+    "nativeName": "Finkenwerder Scholle",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "finkenwerder scholle"
+    ],
+    "groups": [
+      "ماهی و غذاهای شمال آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 590000,
+    "desc": "ماهی تخت تفت‌داده با بیکن خوک در نمونه.",
+    "contents": "ماهی پلیس، بیکن خوک، کره، آرد گندم، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "de-06-04",
+    "name": "نان میگوی دریای شمال",
+    "nativeName": "Krabbenbrötchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "krabbenbroetchen"
+    ],
+    "groups": [
+      "ماهی و غذاهای شمال آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 460000,
+    "desc": "نان گرد با میگوی کوچک دریای شمال و سس نمونه.",
+    "contents": "میگوی دریای شمال، نان گندم، کاهو، مایونز تخم‌مرغی، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "de-06-05",
+    "name": "ساندویچ شاه‌ماهی بیسمارک",
+    "nativeName": "Bismarckhering im Brötchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "bismarckhering im broetchen"
+    ],
+    "groups": [
+      "ماهی و غذاهای شمال آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 350000,
+    "desc": "شاه‌ماهی ترشی‌شده در نان با پیاز و خیارشور.",
+    "contents": "شاه‌ماهی، سرکه، نان گندم، پیاز، خیارشور",
+    "cat": "food"
+  },
+  {
+    "id": "de-07-01",
+    "name": "مارچوبه سفید با هلندیز",
+    "nativeName": "Spargel mit Sauce Hollandaise",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "spargel mit sauce hollandaise"
+    ],
+    "groups": [
+      "سبزیجات و مخلفات آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 390000,
+    "desc": "مارچوبه سفید پخته با سیب‌زمینی و سس هلندیز.",
+    "contents": "مارچوبه سفید، سیب‌زمینی، کره، زرده تخم‌مرغ، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "de-07-02",
+    "name": "رایبکوخن با پوره سیب",
+    "nativeName": "Reibekuchen mit Apfelmus",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "reibekuchen mit apfelmus"
+    ],
+    "groups": [
+      "سبزیجات و مخلفات آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 260000,
+    "desc": "پنکیک سیب‌زمینی ترد با پوره سیب.",
+    "contents": "سیب‌زمینی، پیاز، تخم‌مرغ، آرد گندم، سیب، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "de-07-03",
+    "name": "برات‌کارتوفلن",
+    "nativeName": "Bratkartoffeln",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "bratkartoffeln"
+    ],
+    "groups": [
+      "سبزیجات و مخلفات آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 230000,
+    "desc": "سیب‌زمینی تفت‌خورده با پیاز؛ نمونه بدون گوشت.",
+    "contents": "سیب‌زمینی، پیاز، روغن، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "de-07-04",
+    "name": "دامپلینگ سیب‌زمینی آلمانی",
+    "nativeName": "Kartoffelklöße",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "kartoffelkloesse"
+    ],
+    "groups": [
+      "سبزیجات و مخلفات آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 220000,
+    "desc": "دامپلینگ سیب‌زمینی برای همراهی خوراک.",
+    "contents": "سیب‌زمینی، نشاسته سیب‌زمینی، نمک، جوز هندی",
+    "cat": "food"
+  },
+  {
+    "id": "de-07-05",
+    "name": "کلم قرمز آلمانی",
+    "nativeName": "Apfelrotkohl",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "apfelrotkohl"
+    ],
+    "groups": [
+      "سبزیجات و مخلفات آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 210000,
+    "desc": "کلم قرمز آرام‌پز با سیب و سرکه.",
+    "contents": "کلم قرمز، سیب، پیاز، سرکه، شکر، ادویه",
+    "cat": "food"
+  },
+  {
+    "id": "de-07-06",
+    "name": "سس سبز فرانکفورت با تخم‌مرغ",
+    "nativeName": "Frankfurter Grüne Soße mit Eiern",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "frankfurter gruene sosse mit eiern"
+    ],
+    "groups": [
+      "سبزیجات و مخلفات آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 310000,
+    "desc": "سس سرد سبزی‌های معطر با تخم‌مرغ و سیب‌زمینی.",
+    "contents": "سبزی‌های معطر، خامه ترش، ماست، خردل، تخم‌مرغ، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "de-08-01",
+    "name": "سالاد سیب‌زمینی شوابی",
+    "nativeName": "Schwäbischer Kartoffelsalat",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "schwaebischer kartoffelsalat"
+    ],
+    "groups": [
+      "سالادهای آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 210000,
+    "desc": "سالاد سیب‌زمینی گرم با پیاز و عصاره؛ نمونه با عصاره گاو.",
+    "contents": "سیب‌زمینی، پیاز، خردل، سرکه، عصاره گاو، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "de-08-02",
+    "name": "سالاد سیب‌زمینی مایونزی",
+    "nativeName": "Kartoffelsalat mit Mayonnaise",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "kartoffelsalat mit mayonnaise"
+    ],
+    "groups": [
+      "سالادهای آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 220000,
+    "desc": "سالاد سرد سیب‌زمینی با خیارشور و مایونز.",
+    "contents": "سیب‌زمینی، خیارشور، پیاز، مایونز تخم‌مرغی، خردل",
+    "cat": "food"
+  },
+  {
+    "id": "de-08-03",
+    "name": "سالاد وورست",
+    "nativeName": "Wurstsalat",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "wurstsalat"
+    ],
+    "groups": [
+      "سالادهای آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 290000,
+    "desc": "سالاد سوسیس سرد با پیاز و سرکه؛ نمونه حاوی خوک است.",
+    "contents": "سوسیس خوک، پیاز، خیارشور، خردل، سرکه، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "de-08-04",
+    "name": "سالاد کلم آلمانی",
+    "nativeName": "Krautsalat",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "krautsalat"
+    ],
+    "groups": [
+      "سالادهای آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 180000,
+    "desc": "کلم سفید رشته‌ای با زیره و سرکه، بدون مایونز.",
+    "contents": "کلم سفید، زیره، سرکه، شکر، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "de-09-01",
+    "name": "صبحانه کلاسیک آلمانی",
+    "nativeName": "Deutsches Frühstück",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "deutsches fruehstueck"
+    ],
+    "groups": [
+      "صبحانه و میان‌وعده آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 310000,
+    "desc": "نان‌های کوچک با پنیر، مربا و ژامبون خوک؛ نوشیدنی جداگانه.",
+    "contents": "نان گندم و چاودار، پنیر، کره، مربا، ژامبون خوک، تخم‌مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "de-09-02",
+    "name": "اشترامر ماکس",
+    "nativeName": "Strammer Max",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "strammer max"
+    ],
+    "groups": [
+      "صبحانه و میان‌وعده آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 290000,
+    "desc": "نان با ژامبون خوک و تخم‌مرغ نیمرو.",
+    "contents": "نان چاودار و گندم، ژامبون خوک، تخم‌مرغ، کره",
+    "cat": "food"
+  },
+  {
+    "id": "de-09-03",
+    "name": "باوئرن‌فروشتوک",
+    "nativeName": "Bauernfrühstück",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "bauernfruehstueck"
+    ],
+    "groups": [
+      "صبحانه و میان‌وعده آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 330000,
+    "desc": "سیب‌زمینی تفت‌خورده با تخم‌مرغ و بیکن خوک.",
+    "contents": "سیب‌زمینی، تخم‌مرغ، بیکن خوک، پیاز، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "de-09-04",
+    "name": "برُتشن پنیر",
+    "nativeName": "Käsebrötchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "kaesebroetchen"
+    ],
+    "groups": [
+      "صبحانه و میان‌وعده آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 190000,
+    "desc": "نان گرد با پنیر، خیار و گوجه.",
+    "contents": "نان گندم، پنیر، کره، خیار، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-01",
+    "name": "کیک جنگل سیاه",
+    "nativeName": "Schwarzwälder Kirschtorte",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "schwarzwaelder kirschtorte"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 290000,
+    "desc": "کیک شکلاتی با آلبالو و خامه؛ نمونه حاوی کیرش الکلی است.",
+    "contents": "آرد گندم، تخم‌مرغ، کاکائو، خامه، آلبالو، شکر، کیرش",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-02",
+    "name": "کزه‌کوخن آلمانی",
+    "nativeName": "Käsekuchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "kaesekuchen"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 260000,
+    "desc": "کیک پنیر تنوری با کوارک؛ یک برش.",
+    "contents": "کوارک، آرد گندم، کره، تخم‌مرغ، شکر، وانیل",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-03",
+    "name": "روته گروتسه",
+    "nativeName": "Rote Grütze",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "rote gruetze"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 210000,
+    "desc": "دسر میوه‌های قرمز با سس وانیل در نمونه.",
+    "contents": "میوه قرمز، شکر، نشاسته؛ شیر، زرده تخم‌مرغ، وانیل",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-04",
+    "name": "بینن‌اشتیخ",
+    "nativeName": "Bienenstich",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "bienenstich"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 270000,
+    "desc": "کیک مخمری با رویه بادامی و مغز کرم وانیل.",
+    "contents": "آرد گندم، مخمر، شیر، کره، بادام، عسل، تخم‌مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-05",
+    "name": "برلینر",
+    "nativeName": "Berliner Pfannkuchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "berliner pfannkuchen"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 160000,
+    "desc": "دونات بدون حلقه با مغز مربا.",
+    "contents": "آرد گندم، مخمر، شیر، کره، تخم‌مرغ، شکر، مربا",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-06",
+    "name": "دونائووله",
+    "nativeName": "Donauwelle",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "donauwelle"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 260000,
+    "desc": "کیک دولایه وانیل و کاکائو با آلبالو، کرم و شکلات.",
+    "contents": "آرد گندم، تخم‌مرغ، کره، شیر، کاکائو، آلبالو، شکلات",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-07",
+    "name": "تارت سیب اشترُیزل",
+    "nativeName": "Apfelstreuselkuchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "apfelstreuselkuchen"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 240000,
+    "desc": "کیک سیب با خرده‌خمیر کره‌ای رویه.",
+    "contents": "آرد گندم، سیب، کره، تخم‌مرغ، شیر، شکر، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-08",
+    "name": "فرانتس‌برُتشن",
+    "nativeName": "Franzbrötchen",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "franzbroetchen"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 180000,
+    "desc": "شیرینی لایه‌ای دارچینی هامبورگی.",
+    "contents": "آرد گندم، شیر، مخمر، کره، شکر، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "de-10-09",
+    "name": "اشپاگتی‌آیس",
+    "nativeName": "Spaghettieis",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "spaghettieis"
+    ],
+    "groups": [
+      "دسر و شیرینی آلمانی"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 230000,
+    "desc": "بستنی وانیلی به شکل رشته با سس توت‌فرنگی؛ پاستا نیست.",
+    "contents": "بستنی وانیلی حاوی شیر، خامه، توت‌فرنگی، شکلات سفید",
+    "cat": "food"
+  },
+  {
+    "id": "de-11-01",
+    "name": "قهوه فیلتری آلمانی",
+    "nativeName": "Filterkaffee",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "filterkaffee"
+    ],
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 100000,
+    "desc": "قهوه فیلتری؛ یک فنجان، شیر جداگانه.",
+    "contents": "قهوه، آب؛ شیر اختیاری",
+    "cat": "hot"
+  },
+  {
+    "id": "de-11-02",
+    "name": "میلش‌کافه",
+    "nativeName": "Milchkaffee",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "milchkaffee"
+    ],
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 140000,
+    "desc": "قهوه با شیر گرم، سرو در فنجان بزرگ.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "de-11-03",
+    "name": "چای فریزی شرقی",
+    "nativeName": "Ostfriesentee",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "ostfriesentee"
+    ],
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 120000,
+    "desc": "چای سیاه قوی با نبات و خامه جداگانه.",
+    "contents": "چای سیاه، نبات، خامه",
+    "cat": "hot"
+  },
+  {
+    "id": "de-11-04",
+    "name": "چای میوه آلمانی",
+    "nativeName": "Früchtetee",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "fruechtetee"
+    ],
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 95000,
+    "desc": "دم‌نوش میوه خشک، سرو گرم.",
+    "contents": "سیب خشک، گل رز، چای ترش، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "de-12-01",
+    "name": "اشپتسی",
+    "nativeName": "Spezi",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "spezi"
+    ],
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 120000,
+    "desc": "نوشیدنی غیرالکلی ترکیب کولا و نوشابه پرتقالی.",
+    "contents": "کولا، نوشابه پرتقالی، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "de-12-02",
+    "name": "رابارباشورله",
+    "nativeName": "Rhabarberschorle",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "rhabarberschorle"
+    ],
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 120000,
+    "desc": "نوشیدنی ریواس با آب گازدار، بدون الکل.",
+    "contents": "آب یا شربت ریواس، آب گازدار",
+    "cat": "cold"
+  },
+  {
+    "id": "de-12-03",
+    "name": "آب سیب طبیعی آلمانی",
+    "nativeName": "Naturtrüber Apfelsaft",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "naturtrueber apfelsaft"
+    ],
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 120000,
+    "desc": "آب سیب کدر طبیعی، بدون الکل؛ یک لیوان.",
+    "contents": "آب سیب",
+    "cat": "cold"
+  },
+  {
+    "id": "de-13-01",
+    "name": "آبجوی پیلز آلمانی",
+    "nativeName": "Deutsches Pils",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "deutsches pils"
+    ],
+    "groups": [
+      "نوشیدنی‌های الکلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 210000,
+    "desc": "آبجوی الکلی پیلز؛ یک لیوان.",
+    "contents": "مالت جو، رازک، آب، مخمر",
+    "cat": "cold"
+  },
+  {
+    "id": "de-13-02",
+    "name": "آبجوی گندم آلمانی",
+    "nativeName": "Weißbier",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "weissbier"
+    ],
+    "groups": [
+      "نوشیدنی‌های الکلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 230000,
+    "desc": "آبجوی الکلی گندم؛ یک لیوان.",
+    "contents": "مالت گندم و جو، رازک، آب، مخمر",
+    "cat": "cold"
+  },
+  {
+    "id": "de-13-03",
+    "name": "آبجوی کلش",
+    "nativeName": "Kölsch",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "koelsch"
+    ],
+    "groups": [
+      "نوشیدنی‌های الکلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 200000,
+    "desc": "آبجوی الکلی به سبک کلن؛ یک لیوان.",
+    "contents": "مالت جو، رازک، آب، مخمر",
+    "cat": "cold"
+  },
+  {
+    "id": "de-13-04",
+    "name": "رادلر",
+    "nativeName": "Radler",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "radler"
+    ],
+    "groups": [
+      "نوشیدنی‌های الکلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 190000,
+    "desc": "ترکیب آبجو و لیموناد؛ نمونه الکلی است.",
+    "contents": "آبجوی مالت جو، لیموناد گازدار",
+    "cat": "cold"
+  },
+  {
+    "id": "de-13-05",
+    "name": "شراب ریسلینگ آلمانی",
+    "nativeName": "Deutscher Riesling",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "deutscher riesling"
+    ],
+    "groups": [
+      "نوشیدنی‌های الکلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 280000,
+    "desc": "شراب سفید ریسلینگ؛ قیمت نمونه یک لیوان.",
+    "contents": "شراب سفید ریسلینگ",
+    "cat": "cold"
+  },
+  {
+    "id": "de-13-06",
+    "name": "آپفل‌واین",
+    "nativeName": "Apfelwein",
+    "nativeLanguage": "de",
+    "searchTerms": [
+      "apfelwein"
+    ],
+    "groups": [
+      "نوشیدنی‌های الکلی آلمان"
+    ],
+    "cuisines": [
+      "de"
+    ],
+    "markets": [
+      "de"
+    ],
+    "price": 220000,
+    "desc": "نوشیدنی الکلی تخمیری سیب؛ یک لیوان.",
+    "contents": "شراب سیب",
+    "cat": "cold"
+  }
+]

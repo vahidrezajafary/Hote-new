@@ -1,0 +1,1617 @@
+[
+  {
+    "id": "it-01-01",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "بروسکتای گوجه",
+    "nativeName": "Bruschetta al pomodoro",
+    "nativeLanguage": "it",
+    "price": 180000,
+    "desc": "نان برشته با گوجه تازه و ریحان؛ یک بشقاب پیش‌غذا.",
+    "contents": "نان گندم، گوجه، سیر، ریحان، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-01-02",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "آرانچینی راگو",
+    "nativeName": "Arancini al ragù",
+    "nativeLanguage": "it",
+    "price": 280000,
+    "desc": "توپ برنج سوخاری سیسیلی با راگوی گوشت گاو و نخودفرنگی در نمونه.",
+    "contents": "برنج، گوشت گاو، گوجه، نخودفرنگی، پنیر، تخم‌مرغ، آرد و پودر سوخاری گندم",
+    "cat": "food"
+  },
+  {
+    "id": "it-01-03",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سوپلی رومی",
+    "nativeName": "Supplì al telefono",
+    "nativeLanguage": "it",
+    "price": 250000,
+    "desc": "کروکت برنج و گوجه با مغز موزارلای کش‌دار.",
+    "contents": "برنج، گوجه، موزارلا، تخم‌مرغ، پودر سوخاری گندم",
+    "cat": "food"
+  },
+  {
+    "id": "it-01-04",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "بوراتا با گوجه",
+    "nativeName": "Burrata con pomodori",
+    "nativeLanguage": "it",
+    "price": 350000,
+    "desc": "پنیر بوراتا با گوجه و ریحان و روغن زیتون.",
+    "contents": "بوراتا از شیر و خامه، گوجه، ریحان، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-01-05",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پروشوتو و طالبی",
+    "nativeName": "Prosciutto e melone",
+    "nativeLanguage": "it",
+    "price": 390000,
+    "desc": "برش طالبی با پروشوتو؛ فرآوردهٔ عمل‌آوری‌شدهٔ گوشت خوک.",
+    "contents": "طالبی، پروشوتوی خوک",
+    "cat": "food"
+  },
+  {
+    "id": "it-01-06",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ویتللو توناتو",
+    "nativeName": "Vitello tonnato",
+    "nativeLanguage": "it",
+    "price": 480000,
+    "desc": "برش سرد گوشت گوساله با سس تن و کیپر.",
+    "contents": "گوشت گوساله، تن ماهی، آنچوی، تخم‌مرغ، کیپر، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-01-07",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "بشقاب پنیر ایتالیایی",
+    "nativeName": "Tagliere di formaggi",
+    "nativeLanguage": "it",
+    "price": 390000,
+    "desc": "مجموعه پنیرهای نمونه با گردو و عسل، مناسب اشتراک.",
+    "contents": "پارمیجانو، گورگونزولا، پکورینو، گردو، عسل",
+    "cat": "food"
+  },
+  {
+    "id": "it-02-04",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیتزا مارینارا",
+    "nativeName": "Pizza marinara",
+    "nativeLanguage": "it",
+    "price": 320000,
+    "desc": "پیتزای گوجه و سیر بدون پنیر؛ نام مارینارا به معنی وجود غذای دریایی نیست.",
+    "contents": "خمیر گندم، گوجه، سیر، اورگانو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-02-05",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیتزا کاپریچوزا",
+    "nativeName": "Pizza capricciosa",
+    "nativeLanguage": "it",
+    "price": 490000,
+    "desc": "پیتزا با قارچ و کنگرفرنگی و زیتون؛ حاوی ژامبون خوک.",
+    "contents": "خمیر گندم، گوجه، موزارلا، قارچ، کنگرفرنگی، زیتون، ژامبون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "it-02-06",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیتزا چهار فصل",
+    "nativeName": "Pizza quattro stagioni",
+    "nativeLanguage": "it",
+    "price": 490000,
+    "desc": "چهار بخش با قارچ، کنگرفرنگی، زیتون و ژامبون خوک.",
+    "contents": "خمیر گندم، گوجه، موزارلا، قارچ، کنگرفرنگی، زیتون، ژامبون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "it-02-07",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیتزا دیاوولا",
+    "nativeName": "Pizza diavola",
+    "nativeLanguage": "it",
+    "price": 470000,
+    "desc": "پیتزای تند با سالامی خوک و موزارلا.",
+    "contents": "خمیر گندم، گوجه، موزارلا، سالامی تند خوک",
+    "cat": "food"
+  },
+  {
+    "id": "it-02-08",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیتزا پروشوتو و روکولا",
+    "nativeName": "Pizza prosciutto e rucola",
+    "nativeLanguage": "it",
+    "price": 530000,
+    "desc": "پیتزا با پروشوتوی خوک و روکولا که پس از پخت افزوده می‌شوند.",
+    "contents": "خمیر گندم، گوجه، موزارلا، پروشوتوی خوک، روکولا، پارمیجانو",
+    "cat": "food"
+  },
+  {
+    "id": "it-02-09",
+    "groups": [
+      "پیتزا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیتزا ناپولی آنچوی",
+    "nativeName": "Pizza Napoli con acciughe",
+    "nativeLanguage": "it",
+    "price": 450000,
+    "desc": "پیتزای گوجه و موزارلا با آنچوی و کیپر در دستور نمونه.",
+    "contents": "خمیر گندم، گوجه، موزارلا، آنچوی، کیپر، اورگانو",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-01",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپاگتی کربونارا",
+    "nativeName": "Spaghetti alla carbonara",
+    "nativeLanguage": "it",
+    "price": 490000,
+    "desc": "پاستا با تخم‌مرغ و پکورینو و گوانچاله؛ بدون خامه، حاوی گوشت خوک.",
+    "contents": "پاستای گندم، تخم‌مرغ، پکورینو، گوانچاله خوک، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-02",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پاستا کاچو اِ پپه",
+    "nativeName": "Tonnarelli cacio e pepe",
+    "nativeLanguage": "it",
+    "price": 420000,
+    "desc": "تونارلی با سس پکورینو و فلفل سیاه؛ نمونه با پاستای تخم‌مرغی.",
+    "contents": "آرد گندم، تخم‌مرغ، پکورینو، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-03",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "بوکاتینی آماتریچانا",
+    "nativeName": "Bucatini all'amatriciana",
+    "nativeLanguage": "it",
+    "price": 470000,
+    "desc": "پاستای بوکاتینی با گوجه و گوانچاله خوک و پکورینو.",
+    "contents": "پاستای گندم، گوجه، گوانچاله خوک، پکورینو",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-04",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پاستا گریچا",
+    "nativeName": "Pasta alla gricia",
+    "nativeLanguage": "it",
+    "price": 460000,
+    "desc": "پاستا با گوانچاله خوک، پکورینو و فلفل سیاه؛ بدون گوجه.",
+    "contents": "پاستای گندم، گوانچاله خوک، پکورینو، فلفل سیاه",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-05",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "تالیاتله راگوی بولونیا",
+    "nativeName": "Tagliatelle al ragù bolognese",
+    "nativeLanguage": "it",
+    "price": 510000,
+    "desc": "تالیاتله با راگوی آرام‌پز؛ نمونه حاوی گوشت گاو، خوک و شراب است.",
+    "contents": "پاستای تخم‌مرغی گندم، گاو، پانچتای خوک، گوجه، کرفس، هویج، پیاز، شیر، شراب",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-06",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پنه آرابیاتا",
+    "nativeName": "Penne all'arrabbiata",
+    "nativeLanguage": "it",
+    "price": 350000,
+    "desc": "پنه با سس گوجه و سیر و فلفل تند.",
+    "contents": "پاستای گندم، گوجه، سیر، فلفل، جعفری، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-07",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپاگتی آلیو اولیو",
+    "nativeName": "Spaghetti aglio olio e peperoncino",
+    "nativeLanguage": "it",
+    "price": 330000,
+    "desc": "اسپاگتی با سیر، روغن زیتون و فلفل تند.",
+    "contents": "پاستای گندم، سیر، روغن زیتون، فلفل، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-08",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "تروفیه پستو",
+    "nativeName": "Trofie al pesto",
+    "nativeLanguage": "it",
+    "price": 450000,
+    "desc": "پاستای تروفیه با پستوی ریحان و دانه کاج.",
+    "contents": "پاستای گندم، ریحان، دانه کاج، سیر، پارمیجانو، پکورینو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-09",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پاستا آلا نورما",
+    "nativeName": "Pasta alla Norma",
+    "nativeLanguage": "it",
+    "price": 420000,
+    "desc": "پاستای سیسیلی با بادمجان، گوجه و ریکوتای شور.",
+    "contents": "پاستای گندم، بادمجان، گوجه، ریکوتا سالاتا، ریحان",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-10",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپاگتی وونگوله",
+    "nativeName": "Spaghetti alle vongole",
+    "nativeLanguage": "it",
+    "price": 580000,
+    "desc": "اسپاگتی با صدف و سیر؛ دستور نمونه حاوی شراب سفید است.",
+    "contents": "پاستای گندم، صدف وونگوله، سیر، جعفری، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-11",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپاگتی پوتانسکا",
+    "nativeName": "Spaghetti alla puttanesca",
+    "nativeLanguage": "it",
+    "price": 430000,
+    "desc": "اسپاگتی با گوجه، زیتون و کیپر؛ نمونه شامل آنچوی است.",
+    "contents": "پاستای گندم، گوجه، زیتون، کیپر، آنچوی، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "it-03-12",
+    "groups": [
+      "پاستاهای ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اورکیتّه با برگ شلغم",
+    "nativeName": "Orecchiette alle cime di rapa",
+    "nativeLanguage": "it",
+    "price": 440000,
+    "desc": "پاستای گوش‌مانند با سبزی چیمه دی راپا؛ نمونه حاوی آنچوی است.",
+    "contents": "پاستای گندم، چیمه دی راپا، سیر، آنچوی، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "it-04-01",
+    "groups": [
+      "پاستای شکم‌پر و تنوری"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "لازانیای بولونیا",
+    "nativeName": "Lasagne alla bolognese",
+    "nativeLanguage": "it",
+    "price": 520000,
+    "desc": "لایه‌های پاستا و بشامل و راگو؛ نمونه حاوی گوشت گاو و خوک و شراب است.",
+    "contents": "پاستای گندم و تخم‌مرغ، گاو، خوک، شیر، کره، گوجه، کرفس، شراب، پارمیجانو",
+    "cat": "food"
+  },
+  {
+    "id": "it-04-02",
+    "groups": [
+      "پاستای شکم‌پر و تنوری"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "راویولی ریکوتا و اسفناج",
+    "nativeName": "Ravioli ricotta e spinaci",
+    "nativeLanguage": "it",
+    "price": 460000,
+    "desc": "راویولی با مغز ریکوتا و اسفناج، در کره و مریم‌گلی.",
+    "contents": "آرد گندم، تخم‌مرغ، ریکوتا، اسفناج، کره، مریم‌گلی، پارمیجانو",
+    "cat": "food"
+  },
+  {
+    "id": "it-04-03",
+    "groups": [
+      "پاستای شکم‌پر و تنوری"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "تورتلینی در برودو",
+    "nativeName": "Tortellini in brodo",
+    "nativeLanguage": "it",
+    "price": 480000,
+    "desc": "پاستای شکم‌پر در عصاره گوشت؛ مغز نمونه شامل خوک و پروشوتو است.",
+    "contents": "آرد گندم، تخم‌مرغ، گوشت خوک، پروشوتوی خوک، مورتادلای خوک، پارمیجانو، عصاره گوشت",
+    "cat": "food"
+  },
+  {
+    "id": "it-04-04",
+    "groups": [
+      "پاستای شکم‌پر و تنوری"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کانلونی ریکوتا و اسفناج",
+    "nativeName": "Cannelloni ricotta e spinaci",
+    "nativeLanguage": "it",
+    "price": 450000,
+    "desc": "لوله‌های پاستای پرشده با ریکوتا و اسفناج زیر سس گوجه و بشامل.",
+    "contents": "پاستای گندم، ریکوتا، اسفناج، گوجه، شیر، کره، آرد، پارمیجانو",
+    "cat": "food"
+  },
+  {
+    "id": "it-04-05",
+    "groups": [
+      "پاستای شکم‌پر و تنوری"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "نیوکی سورنتینا",
+    "nativeName": "Gnocchi alla sorrentina",
+    "nativeLanguage": "it",
+    "price": 430000,
+    "desc": "نیوکی سیب‌زمینی با گوجه و موزارلا، گراتینه در فر.",
+    "contents": "سیب‌زمینی، آرد گندم، تخم‌مرغ، گوجه، موزارلا، ریحان",
+    "cat": "food"
+  },
+  {
+    "id": "it-04-06",
+    "groups": [
+      "پاستای شکم‌پر و تنوری"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "نیوکی گورگونزولا",
+    "nativeName": "Gnocchi al gorgonzola",
+    "nativeLanguage": "it",
+    "price": 470000,
+    "desc": "نیوکی با سس پنیر گورگونزولا و خامه؛ یک پرس.",
+    "contents": "سیب‌زمینی، آرد گندم، تخم‌مرغ، گورگونزولا، خامه",
+    "cat": "food"
+  },
+  {
+    "id": "it-05-01",
+    "groups": [
+      "ریزوتو و پولنتا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ریزوتو میلانی",
+    "nativeName": "Risotto alla milanese",
+    "nativeLanguage": "it",
+    "price": 490000,
+    "desc": "برنج کرمی زعفرانی با مغز استخوان؛ نمونه حاوی شراب سفید است.",
+    "contents": "برنج ریزوتو، زعفران، مغز استخوان گاو، عصاره گوشت، کره، پارمیجانو، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "it-05-02",
+    "groups": [
+      "ریزوتو و پولنتا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ریزوتو قارچ پورچینی",
+    "nativeName": "Risotto ai funghi porcini",
+    "nativeLanguage": "it",
+    "price": 480000,
+    "desc": "ریزوتوی قارچ پورچینی با کره و پنیر؛ نمونه حاوی شراب سفید است.",
+    "contents": "برنج ریزوتو، قارچ پورچینی، عصاره سبزیجات، کره، پارمیجانو، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "it-05-03",
+    "groups": [
+      "ریزوتو و پولنتا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ریزوتو دریایی",
+    "nativeName": "Risotto ai frutti di mare",
+    "nativeLanguage": "it",
+    "price": 650000,
+    "desc": "ریزوتو با میگو، صدف و ماهی مرکب؛ نمونه حاوی شراب سفید است.",
+    "contents": "برنج، میگو، صدف، ماهی مرکب، عصاره ماهی، گوجه، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "it-05-04",
+    "groups": [
+      "ریزوتو و پولنتا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ریزوتو مارچوبه",
+    "nativeName": "Risotto agli asparagi",
+    "nativeLanguage": "it",
+    "price": 460000,
+    "desc": "ریزوتوی مارچوبه با کره و پارمیجانو؛ نمونه حاوی شراب سفید است.",
+    "contents": "برنج، مارچوبه، عصاره سبزیجات، کره، پارمیجانو، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "it-05-05",
+    "groups": [
+      "ریزوتو و پولنتا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پولنتا با قارچ",
+    "nativeName": "Polenta ai funghi",
+    "nativeLanguage": "it",
+    "price": 340000,
+    "desc": "پوره آرد ذرت با قارچ تفت‌خورده؛ یک پرس.",
+    "contents": "آرد ذرت، قارچ، کره، پارمیجانو، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-01",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اوسوبوکو میلانی",
+    "nativeName": "Ossobuco alla milanese",
+    "nativeLanguage": "it",
+    "price": 750000,
+    "desc": "ماهیچه برش‌خورده گوساله با استخوان و گرِمولاتا؛ نمونه با شراب سفید.",
+    "contents": "ماهیچه گوساله، کرفس، هویج، پیاز، آرد گندم، کره، شراب سفید، جعفری، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-02",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "استیک فلورانسی",
+    "nativeName": "Bistecca alla fiorentina",
+    "nativeLanguage": "it",
+    "price": 980000,
+    "desc": "استیک تی‌بون گاو گریل‌شده؛ قیمت نمونه یک سهم و قابل تنظیم بر اساس وزن.",
+    "contents": "گوشت گاو استخوان‌دار، نمک، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-03",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کتلت میلانی",
+    "nativeName": "Cotoletta alla milanese",
+    "nativeLanguage": "it",
+    "price": 620000,
+    "desc": "برش گوشت گوساله با پوشش سوخاری و سرخ‌شده در کره.",
+    "contents": "گوشت گوساله، تخم‌مرغ، پودر سوخاری گندم، کره",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-04",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سالتیمبوکای رومی",
+    "nativeName": "Saltimbocca alla romana",
+    "nativeLanguage": "it",
+    "price": 590000,
+    "desc": "گوشت گوساله با پروشوتوی خوک و مریم‌گلی؛ نمونه حاوی شراب سفید است.",
+    "contents": "گوساله، پروشوتوی خوک، مریم‌گلی، کره، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-05",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "مرغ کاچاتوره",
+    "nativeName": "Pollo alla cacciatora",
+    "nativeLanguage": "it",
+    "price": 490000,
+    "desc": "مرغ با گوجه، سبزیجات و زیتون؛ دستور نمونه با شراب قرمز.",
+    "contents": "مرغ، گوجه، پیاز، هویج، کرفس، زیتون، رزماری، شراب قرمز",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-06",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "آروستیچینی بره",
+    "nativeName": "Arrosticini",
+    "nativeLanguage": "it",
+    "price": 580000,
+    "desc": "سیخ‌های کوچک گوشت بره کباب‌شده به سبک آبروتزو.",
+    "contents": "گوشت بره، نمک، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-06-07",
+    "groups": [
+      "گوشت و مرغ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پولپته با گوجه",
+    "nativeName": "Polpette al sugo",
+    "nativeLanguage": "it",
+    "price": 440000,
+    "desc": "کوفته ایتالیایی در سس گوجه؛ نمونه با گوشت گاو و خوک.",
+    "contents": "گاو، خوک، تخم‌مرغ، نان گندم، پارمیجانو، گوجه، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "it-07-01",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ماهی سی‌باس تنوری ایتالیایی",
+    "nativeName": "Branzino al forno",
+    "nativeLanguage": "it",
+    "price": 690000,
+    "desc": "سی‌باس تنوری با لیمو، سبزی معطر و سیب‌زمینی.",
+    "contents": "سی‌باس، سیب‌زمینی، لیمو، رزماری، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-07-02",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "دورادوی نمکی",
+    "nativeName": "Orata al sale",
+    "nativeLanguage": "it",
+    "price": 720000,
+    "desc": "ماهی دورادو پخته در پوسته نمک؛ پوسته پیش از سرو برداشته می‌شود.",
+    "contents": "دورادو، نمک درشت، سفیده تخم‌مرغ، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "it-07-03",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "دریایی سرخ‌شده ایتالیایی",
+    "nativeName": "Fritto misto di mare",
+    "nativeLanguage": "it",
+    "price": 650000,
+    "desc": "بشقاب میگو، ماهی مرکب و ماهی ریز سرخ‌شده با لیمو.",
+    "contents": "میگو، ماهی مرکب، ماهی ریز، آرد گندم، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "it-07-04",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ماهی مرکب گریل ایتالیایی",
+    "nativeName": "Calamari alla griglia",
+    "nativeLanguage": "it",
+    "price": 530000,
+    "desc": "ماهی مرکب گریل‌شده با جعفری و لیمو.",
+    "contents": "ماهی مرکب، جعفری، سیر، روغن زیتون، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "it-07-05",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کاد لیوورنو",
+    "nativeName": "Baccalà alla livornese",
+    "nativeLanguage": "it",
+    "price": 590000,
+    "desc": "کاد نمک‌زدایی‌شده در سس گوجه و سیر.",
+    "contents": "ماهی کاد، گوجه، سیر، آرد گندم، روغن زیتون، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "it-07-06",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "صدف فلفلی ناپلی",
+    "nativeName": "Impepata di cozze",
+    "nativeLanguage": "it",
+    "price": 430000,
+    "desc": "صدف بخارپز با فلفل سیاه و لیمو.",
+    "contents": "صدف، فلفل سیاه، لیمو، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "it-08-01",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "مینسترونه",
+    "nativeName": "Minestrone",
+    "nativeLanguage": "it",
+    "price": 240000,
+    "desc": "سوپ سبزیجات و لوبیا با پاستای ریز؛ ترکیب نمونه فصلی.",
+    "contents": "لوبیا، هویج، کرفس، کدو، گوجه، پاستای گندم، عصاره سبزیجات",
+    "cat": "food"
+  },
+  {
+    "id": "it-08-02",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ریبولیتا",
+    "nativeName": "Ribollita",
+    "nativeLanguage": "it",
+    "price": 260000,
+    "desc": "سوپ غلیظ توسکانی با نان، لوبیا و کلم برگ.",
+    "contents": "لوبیای سفید، کلم برگ، نان گندم، هویج، کرفس، پیاز، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "it-08-03",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سوپ پاستا و لوبیا",
+    "nativeName": "Pasta e fagioli",
+    "nativeLanguage": "it",
+    "price": 250000,
+    "desc": "سوپ غلیظ لوبیا و پاستای ریز؛ نمونه بدون گوشت.",
+    "contents": "لوبیا، پاستای گندم، گوجه، کرفس، هویج، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "it-08-04",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پاپا آل پومودورو",
+    "nativeName": "Pappa al pomodoro",
+    "nativeLanguage": "it",
+    "price": 220000,
+    "desc": "سوپ غلیظ نان و گوجه با ریحان، به سبک توسکانی.",
+    "contents": "نان گندم، گوجه، سیر، ریحان، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-09-01",
+    "groups": [
+      "سالاد و سبزیجات ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سالاد کاپرزه",
+    "nativeName": "Insalata caprese",
+    "nativeLanguage": "it",
+    "price": 290000,
+    "desc": "گوجه و موزارلا با ریحان و روغن زیتون.",
+    "contents": "گوجه، موزارلا، ریحان، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-09-02",
+    "groups": [
+      "سالاد و سبزیجات ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سالاد پانزانلا",
+    "nativeName": "Panzanella",
+    "nativeLanguage": "it",
+    "price": 230000,
+    "desc": "سالاد نان توسکانی با گوجه و خیار و پیاز.",
+    "contents": "نان گندم، گوجه، خیار، پیاز، ریحان، سرکه، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-09-03",
+    "groups": [
+      "سالاد و سبزیجات ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سالاد روکولا و پارمیجانو",
+    "nativeName": "Insalata di rucola e parmigiano",
+    "nativeLanguage": "it",
+    "price": 250000,
+    "desc": "روکولا با ورقه‌های پارمیجانو و چاشنی لیمو.",
+    "contents": "روکولا، پارمیجانو، لیمو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-09-04",
+    "groups": [
+      "سالاد و سبزیجات ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پارمیجانای بادمجان",
+    "nativeName": "Parmigiana di melanzane",
+    "nativeLanguage": "it",
+    "price": 390000,
+    "desc": "لایه‌های بادمجان و سس گوجه و پنیر، پخته در فر.",
+    "contents": "بادمجان، گوجه، موزارلا، پارمیجانو، ریحان",
+    "cat": "food"
+  },
+  {
+    "id": "it-09-05",
+    "groups": [
+      "سالاد و سبزیجات ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کاپوناتای سیسیلی",
+    "nativeName": "Caponata",
+    "nativeLanguage": "it",
+    "price": 270000,
+    "desc": "خوراک بادمجان ترش‌وشیرین با کرفس، زیتون و کیپر.",
+    "contents": "بادمجان، کرفس، گوجه، زیتون، کیپر، سرکه، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "it-09-06",
+    "groups": [
+      "سالاد و سبزیجات ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کنگرفرنگی رومی",
+    "nativeName": "Carciofi alla romana",
+    "nativeLanguage": "it",
+    "price": 320000,
+    "desc": "کنگرفرنگی آرام‌پز با سیر و سبزی معطر.",
+    "contents": "کنگرفرنگی، سیر، جعفری، نعنا، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-10-02",
+    "groups": [
+      "نان و ساندویچ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "فوکاچای رزماری",
+    "nativeName": "Focaccia al rosmarino",
+    "nativeLanguage": "it",
+    "price": 170000,
+    "desc": "نان تخت و نرم با روغن زیتون، رزماری و نمک.",
+    "contents": "آرد گندم، مخمر، روغن زیتون، رزماری، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "it-10-03",
+    "groups": [
+      "نان و ساندویچ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پیادینای پروشوتو",
+    "nativeName": "Piadina con prosciutto",
+    "nativeLanguage": "it",
+    "price": 350000,
+    "desc": "نان تخت با پروشوتوی خوک، پنیر و روکولا؛ خمیر نمونه با روغن زیتون.",
+    "contents": "آرد گندم، روغن زیتون، پروشوتوی خوک، پنیر اسکواکرونه، روکولا",
+    "cat": "food"
+  },
+  {
+    "id": "it-10-04",
+    "groups": [
+      "نان و ساندویچ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پنینی کاپرزه",
+    "nativeName": "Panino caprese",
+    "nativeLanguage": "it",
+    "price": 290000,
+    "desc": "ساندویچ موزارلا، گوجه و ریحان در نان ایتالیایی.",
+    "contents": "نان گندم، موزارلا، گوجه، ریحان، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "it-10-05",
+    "groups": [
+      "نان و ساندویچ ایتالیایی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پنینی پورکتا",
+    "nativeName": "Panino con porchetta",
+    "nativeLanguage": "it",
+    "price": 410000,
+    "desc": "ساندویچ برش گوشت خوک تنوری معطر در نان.",
+    "contents": "نان گندم، پورکتای خوک، رازیانه، رزماری، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-03",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کانولی سیسیلی",
+    "nativeName": "Cannoli siciliani",
+    "nativeLanguage": "it",
+    "price": 260000,
+    "desc": "پوسته ترد با ریکوتای شیرین؛ خمیر نمونه حاوی شراب و چربی خوک است.",
+    "contents": "آرد گندم، ریکوتا، شکر، شراب، چربی خوک، پسته",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-04",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ژلاتوی پسته",
+    "nativeName": "Gelato al pistacchio",
+    "nativeLanguage": "it",
+    "price": 220000,
+    "desc": "بستنی ایتالیایی پسته؛ یک سهم نمونه.",
+    "contents": "شیر، خامه، شکر، پسته",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-05",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "سوربت لیموی ایتالیایی",
+    "nativeName": "Sorbetto al limone",
+    "nativeLanguage": "it",
+    "price": 180000,
+    "desc": "سوربت لیمویی؛ دستور نمونه بدون شیر و الکل.",
+    "contents": "آب لیمو، آب، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-06",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کیک کاپرزه شکلاتی",
+    "nativeName": "Torta caprese",
+    "nativeLanguage": "it",
+    "price": 240000,
+    "desc": "کیک شکلات و بادام؛ نمونه بدون آرد گندم، بدون ادعای نبود آلودگی متقاطع.",
+    "contents": "بادام، شکلات، کره، تخم‌مرغ، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-07",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کروستاتای مربا",
+    "nativeName": "Crostata alla confettura",
+    "nativeLanguage": "it",
+    "price": 200000,
+    "desc": "تارت خمیر کره‌ای با مربای میوه.",
+    "contents": "آرد گندم، کره، تخم‌مرغ، شکر، مربا",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-08",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "زبالیونه",
+    "nativeName": "Zabaione",
+    "nativeLanguage": "it",
+    "price": 220000,
+    "desc": "کرم گرم زرده و شکر با شراب مارسالا در دستور نمونه.",
+    "contents": "زرده تخم‌مرغ، شکر، شراب مارسالا",
+    "cat": "food"
+  },
+  {
+    "id": "it-11-09",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "آفوگاتو",
+    "nativeName": "Affogato al caffè",
+    "nativeLanguage": "it",
+    "price": 190000,
+    "desc": "یک سهم ژلاتوی وانیلی با اسپرسوی داغ.",
+    "contents": "ژلاتوی وانیلی حاوی شیر و خامه، قهوه",
+    "cat": "food"
+  },
+  {
+    "id": "it-12-01",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپرسوی ایتالیایی",
+    "nativeName": "Espresso",
+    "nativeLanguage": "it",
+    "price": 90000,
+    "desc": "قهوه عصاره‌گیری‌شده، یک فنجان کوچک.",
+    "contents": "قهوه، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "it-12-02",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "کاپوچینوی ایتالیایی",
+    "nativeName": "Cappuccino",
+    "nativeLanguage": "it",
+    "price": 130000,
+    "desc": "اسپرسو با شیر بخارداده و کف شیر.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "it-12-03",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "ماکیاتوی ایتالیایی",
+    "nativeName": "Caffè macchiato",
+    "nativeLanguage": "it",
+    "price": 100000,
+    "desc": "اسپرسو با مقدار کمی شیر کف‌داده.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "it-12-04",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "لاته ماکیاتو",
+    "nativeName": "Latte macchiato",
+    "nativeLanguage": "it",
+    "price": 140000,
+    "desc": "شیر گرم کف‌داده با اسپرسو، سرو در لیوان.",
+    "contents": "شیر، قهوه",
+    "cat": "hot"
+  },
+  {
+    "id": "it-12-05",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "قهوه ماروچینو",
+    "nativeName": "Marocchino",
+    "nativeLanguage": "it",
+    "price": 135000,
+    "desc": "اسپرسو با کاکائو و کف شیر.",
+    "contents": "قهوه، شیر، کاکائو",
+    "cat": "hot"
+  },
+  {
+    "id": "it-12-06",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "شکلات گرم ایتالیایی",
+    "nativeName": "Cioccolata calda",
+    "nativeLanguage": "it",
+    "price": 150000,
+    "desc": "شکلات گرم غلیظ؛ یک فنجان.",
+    "contents": "شیر، کاکائو، شکر، نشاسته",
+    "cat": "hot"
+  },
+  {
+    "id": "it-13-01",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپرسوی شاکراتو",
+    "nativeName": "Caffè shakerato",
+    "nativeLanguage": "it",
+    "price": 130000,
+    "desc": "اسپرسوی تکان‌داده‌شده با یخ و شکر، بدون الکل.",
+    "contents": "قهوه، یخ، شکر",
+    "cat": "cold"
+  },
+  {
+    "id": "it-13-02",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "لیموناتای ایتالیایی",
+    "nativeName": "Limonata",
+    "nativeLanguage": "it",
+    "price": 110000,
+    "desc": "نوشیدنی سرد لیمویی با آب گازدار در نمونه.",
+    "contents": "آب لیمو، آب گازدار، شکر، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "it-13-03",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "اسپرموتای پرتقال",
+    "nativeName": "Spremuta d'arancia",
+    "nativeLanguage": "it",
+    "price": 130000,
+    "desc": "آب پرتقال تازه؛ یک لیوان.",
+    "contents": "پرتقال",
+    "cat": "cold"
+  },
+  {
+    "id": "it-13-04",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "چینوتو",
+    "nativeName": "Chinotto",
+    "nativeLanguage": "it",
+    "price": 120000,
+    "desc": "نوشابه غیرالکلی با طعم تلخ‌وشیرین مرکبات؛ ترکیب طبق تولیدکننده.",
+    "contents": "آب گازدار، شکر، عصاره چینوتو؛ ترکیب نهایی طبق برچسب",
+    "cat": "cold"
+  },
+  {
+    "id": "it-14-01",
+    "groups": [
+      "نوشیدنی‌های الکلی ایتالیا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "آپرول اسپریتز",
+    "nativeName": "Aperol Spritz",
+    "nativeLanguage": "it",
+    "price": 290000,
+    "desc": "کوکتل الکلی آپرول و پروسکو با سودا.",
+    "contents": "آپرول، پروسکو، سودا، پرتقال، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "it-14-02",
+    "groups": [
+      "نوشیدنی‌های الکلی ایتالیا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "نگرونی",
+    "nativeName": "Negroni",
+    "nativeLanguage": "it",
+    "price": 310000,
+    "desc": "کوکتل الکلی جین، ورموت قرمز و کامپاری.",
+    "contents": "جین، ورموت قرمز، کامپاری، پرتقال، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "it-14-03",
+    "groups": [
+      "نوشیدنی‌های الکلی ایتالیا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "بلینی",
+    "nativeName": "Bellini",
+    "nativeLanguage": "it",
+    "price": 280000,
+    "desc": "کوکتل الکلی پروسکو با پوره هلو.",
+    "contents": "پروسکو، پوره هلو",
+    "cat": "cold"
+  },
+  {
+    "id": "it-14-04",
+    "groups": [
+      "نوشیدنی‌های الکلی ایتالیا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "لیمونچلو",
+    "nativeName": "Limoncello",
+    "nativeLanguage": "it",
+    "price": 210000,
+    "desc": "لیکور الکلی لیمو، سرو سرد در گیلاس کوچک.",
+    "contents": "لیکور لیمونچلو",
+    "cat": "cold"
+  },
+  {
+    "id": "it-14-05",
+    "groups": [
+      "نوشیدنی‌های الکلی ایتالیا"
+    ],
+    "cuisines": [
+      "it"
+    ],
+    "markets": [
+      "it"
+    ],
+    "name": "پروسکو",
+    "nativeName": "Prosecco",
+    "nativeLanguage": "it",
+    "price": 270000,
+    "desc": "شراب گازدار ایتالیایی؛ قیمت نمونه یک لیوان.",
+    "contents": "شراب پروسکو",
+    "cat": "cold"
+  }
+]

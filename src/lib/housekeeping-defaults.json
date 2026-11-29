@@ -1,0 +1,115 @@
+{
+  "department": {
+    "id": "d-housekeeping",
+    "kind": "housekeeping",
+    "name": {
+      "fa": "خانه‌داری",
+      "tr": "Kat hizmetleri",
+      "en": "Housekeeping",
+      "ar": "التدبير المنزلي"
+    },
+    "active": true
+  },
+  "items": [
+    {
+      "id": "hk-clean",
+      "deptId": "d-housekeeping",
+      "cat": "service",
+      "name": {
+        "fa": "نظافت اتاق",
+        "tr": "Oda temizliği",
+        "en": "Room cleaning",
+        "ar": "تنظيف الغرفة"
+      },
+      "desc": {
+        "fa": "درخواست برای اتاق شما؛ زمان انجام با هماهنگی خانه‌داری.",
+        "tr": "Odanız için talep; zamanlama kat hizmetleriyle koordine edilir.",
+        "en": "A request for your room; timing is coordinated with housekeeping.",
+        "ar": "طلب لغرفتك؛ يتم تنسيق الموعد مع خدمة الغرف."
+      },
+      "price": 0,
+      "active": true,
+      "image": "/service-images/housekeeping/hk-clean.jpg"
+    },
+    {
+      "id": "hk-towels",
+      "deptId": "d-housekeeping",
+      "cat": "service",
+      "name": {
+        "fa": "تعویض حوله",
+        "tr": "Havlu değişimi",
+        "en": "Fresh towels",
+        "ar": "تغيير المناشف"
+      },
+      "desc": {
+        "fa": "درخواست برای اتاق شما؛ زمان انجام با هماهنگی خانه‌داری.",
+        "tr": "Odanız için talep; zamanlama kat hizmetleriyle koordine edilir.",
+        "en": "A request for your room; timing is coordinated with housekeeping.",
+        "ar": "طلب لغرفتك؛ يتم تنسيق الموعد مع خدمة الغرف."
+      },
+      "price": 0,
+      "active": true,
+      "image": "/service-images/housekeeping/hk-towels.jpg"
+    },
+    {
+      "id": "hk-linen",
+      "deptId": "d-housekeeping",
+      "cat": "service",
+      "name": {
+        "fa": "تعویض ملحفه",
+        "tr": "Çarşaf değişimi",
+        "en": "Fresh bed linen",
+        "ar": "تغيير أغطية السرير"
+      },
+      "desc": {
+        "fa": "درخواست برای اتاق شما؛ زمان انجام با هماهنگی خانه‌داری.",
+        "tr": "Odanız için talep; zamanlama kat hizmetleriyle koordine edilir.",
+        "en": "A request for your room; timing is coordinated with housekeeping.",
+        "ar": "طلب لغرفتك؛ يتم تنسيق الموعد مع خدمة الغرف."
+      },
+      "price": 0,
+      "active": true,
+      "image": "/service-images/housekeeping/hk-linen.jpg"
+    },
+    {
+      "id": "hk-amenities",
+      "deptId": "d-housekeeping",
+      "cat": "service",
+      "name": {
+        "fa": "لوازم بهداشتی اتاق",
+        "tr": "Banyo malzemeleri",
+        "en": "Bathroom amenities",
+        "ar": "مستلزمات الحمام"
+      },
+      "desc": {
+        "fa": "درخواست برای اتاق شما؛ زمان انجام با هماهنگی خانه‌داری.",
+        "tr": "Odanız için talep; zamanlama kat hizmetleriyle koordine edilir.",
+        "en": "A request for your room; timing is coordinated with housekeeping.",
+        "ar": "طلب لغرفتك؛ يتم تنسيق الموعد مع خدمة الغرف."
+      },
+      "price": 0,
+      "active": true,
+      "image": "/service-images/housekeeping/hk-amenities.jpg"
+    },
+    {
+      "id": "hk-trash",
+      "deptId": "d-housekeeping",
+      "cat": "service",
+      "name": {
+        "fa": "جمع‌آوری زباله",
+        "tr": "Çöp toplama",
+        "en": "Empty waste bins",
+        "ar": "جمع النفايات"
+      },
+      "desc": {
+        "fa": "درخواست برای اتاق شما؛ زمان انجام با هماهنگی خانه‌داری.",
+        "tr": "Odanız için talep; zamanlama kat hizmetleriyle koordine edilir.",
+        "en": "A request for your room; timing is coordinated with housekeeping.",
+        "ar": "طلب لغرفتك؛ يتم تنسيق الموعد مع خدمة الغرف."
+      },
+      "price": 0,
+      "active": true,
+      "image": "/service-images/housekeeping/hk-trash.jpg"
+    }
+  ]
+}

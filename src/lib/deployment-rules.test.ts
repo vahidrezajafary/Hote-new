@@ -1,0 +1,5 @@
+import { expect, it } from "vitest";
+import { domainSettingsSchema, publicStorageUrl } from "./deployment-rules";
+it("blocks IP, shell and URL input as domain", () => { for (const domain of ["127.0.0.1", "https://hotel.test", "hotel.test;reboot", "localhost"]) expect(domainSettingsSchema.safeParse({ domain, email: "owner@example.com", terms: true, domainOnly: true }).success).toBe(false); });
+it("requires consent before certificate configuration", () => { expect(domainSettingsSchema.safeParse({ domain: "hotel.example.com", email: "owner@example.com", terms: false, domainOnly: true }).success).toBe(false); });
+it("rewrites only local storage URL, preserving signed query", () => { expect(publicStorageUrl("http://gateway:8080/storage/v1/object/sign/a?token=xyz", "http://gateway:8080")).toBe("/supabase/storage/v1/object/sign/a?token=xyz"); expect(publicStorageUrl("https://external.example/image.jpg", "http://gateway:8080")).toBe("https://external.example/image.jpg"); });

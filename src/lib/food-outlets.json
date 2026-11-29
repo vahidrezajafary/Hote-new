@@ -1,0 +1,5024 @@
+{
+  "overrides": {
+    "tr-01-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-01-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-01": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-02": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-05": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-07": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-02-08": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-03-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-01": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-02": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-05": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-07": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-04-08": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-01": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-02": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-05": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-07": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-05-08": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-06-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-07-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-08-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-01": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-02": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-03": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-04": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-05": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-06": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-07": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-09-08": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-01": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-02": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-03": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-04": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-05": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-06": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-07": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-10-08": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-11-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-01": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-02": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-03": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-05": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-06": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-07": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-12-08": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-13-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-14-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-15-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge",
+        "fastfood"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "tr-16-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-01-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-16": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-01-17": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-02-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-16": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-03-17": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-16": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-17": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-18": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-19": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-04-20": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-05-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-06": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-06-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-12": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-06-13": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-06-14": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-06-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-16": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-17": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-18": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-19": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-06-20": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-07-16": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-08-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-09-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-10-01": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-02": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-03": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-04": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-10-05": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-10-06": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-07": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-08": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-09": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-10": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-10-11": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-12": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-13": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-14": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-15": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-16": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-17": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-10-18": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-11-05": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-11-06": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-11-07": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-11-08": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-11-09": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-11-10": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-11-11": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-11-12": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-11-13": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-11-14": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-11-15": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-01": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-02": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-03": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-04": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-05": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-06": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-07": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-08": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-09": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-12-10": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-12-11": {
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    },
+    "food-13-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-05": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-06": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-16": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-17": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-13-18": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-01": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-02": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-03": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-04": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-07": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-08": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-09": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-10": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-11": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-12": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-13": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-14": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-14-15": {
+      "outlets": [
+        "restaurant"
+      ]
+    },
+    "food-15-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-09": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-10": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-11": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-12": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-13": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-14": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-15": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-15-16": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-16-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-16-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-16-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-16-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-16-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-16-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-16-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-16-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-16-09": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "food-16-10": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-16-11": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-17-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-05": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-17-06": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-07": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge",
+        "fastfood"
+      ]
+    },
+    "food-17-08": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-09": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-10": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-11": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-12": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-13": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-14": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-15": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-16": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ]
+    },
+    "food-17-17": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-18-01": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-18-02": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-18-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-18-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-05": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-07": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-08": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-09": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-18-10": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "food-18-11": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-12": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-13": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-14": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "food-18-15": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ]
+    },
+    "us-01-01": {
+      "outlets": [
+        "restaurant",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-01-02": {
+      "outlets": [
+        "restaurant",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-01-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-01-05": {
+      "outlets": [
+        "restaurant",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-01-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "cafe"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-04-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-04-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-04-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-10-03": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-12-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-12-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-12-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-12-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-11-09": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-13-03": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-13-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-13-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-14-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-14-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-07-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-10-04": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-10-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "it-01-01": {
+      "outlets": [
+        "restaurant",
+        "lounge",
+        "cafe"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-11-01": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-11-02": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "us-02-06": {
+      "outlets": [
+        "restaurant",
+        "fastfood",
+        "cafe"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ]
+    },
+    "es-10-04": {
+      "outlets": [
+        "restaurant",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-07-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-08-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-08-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-05-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-07": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-06-04": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-04": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "us-02-04": {
+      "outlets": [
+        "restaurant"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-10-05": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-07-01": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-09-01": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-08-05": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-06": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-12-05": {
+      "outlets": [
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-05-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-07": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-08": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-06-05": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-06": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-05-01": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-10-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-07-06": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-05": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-07-04": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-09-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-03": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-09-04": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-09-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-12-03": {
+      "outlets": [
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-04": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-06-02": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-12-02": {
+      "outlets": [
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-10-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-02": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-03-01": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-07-05": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-06-06": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-10-04": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-06-01": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-12-04": {
+      "outlets": [
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-07-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-05": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-12-01": {
+      "outlets": [
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-08-04": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-08-01": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-06-03": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-09-05": {
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "outlet-02-01": {
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "markets": [
+        "tr"
+      ]
+    },
+    "it-03-06": {
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "restaurant",
+        "lounge"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "outlet-01-01",
+      "name": "ساندویچ بندری",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 240000,
+      "desc": "سوسیس گوشت گاو با پیاز و سس تند؛ یک ساندویچ.",
+      "contents": "سوسیس گاو، نان گندم، پیاز، رب گوجه، فلفل",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-02",
+      "name": "ساندویچ فلافل",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 190000,
+      "desc": "فلافل نخود با سبزیجات و سس ارده در نان.",
+      "contents": "نخود، نان گندم، جعفری، گوجه، خیارشور، ارده کنجد",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-03",
+      "name": "ساندویچ کتلت",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 260000,
+      "desc": "کتلت گوشت و سیب‌زمینی با گوجه و خیارشور.",
+      "contents": "گوشت گاو، سیب‌زمینی، تخم‌مرغ، نان گندم، گوجه، خیارشور",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-04",
+      "name": "ساندویچ کوکو سبزی",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 220000,
+      "desc": "لقمه کوکو سبزی با سبزیجات تازه.",
+      "contents": "تخم‌مرغ، سبزی کوکو، نان گندم، گوجه، خیارشور",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-05",
+      "name": "ساندویچ مرغ و قارچ",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 320000,
+      "desc": "مرغ گریل با قارچ و پنیر، در نان.",
+      "contents": "مرغ، قارچ، پنیر، نان گندم، پیاز، سس مایونز تخم‌مرغی",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-06",
+      "name": "ساندویچ ژامبون بوقلمون",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 290000,
+      "desc": "ژامبون بوقلمون با کاهو و گوجه؛ نوع گوشت در نمونه مشخص است.",
+      "contents": "ژامبون بوقلمون، نان گندم، کاهو، گوجه، پنیر، مایونز",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-07",
+      "name": "ساندویچ رست‌بیف",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 420000,
+      "desc": "گوشت گاو آرام‌پز و ورقه‌شده با قارچ و پنیر.",
+      "contents": "گوشت گاو، نان گندم، قارچ، پنیر، پیاز، خردل",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-01-08",
+      "name": "هات‌داگ گوشت گاو",
+      "groups": [
+        "ساندویچ و لقمه"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 270000,
+      "desc": "هات‌داگ گاو در نان با سس و خیارشور.",
+      "contents": "سوسیس گاو، نان گندم، خیارشور، خردل، سس گوجه",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-01",
+      "name": "تست پنیر ترکی",
+      "nativeName": "Kaşarlı tost",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 220000,
+      "desc": "نان تست برشته با پنیر کاشار؛ یک ساندویچ.",
+      "contents": "نان گندم، پنیر کاشار، کره",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-02",
+      "name": "تست سوجوک ترکی",
+      "nativeName": "Sucuklu tost",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 270000,
+      "desc": "تست پنیر و سوجوک؛ نمونه با سوجوک گوشت گاو.",
+      "contents": "نان گندم، پنیر کاشار، سوجوک گاو، کره",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-03",
+      "name": "تست آیوالیک",
+      "nativeName": "Ayvalık tostu",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 340000,
+      "desc": "ساندویچ گرم پنیر و فرآورده گوشت با ترشی؛ نمونه از گاو و بوقلمون.",
+      "contents": "نان گندم، کاشار، سوجوک گاو، سالامی بوقلمون، خیارشور، گوجه، مایونز",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-04",
+      "name": "کومرو ازمیر",
+      "nativeName": "İzmir kumru",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 330000,
+      "desc": "ساندویچ گرم در نان کنجدی؛ نمونه با سوسیس گاو و پنیر.",
+      "contents": "نان گندم و کنجد، سوسیس گاو، سالامی بوقلمون، کاشار، گوجه",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-05",
+      "name": "ایسلاک برگر",
+      "nativeName": "Islak hamburger",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 240000,
+      "desc": "برگر کوچک گوشت گاو با نان نرم آغشته به سس گوجه و سیر.",
+      "contents": "گوشت گاو، نان گندم، گوجه، سیر، کره",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-06",
+      "name": "اکمک کوفته",
+      "nativeName": "Köfte ekmek",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 320000,
+      "desc": "کوفته گریل در نان با پیاز و گوجه.",
+      "contents": "گوشت گاو، پیاز، نان گندم، گوجه، جعفری، ادویه",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-02-07",
+      "name": "دوروم چی‌کوفته بدون گوشت",
+      "nativeName": "Etsiz çiğ köfte dürüm",
+      "nativeLanguage": "tr",
+      "groups": [
+        "ساندویچ‌های ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "fastfood",
+        "cafe",
+        "lounge"
+      ],
+      "price": 230000,
+      "desc": "لقمه بلغور ادویه‌دار بدون گوشت با سبزی و چاشنی انار.",
+      "contents": "بلغور گندم، رب گوجه، فلفل ایزوت، کاهو، جعفری، نان گندم، سس انار",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-03-01",
+      "name": "آمریکانو",
+      "nativeName": "Americano",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 100000,
+      "desc": "اسپرسو با آب داغ؛ یک فنجان.",
+      "contents": "قهوه، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-02",
+      "name": "لاته ساده",
+      "nativeName": "Caffè latte",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 140000,
+      "desc": "اسپرسو با شیر بخارداده و کف لطیف.",
+      "contents": "قهوه، شیر",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-03",
+      "name": "فلت‌وایت",
+      "nativeName": "Flat white",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 145000,
+      "desc": "اسپرسو با شیر و لایه نازک کف.",
+      "contents": "قهوه، شیر",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-04",
+      "name": "قهوه فرانسه دمی",
+      "nativeName": "Filtre kahve",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 110000,
+      "desc": "قهوه فیلتری دمی، بدون شیر در نمونه.",
+      "contents": "قهوه، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-05",
+      "name": "هات‌چاکلت کلاسیک",
+      "nativeName": "Sıcak çikolata",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 150000,
+      "desc": "نوشیدنی گرم شکلات و شیر.",
+      "contents": "شکلات، شیر، شکر",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-06",
+      "name": "وایت‌چاکلت گرم",
+      "nativeName": "Beyaz sıcak çikolata",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 155000,
+      "desc": "شیر گرم با شکلات سفید.",
+      "contents": "شیر، شکلات سفید",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-07",
+      "name": "چای ماسالا",
+      "nativeName": "Masala çayı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 130000,
+      "desc": "چای شیری با ادویه‌های گرم؛ یک فنجان.",
+      "contents": "چای سیاه، شیر، هل، دارچین، زنجبیل، شکر",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-03-08",
+      "name": "شیر عسل گرم",
+      "nativeName": "Ballı süt",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی گرم"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 100000,
+      "desc": "شیر گرم با عسل؛ یک فنجان.",
+      "contents": "شیر، عسل",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-04-01",
+      "name": "چای ایرانی",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 65000,
+      "desc": "چای سیاه دم‌کشیده؛ قند جداگانه.",
+      "contents": "چای سیاه، آب، قند",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-04-02",
+      "name": "چای زعفران",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 95000,
+      "desc": "چای سیاه با زعفران دم‌کرده.",
+      "contents": "چای سیاه، زعفران، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-04-03",
+      "name": "دمنوش گل‌گاوزبان و لیمو",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 95000,
+      "desc": "دم‌نوش گل‌گاوزبان و لیموعمانی؛ بدون ادعای درمانی.",
+      "contents": "گل‌گاوزبان، لیموعمانی، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-04-04",
+      "name": "دمنوش به‌لیمو",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 85000,
+      "desc": "دم‌نوش برگ به‌لیمو؛ عسل جداگانه.",
+      "contents": "به‌لیمو، آب، عسل اختیاری",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-04-05",
+      "name": "دمنوش سیب و دارچین",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 90000,
+      "desc": "دم‌کرده سیب خشک و دارچین.",
+      "contents": "سیب خشک، دارچین، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-05-01",
+      "name": "چای سیب ترکی",
+      "nativeName": "Elma çayı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 85000,
+      "desc": "دم‌نوش سیب خشک با دارچین؛ یک فنجان.",
+      "contents": "سیب خشک، دارچین، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-05-02",
+      "name": "چای بابونه ترکی",
+      "nativeName": "Papatya çayı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 85000,
+      "desc": "دم‌نوش بابونه، سرو گرم.",
+      "contents": "بابونه، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-05-03",
+      "name": "چای رز هیپ ترکی",
+      "nativeName": "Kuşburnu çayı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "چای و دمنوش"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 90000,
+      "desc": "دم‌نوش میوه گل نسترن با طعم ترش ملایم.",
+      "contents": "میوه نسترن، آب",
+      "cat": "hot"
+    },
+    {
+      "id": "outlet-06-01",
+      "name": "آیس‌آمریکانو",
+      "nativeName": "Buzlu Americano",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی سرد"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 110000,
+      "desc": "اسپرسو با آب سرد و یخ.",
+      "contents": "قهوه، آب، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-06-02",
+      "name": "آیس‌لاته",
+      "nativeName": "Buzlu latte",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی سرد"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 150000,
+      "desc": "اسپرسو با شیر سرد و یخ.",
+      "contents": "قهوه، شیر، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-06-03",
+      "name": "آیس‌موکا",
+      "nativeName": "Buzlu mocha",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی سرد"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 165000,
+      "desc": "قهوه سرد با شیر و شکلات.",
+      "contents": "قهوه، شیر، شکلات، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-06-04",
+      "name": "فراپه قهوه",
+      "nativeName": "Kahveli frappe",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی سرد"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 170000,
+      "desc": "قهوه و شیر مخلوط‌شده با یخ؛ خامه در نمونه.",
+      "contents": "قهوه، شیر، شکر، یخ، خامه",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-06-05",
+      "name": "آیس‌تی هلو",
+      "nativeName": "Şeftalili buzlu çay",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی سرد"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 120000,
+      "desc": "چای سرد با پوره هلو و یخ.",
+      "contents": "چای سیاه، هلو، شکر، آب، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-06-06",
+      "name": "آیس‌تی لیمو",
+      "nativeName": "Limonlu buzlu çay",
+      "nativeLanguage": "tr",
+      "groups": [
+        "قهوه و نوشیدنی سرد"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 110000,
+      "desc": "چای سرد با لیمو و یخ.",
+      "contents": "چای سیاه، لیمو، شکر، آب، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-07-01",
+      "name": "شیک توت‌فرنگی",
+      "nativeName": "Çilekli milkshake",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیک و اسموتی"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 180000,
+      "desc": "شیر و بستنی با توت‌فرنگی.",
+      "contents": "شیر، بستنی وانیلی، توت‌فرنگی",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-07-02",
+      "name": "شیک موز",
+      "nativeName": "Muzlu milkshake",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیک و اسموتی"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 170000,
+      "desc": "شیر و بستنی وانیلی با موز.",
+      "contents": "شیر، بستنی وانیلی، موز",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-07-03",
+      "name": "شیک کره بادام‌زمینی",
+      "nativeName": "Fıstık ezmeli milkshake",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیک و اسموتی"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 200000,
+      "desc": "شیک شیر و بستنی با کره بادام‌زمینی.",
+      "contents": "شیر، بستنی، کره بادام‌زمینی",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-07-04",
+      "name": "شیک پسته",
+      "nativeName": "Antep fıstıklı milkshake",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیک و اسموتی"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 230000,
+      "desc": "شیک شیر و بستنی با پسته.",
+      "contents": "شیر، بستنی، پسته",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-07-05",
+      "name": "اسموتی انبه و موز",
+      "nativeName": "Mango muz smoothie",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیک و اسموتی"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 180000,
+      "desc": "انبه و موز با ماست و یخ.",
+      "contents": "انبه، موز، ماست، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-07-06",
+      "name": "اسموتی توت‌های قرمز",
+      "nativeName": "Orman meyveli smoothie",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیک و اسموتی"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 190000,
+      "desc": "مخلوط توت‌ها و موز با آب؛ نمونه بدون لبنیات.",
+      "contents": "توت‌فرنگی، تمشک، موز، آب، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-08-01",
+      "name": "موهیتو بدون الکل",
+      "nativeName": "Alkolsüz mojito",
+      "nativeLanguage": "tr",
+      "groups": [
+        "موکتل بدون الکل"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 150000,
+      "desc": "نوشیدنی نعنا و لیمو با سودا؛ بدون الکل.",
+      "contents": "نعنا، لیمو، شکر، آب گازدار، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-08-02",
+      "name": "بری‌موهیتو بدون الکل",
+      "nativeName": "Alkolsüz orman meyveli mojito",
+      "nativeLanguage": "tr",
+      "groups": [
+        "موکتل بدون الکل"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 170000,
+      "desc": "موهیتوی میوه‌های قرمز با نعنا؛ بدون الکل.",
+      "contents": "میوه‌های قرمز، نعنا، لیمو، شکر، سودا، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-08-03",
+      "name": "پیناکولادای بدون الکل",
+      "nativeName": "Alkolsüz piña colada",
+      "nativeLanguage": "tr",
+      "groups": [
+        "موکتل بدون الکل"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 190000,
+      "desc": "نوشیدنی آناناس و نارگیل؛ بدون الکل.",
+      "contents": "آناناس، شیر نارگیل، کرم نارگیل، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-08-04",
+      "name": "موکتل انار و رزماری",
+      "nativeName": "Nar biberiye mocktail",
+      "nativeLanguage": "tr",
+      "groups": [
+        "موکتل بدون الکل"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 170000,
+      "desc": "آب انار و لیمو با سودا و رزماری؛ بدون الکل.",
+      "contents": "آب انار، لیمو، رزماری، سودا، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-08-05",
+      "name": "موکتل خیار و لیمو",
+      "nativeName": "Salatalık limon mocktail",
+      "nativeLanguage": "tr",
+      "groups": [
+        "موکتل بدون الکل"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 150000,
+      "desc": "خیار و لیمو با سودا و نعنا؛ بدون الکل.",
+      "contents": "خیار، لیمو، نعنا، سودا، یخ",
+      "cat": "cold"
+    },
+    {
+      "id": "outlet-09-01",
+      "name": "کیک هویج و گردو",
+      "nativeName": "Havuçlu cevizli kek",
+      "nativeLanguage": "tr",
+      "groups": [
+        "کیک و شیرینی کافه"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 180000,
+      "desc": "کیک هویج با گردو و دارچین؛ یک برش.",
+      "contents": "آرد گندم، تخم‌مرغ، هویج، گردو، روغن، شکر، دارچین",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-09-02",
+      "name": "کیک لیمویی",
+      "nativeName": "Limonlu kek",
+      "nativeLanguage": "tr",
+      "groups": [
+        "کیک و شیرینی کافه"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 160000,
+      "desc": "کیک با عطر لیمو؛ یک برش.",
+      "contents": "آرد گندم، تخم‌مرغ، شیر، کره، شکر، لیمو",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-09-03",
+      "name": "کوکی شکلاتی",
+      "nativeName": "Çikolatalı kurabiye",
+      "nativeLanguage": "tr",
+      "groups": [
+        "کیک و شیرینی کافه"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 110000,
+      "desc": "کوکی کره‌ای با تکه‌های شکلات؛ یک عدد.",
+      "contents": "آرد گندم، کره، تخم‌مرغ، شکلات، شکر",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-09-04",
+      "name": "کروسان کره‌ای",
+      "nativeName": "Tereyağlı kruvasan",
+      "nativeLanguage": "tr",
+      "groups": [
+        "کیک و شیرینی کافه"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 150000,
+      "desc": "شیرینی لایه‌ای کره‌ای؛ یک عدد.",
+      "contents": "آرد گندم، شیر، کره، مخمر، شکر، تخم‌مرغ رومال",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-09-05",
+      "name": "وافل میوه و شکلات",
+      "nativeName": "Meyveli çikolatalı waffle",
+      "nativeLanguage": "tr",
+      "groups": [
+        "کیک و شیرینی کافه"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 260000,
+      "desc": "وافل با میوه تازه و سس شکلات.",
+      "contents": "آرد گندم، شیر، تخم‌مرغ، کره، موز، توت‌فرنگی، شکلات",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-10-02",
+      "name": "تریلچه",
+      "nativeName": "Trileçe",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیرینی کافه ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 230000,
+      "desc": "کیک خیس‌شده در ترکیب شیر با رویه کارامل.",
+      "contents": "آرد گندم، تخم‌مرغ، شیر، خامه، شیر تغلیظ‌شده، شکر",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-10-03",
+      "name": "مگنولیا ترکی",
+      "nativeName": "Magnolia tatlısı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیرینی کافه ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 220000,
+      "desc": "دسر لیوانی کرم وانیل، بیسکویت و میوه.",
+      "contents": "شیر، خامه، زرده تخم‌مرغ، نشاسته، بیسکویت گندم، توت‌فرنگی",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-10-04",
+      "name": "پواچا پنیر",
+      "nativeName": "Peynirli poğaça",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیرینی کافه ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 130000,
+      "desc": "نان نرم کوچک با مغز پنیر.",
+      "contents": "آرد گندم، شیر، مخمر، تخم‌مرغ، کره، پنیر",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-10-05",
+      "name": "آچما",
+      "nativeName": "Açma",
+      "nativeLanguage": "tr",
+      "groups": [
+        "شیرینی کافه ترکی"
+      ],
+      "cuisines": [
+        "tr"
+      ],
+      "markets": [
+        "tr"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 110000,
+      "desc": "نان حلقه‌ای نرم مناسب صبحانه و چای.",
+      "contents": "آرد گندم، شیر، مخمر، روغن، تخم‌مرغ رومال، کنجد",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-11-01",
+      "name": "صبحانه ایرانی",
+      "groups": [
+        "صبحانه و غذای سبک"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 290000,
+      "desc": "سینی نان و پنیر و گردو و مربا؛ نوشیدنی جداگانه.",
+      "contents": "نان گندم، پنیر، گردو، کره، مربا، خیار، گوجه",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-11-02",
+      "name": "املت گوجه ایرانی",
+      "groups": [
+        "صبحانه و غذای سبک"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 230000,
+      "desc": "تخم‌مرغ با گوجه تفت‌خورده، همراه نان.",
+      "contents": "تخم‌مرغ، گوجه، روغن، نان گندم",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-11-03",
+      "name": "عدسی صبحانه",
+      "groups": [
+        "صبحانه و غذای سبک"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 190000,
+      "desc": "خوراک عدس با سیب‌زمینی و پیاز، همراه نان.",
+      "contents": "عدس، سیب‌زمینی، پیاز، زیره، نان گندم",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-11-04",
+      "name": "خوراک لوبیا صبحانه",
+      "groups": [
+        "صبحانه و غذای سبک"
+      ],
+      "cuisines": [
+        "ir"
+      ],
+      "markets": [
+        "ir"
+      ],
+      "outlets": [
+        "cafe",
+        "lounge"
+      ],
+      "price": 210000,
+      "desc": "لوبیا چیتی با قارچ و گوجه؛ نمونه بدون گوشت.",
+      "contents": "لوبیا چیتی، قارچ، گوجه، پیاز، نان گندم",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-12-01",
+      "name": "سینی مینی‌ساندویچ مرغ",
+      "nativeName": "Mini tavuk sandviç tabağı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "بشقاب اشتراکی و فینگرفود"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "lounge"
+      ],
+      "price": 420000,
+      "desc": "شش لقمه کوچک مرغ برای اشتراک؛ تعداد نمونه قابل تغییر.",
+      "contents": "مرغ، نان گندم، کاهو، گوجه، مایونز تخم‌مرغی",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-12-02",
+      "name": "رول سبزیجات و پنیر",
+      "nativeName": "Sebzeli peynirli dürüm lokmaları",
+      "nativeLanguage": "tr",
+      "groups": [
+        "بشقاب اشتراکی و فینگرفود"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "lounge"
+      ],
+      "price": 320000,
+      "desc": "رول‌های کوچک نان با پنیر و سبزیجات.",
+      "contents": "نان گندم، پنیر خامه‌ای، خیار، فلفل، کاهو",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-12-03",
+      "name": "سینی پنیر و میوه",
+      "nativeName": "Peynir ve meyve tabağı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "بشقاب اشتراکی و فینگرفود"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "lounge"
+      ],
+      "price": 390000,
+      "desc": "بشقاب پنیر، میوه، گردو و کراکر برای اشتراک.",
+      "contents": "پنیر، سیب، انگور، گردو، کراکر گندم",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-12-04",
+      "name": "سینی دیپ و سبزیجات",
+      "nativeName": "Dip sos ve sebze tabağı",
+      "nativeLanguage": "tr",
+      "groups": [
+        "بشقاب اشتراکی و فینگرفود"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "lounge"
+      ],
+      "price": 320000,
+      "desc": "دیپ ماست و دیپ نخود با سبزیجات خام و نان.",
+      "contents": "ماست، نخود، ارده کنجد، خیار، هویج، فلفل، نان گندم",
+      "cat": "food"
+    },
+    {
+      "id": "outlet-12-05",
+      "name": "سیخ کوچک مرغ گریل",
+      "nativeName": "Mini tavuk şiş",
+      "nativeLanguage": "tr",
+      "groups": [
+        "بشقاب اشتراکی و فینگرفود"
+      ],
+      "cuisines": [
+        "international"
+      ],
+      "markets": [
+        "ir",
+        "tr"
+      ],
+      "outlets": [
+        "lounge"
+      ],
+      "price": 390000,
+      "desc": "سیخ‌های کوچک مرغ با سبزیجات؛ سهم اشتراکی نمونه.",
+      "contents": "مرغ، ماست، لیمو، فلفل، پیاز، ادویه",
+      "cat": "food"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+CREATE POLICY hotel_menu_images_server_only ON storage.objects AS RESTRICTIVE FOR ALL TO anon, authenticated USING (bucket_id <> 'hotel-menu-images') WITH CHECK (bucket_id <> 'hotel-menu-images');

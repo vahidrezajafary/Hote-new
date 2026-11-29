@@ -1,0 +1,1845 @@
+[
+  {
+    "id": "es-01-01",
+    "name": "پاتاتاس براواس",
+    "nativeName": "Patatas bravas",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 180000,
+    "desc": "سیب‌زمینی طلایی با سس گوجه و پاپریکای تند؛ یک بشقاب تاپاس.",
+    "contents": "سیب‌زمینی، گوجه، سیر، پاپریکا، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-02",
+    "name": "پاتاتاس آلیولی",
+    "nativeName": "Patatas alioli",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 175000,
+    "desc": "سیب‌زمینی سرد با سس سیر؛ سس نمونه با تخم‌مرغ تهیه می‌شود.",
+    "contents": "سیب‌زمینی، سیر، روغن، تخم‌مرغ، آب لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-03",
+    "name": "کروکت خامون",
+    "nativeName": "Croquetas de jamón",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 260000,
+    "desc": "کروکت بشامل با خامون؛ در دستور نمونه حاوی گوشت خوک است.",
+    "contents": "خامون خوک، شیر، آرد گندم، کره، تخم‌مرغ، پودر سوخاری",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-04",
+    "name": "کروکت ماهی کاد",
+    "nativeName": "Croquetas de bacalao",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 285000,
+    "desc": "کروکت طلایی با مغز نرم بشامل و ماهی کاد نمک‌زدایی‌شده.",
+    "contents": "ماهی کاد، شیر، آرد گندم، تخم‌مرغ، پودر سوخاری",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-05",
+    "name": "کروکت قارچ اسپانیایی",
+    "nativeName": "Croquetas de setas",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 240000,
+    "desc": "کروکت بشامل و قارچ تفت‌خورده؛ یک بشقاب پیش‌غذا.",
+    "contents": "قارچ، شیر، کره، آرد گندم، تخم‌مرغ، پودر سوخاری",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-06",
+    "name": "فلفل پادرون",
+    "nativeName": "Pimientos de Padrón",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 180000,
+    "desc": "فلفل‌های کوچک تفت‌داده با نمک درشت؛ بعضی فلفل‌ها ممکن است تند باشند.",
+    "contents": "فلفل پادرون، روغن زیتون، نمک",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-07",
+    "name": "قارچ سیر اسپانیایی",
+    "nativeName": "Champiñones al ajillo",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 190000,
+    "desc": "قارچ تفت‌خورده با سیر و جعفری، سرو گرم.",
+    "contents": "قارچ، سیر، جعفری، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-08",
+    "name": "بادمجان با شیره نیشکر",
+    "nativeName": "Berenjenas con miel de caña",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 185000,
+    "desc": "ورقه‌های بادمجان ترد با شیره نیشکر؛ پیش‌غذایی با طعم شیرین و شور.",
+    "contents": "بادمجان، آرد گندم، شیره نیشکر، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-09",
+    "name": "پنیر مانچگو",
+    "nativeName": "Queso manchego",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 280000,
+    "desc": "برش‌های پنیر مانچگو از شیر گوسفند، همراه نان.",
+    "contents": "پنیر مانچگو، نان گندم، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-01-10",
+    "name": "خامون ایبریکو",
+    "nativeName": "Jamón ibérico",
+    "nativeLanguage": "es",
+    "groups": [
+      "تاپاس و پیش‌غذاهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 590000,
+    "desc": "برش‌های نازک خامون ایبریکو؛ فرآوردهٔ عمل‌آوری‌شدهٔ گوشت خوک.",
+    "contents": "خامون ایبریکو از گوشت خوک، نان گندم",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-01",
+    "name": "پینچوی گیلدا",
+    "nativeName": "Gilda",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 160000,
+    "desc": "سیخ کوچک زیتون، ماهی آنچوی و فلفل ترشی؛ پیش‌غذای باسکی.",
+    "contents": "زیتون سبز، آنچوی، فلفل ترشی پیپارا",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-02",
+    "name": "نان گوجه کاتالان",
+    "nativeName": "Pa amb tomàquet",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 120000,
+    "desc": "نان برشته با گوجه رسیده و روغن زیتون.",
+    "contents": "نان گندم، گوجه، روغن زیتون، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-03",
+    "name": "بوکادیوی کالاماری",
+    "nativeName": "Bocadillo de calamares",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 330000,
+    "desc": "ساندویچ حلقه‌های ماهی مرکب سوخاری در نان؛ لیمو جداگانه.",
+    "contents": "نان گندم، ماهی مرکب، آرد گندم، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-04",
+    "name": "بوکادیوی تورتیلا",
+    "nativeName": "Bocadillo de tortilla",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 230000,
+    "desc": "ساندویچ املت سیب‌زمینی اسپانیایی در نان.",
+    "contents": "نان گندم، تخم‌مرغ، سیب‌زمینی، پیاز، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-05",
+    "name": "بوکادیوی خامون",
+    "nativeName": "Bocadillo de jamón",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 340000,
+    "desc": "ساندویچ خامون خوک با گوجه و روغن زیتون.",
+    "contents": "نان گندم، خامون خوک، گوجه، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-06",
+    "name": "مونتادیتوی تن",
+    "nativeName": "Montadito de atún",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 175000,
+    "desc": "نان کوچک با تن ماهی و فلفل کبابی؛ یک وعده کوچک.",
+    "contents": "نان گندم، تن ماهی، فلفل کبابی، زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-07",
+    "name": "امپانادای گالیسیایی تن",
+    "nativeName": "Empanada gallega de atún",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 290000,
+    "desc": "برش پای نمکی گالیسیایی با مغز تن ماهی، پیاز و فلفل.",
+    "contents": "آرد گندم، تن ماهی، پیاز، فلفل، گوجه، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "es-02-08",
+    "name": "کوکای سبزیجات",
+    "nativeName": "Coca de verduras",
+    "nativeLanguage": "es",
+    "groups": [
+      "پینچو و نان‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 250000,
+    "desc": "نان تخت تنوری با سبزیجات، به سبک سواحل مدیترانه اسپانیا.",
+    "contents": "آرد گندم، فلفل، بادمجان، پیاز، گوجه، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-01",
+    "name": "پائیای والنسیایی",
+    "nativeName": "Paella valenciana",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 650000,
+    "desc": "برنج کم‌آب با مرغ و خرگوش و لوبیا؛ قیمت نمونه برای یک نفر است.",
+    "contents": "برنج، مرغ، خرگوش، لوبیای سبز، لوبیای گاروفون، گوجه، زعفران",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-02",
+    "name": "پائیای دریایی",
+    "nativeName": "Paella de marisco",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 780000,
+    "desc": "برنج اسپانیایی با میگو و صدف؛ قیمت نمونه برای یک نفر است.",
+    "contents": "برنج، میگو، صدف، ماهی مرکب، عصاره ماهی، گوجه، زعفران",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-03",
+    "name": "پائیای مخلوط",
+    "nativeName": "Paella mixta",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 690000,
+    "desc": "ترکیب رستورانی مرغ و غذاهای دریایی با برنج؛ سهم یک نفر.",
+    "contents": "برنج، مرغ، میگو، صدف، گوجه، زعفران",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-04",
+    "name": "پائیای سبزیجات",
+    "nativeName": "Paella de verduras",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 430000,
+    "desc": "برنج با سبزیجات فصلی و عصاره سبزیجات؛ سهم یک نفر.",
+    "contents": "برنج، کنگرفرنگی، لوبیای سبز، فلفل، گوجه، زعفران",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-05",
+    "name": "برنج سیاه اسپانیایی",
+    "nativeName": "Arroz negro",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 620000,
+    "desc": "برنج تیره با مرکب ماهی و ماهی مرکب؛ سس آلیولی جداگانه.",
+    "contents": "برنج، ماهی مرکب و مرکب آن، عصاره ماهی، سیر؛ آلیولی نمونه حاوی تخم‌مرغ",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-06",
+    "name": "برنج آ باندای دریایی",
+    "nativeName": "Arroz a banda",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 580000,
+    "desc": "برنج پخته در عصاره ماهی با تکه‌های دریایی؛ یک پرس.",
+    "contents": "برنج، عصاره ماهی، ماهی مرکب، میگو، گوجه، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-07",
+    "name": "برنج آب‌دار خرچنگ",
+    "nativeName": "Arroz caldoso de bogavante",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 980000,
+    "desc": "برنج آب‌دار با لابستر در عصاره دریایی؛ سهم یک نفر.",
+    "contents": "برنج، لابستر، عصاره ماهی، گوجه، پیاز، پاپریکا",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-08",
+    "name": "برنج تنوری والنسیایی",
+    "nativeName": "Arroz al horno",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 540000,
+    "desc": "برنج تنوری با نخود و گوشت؛ نمونه شامل دنده و سوسیس خونی خوک است.",
+    "contents": "برنج، دنده خوک، مورسیای خوک، نخود، سیب‌زمینی، گوجه، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "es-03-09",
+    "name": "فیدئوآ",
+    "nativeName": "Fideuà",
+    "nativeLanguage": "es",
+    "groups": [
+      "پائیا و برنج‌های اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 650000,
+    "desc": "رشته‌های کوتاه پخته در عصاره دریایی، به سبک والنسیا.",
+    "contents": "رشته گندم، میگو، ماهی مرکب، عصاره ماهی، گوجه، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-01",
+    "name": "میگوی سیر اسپانیایی",
+    "nativeName": "Gambas al ajillo",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 460000,
+    "desc": "میگو در روغن زیتون داغ با سیر و فلفل؛ نان جداگانه.",
+    "contents": "میگو، سیر، فلفل خشک، روغن زیتون، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-02",
+    "name": "اختاپوس گالیسیایی",
+    "nativeName": "Pulpo a la gallega",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 680000,
+    "desc": "اختاپوس پخته با پاپریکا و روغن زیتون روی سیب‌زمینی.",
+    "contents": "اختاپوس، سیب‌زمینی، پاپریکا، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-03",
+    "name": "کالاماری رومی",
+    "nativeName": "Calamares a la romana",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 420000,
+    "desc": "حلقه‌های ماهی مرکب با پوشش ترد، همراه لیمو.",
+    "contents": "ماهی مرکب، آرد گندم، تخم‌مرغ، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-04",
+    "name": "ماهی‌های سرخ‌شده اندلسی",
+    "nativeName": "Pescaíto frito",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 490000,
+    "desc": "بشقاب ماهی‌های کوچک آردی و سرخ‌شده، همراه لیمو.",
+    "contents": "ماهی ریز فصلی، آرد گندم، روغن، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-05",
+    "name": "آنچوی سرکه‌ای",
+    "nativeName": "Boquerones en vinagre",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 280000,
+    "desc": "فیله آنچوی آماده‌شده با سرکه و سیر، سرو سرد.",
+    "contents": "آنچوی، سرکه، سیر، جعفری، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-06",
+    "name": "کاد پیل‌پیل",
+    "nativeName": "Bacalao al pil-pil",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 620000,
+    "desc": "کاد نمک‌زدایی‌شده با سس امولسیون روغن زیتون و ژلاتین ماهی.",
+    "contents": "ماهی کاد، سیر، روغن زیتون، فلفل خشک",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-07",
+    "name": "هیک با سس سبز",
+    "nativeName": "Merluza en salsa verde",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 610000,
+    "desc": "ماهی هیک در سس جعفری؛ دستور نمونه با شراب سفید تهیه می‌شود.",
+    "contents": "ماهی هیک، جعفری، سیر، آرد گندم، عصاره ماهی، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-08",
+    "name": "سپیا گریل",
+    "nativeName": "Sepia a la plancha",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 530000,
+    "desc": "سپیا گریل‌شده با سیر و جعفری و لیمو.",
+    "contents": "سپیا، سیر، جعفری، روغن زیتون، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-09",
+    "name": "ساردین سیخی مالاگا",
+    "nativeName": "Espeto de sardinas",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 360000,
+    "desc": "ساردین سیخی کباب‌شده، همراه لیمو.",
+    "contents": "ساردین، نمک، لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-04-10",
+    "name": "صدف مارینرا",
+    "nativeName": "Mejillones a la marinera",
+    "nativeLanguage": "es",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 420000,
+    "desc": "صدف در سس پیاز و گوجه؛ دستور نمونه حاوی شراب سفید است.",
+    "contents": "صدف، پیاز، گوجه، سیر، شراب سفید، جعفری",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-01",
+    "name": "مرغ سیر اسپانیایی",
+    "nativeName": "Pollo al ajillo",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 450000,
+    "desc": "تکه‌های مرغ با سیر؛ در دستور نمونه با شراب سفید پخته می‌شود.",
+    "contents": "مرغ، سیر، روغن زیتون، برگ بو، شراب سفید",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-02",
+    "name": "مرغ چیلیندرون",
+    "nativeName": "Pollo al chilindrón",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 470000,
+    "desc": "مرغ در سس فلفل و گوجه، با خامون خوک در دستور نمونه.",
+    "contents": "مرغ، فلفل، گوجه، پیاز، خامون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-03",
+    "name": "بره تنوری کاستیلی",
+    "nativeName": "Lechazo asado",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 790000,
+    "desc": "بره شیری آرام‌پز در فر با سطح برشته؛ یک پرس.",
+    "contents": "گوشت بره، آب، نمک، چربی بره",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-04",
+    "name": "بچه‌خوک تنوری",
+    "nativeName": "Cochinillo asado",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 820000,
+    "desc": "گوشت بچه‌خوک تنوری با پوست برشته؛ یک پرس.",
+    "contents": "گوشت بچه‌خوک، نمک، آب",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-05",
+    "name": "دم‌گاو کوردوبایی",
+    "nativeName": "Rabo de toro",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 720000,
+    "desc": "دم‌گاو آرام‌پز در سس سبزیجات؛ نمونه حاوی شراب قرمز است.",
+    "contents": "دم‌گاو، پیاز، هویج، گوجه، شراب قرمز",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-06",
+    "name": "کوفته اسپانیایی",
+    "nativeName": "Albóndigas en salsa",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 460000,
+    "desc": "کوفته در سس گوجه؛ دستور نمونه از مخلوط گاو و خوک است.",
+    "contents": "گوشت گاو و خوک، تخم‌مرغ، نان گندم، گوجه، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-07",
+    "name": "راسته خوک ویسکی",
+    "nativeName": "Solomillo al whisky",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 580000,
+    "desc": "راسته خوک با سس سیر و ویسکی؛ یک پرس.",
+    "contents": "راسته خوک، سیر، ویسکی، آب لیمو، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-08",
+    "name": "چولتون گریل",
+    "nativeName": "Chuletón a la parrilla",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 950000,
+    "desc": "استیک استخوان‌دار گاو روی گریل، همراه سیب‌زمینی.",
+    "contents": "استیک گاو، نمک، سیب‌زمینی، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "es-05-09",
+    "name": "سیخ مورونو",
+    "nativeName": "Pinchos morunos",
+    "nativeLanguage": "es",
+    "groups": [
+      "خوراک گوشت و مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 440000,
+    "desc": "سیخ گوشت ادویه‌دار؛ دستور نمونه با گوشت خوک تهیه می‌شود.",
+    "contents": "گوشت خوک، زیره، پاپریکا، سیر، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-01",
+    "name": "کوسیدوی مادریدی",
+    "nativeName": "Cocido madrileño",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 570000,
+    "desc": "خوراک نخود و گوشت با سبزیجات؛ نمونه شامل فرآورده‌های خوک است.",
+    "contents": "نخود، گوشت گاو، چوریزوی خوک، چربی خوک، کلم، هویج، سیب‌زمینی",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-02",
+    "name": "فابادای آستوریایی",
+    "nativeName": "Fabada asturiana",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 520000,
+    "desc": "خوراک لوبیای سفید با فرآورده‌های گوشت خوک.",
+    "contents": "لوبیای سفید، چوریزو، سوسیس خونی مورسیّا، شکم خوک",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-03",
+    "name": "عدس چوریزو",
+    "nativeName": "Lentejas con chorizo",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 360000,
+    "desc": "عدس آرام‌پز با سبزیجات و چوریزوی خوک.",
+    "contents": "عدس، چوریزوی خوک، هویج، پیاز، سیب‌زمینی، پاپریکا",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-04",
+    "name": "مارمیتاکو",
+    "nativeName": "Marmitako",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 530000,
+    "desc": "خوراک تن ماهی و سیب‌زمینی به سبک باسک.",
+    "contents": "تن ماهی، سیب‌زمینی، پیاز، فلفل، گوجه",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-05",
+    "name": "کایوس مادریدی",
+    "nativeName": "Callos a la madrileña",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 470000,
+    "desc": "خوراک سیرابی گاو با سس پاپریکا و فرآورده‌های خوک.",
+    "contents": "سیرابی گاو، چوریزوی خوک، مورسیّا، گوجه، پیاز، پاپریکا",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-06",
+    "name": "سیب‌زمینی ریوجایی",
+    "nativeName": "Patatas a la riojana",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 330000,
+    "desc": "خوراک سیب‌زمینی با چوریزوی خوک و فلفل خشک.",
+    "contents": "سیب‌زمینی، چوریزوی خوک، پیاز، سیر، فلفل چوریسرو",
+    "cat": "food"
+  },
+  {
+    "id": "es-06-07",
+    "name": "میگاس اکسترمادورا",
+    "nativeName": "Migas extremeñas",
+    "nativeLanguage": "es",
+    "groups": [
+      "خورش و غذاهای محلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 320000,
+    "desc": "خرده‌نان تفت‌داده با سیر و گوشت خوک؛ یک پرس.",
+    "contents": "نان گندم، چوریزوی خوک، شکم خوک، سیر، فلفل",
+    "cat": "food"
+  },
+  {
+    "id": "es-07-01",
+    "name": "گاسپاچو اندلسی",
+    "nativeName": "Gazpacho andaluz",
+    "nativeLanguage": "es",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 180000,
+    "desc": "سوپ سرد گوجه و سبزیجات؛ مناسب پیش‌غذا.",
+    "contents": "گوجه، خیار، فلفل، سیر، نان گندم، روغن زیتون، سرکه",
+    "cat": "food"
+  },
+  {
+    "id": "es-07-02",
+    "name": "سالمورخو",
+    "nativeName": "Salmorejo",
+    "nativeLanguage": "es",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 210000,
+    "desc": "سوپ سرد و غلیظ گوجه و نان؛ با تخم‌مرغ و خامون خوک در نمونه.",
+    "contents": "گوجه، نان گندم، سیر، روغن زیتون، تخم‌مرغ، خامون خوک",
+    "cat": "food"
+  },
+  {
+    "id": "es-07-03",
+    "name": "آخوبلانکو",
+    "nativeName": "Ajoblanco",
+    "nativeLanguage": "es",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 220000,
+    "desc": "سوپ سرد بادام و سیر، همراه انگور.",
+    "contents": "بادام، نان گندم، سیر، روغن زیتون، سرکه، انگور",
+    "cat": "food"
+  },
+  {
+    "id": "es-07-04",
+    "name": "سوپ سیر کاستیلی",
+    "nativeName": "Sopa castellana",
+    "nativeLanguage": "es",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 230000,
+    "desc": "سوپ گرم سیر و نان با تخم‌مرغ و خامون خوک.",
+    "contents": "سیر، نان گندم، تخم‌مرغ، خامون خوک، عصاره گوشت، پاپریکا",
+    "cat": "food"
+  },
+  {
+    "id": "es-07-05",
+    "name": "کالدوی گالیسیایی",
+    "nativeName": "Caldo gallego",
+    "nativeLanguage": "es",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 260000,
+    "desc": "سوپ لوبیا، سیب‌زمینی و سبزی برگ‌دار؛ نمونه با گوشت خوک.",
+    "contents": "لوبیای سفید، سیب‌زمینی، برگ شلغم، گوشت و چربی خوک",
+    "cat": "food"
+  },
+  {
+    "id": "es-07-06",
+    "name": "سوپ ماهی اسپانیایی",
+    "nativeName": "Sopa de pescado",
+    "nativeLanguage": "es",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 320000,
+    "desc": "سوپ گرم ماهی و میگو با پایه گوجه.",
+    "contents": "ماهی، میگو، عصاره ماهی، گوجه، پیاز، سیر",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-01",
+    "name": "سالاد روسی اسپانیایی",
+    "nativeName": "Ensaladilla rusa",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 240000,
+    "desc": "سالاد سرد سیب‌زمینی با تن ماهی و مایونز.",
+    "contents": "سیب‌زمینی، هویج، نخودفرنگی، تن ماهی، تخم‌مرغ، مایونز",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-02",
+    "name": "سالاد مخلوط اسپانیایی",
+    "nativeName": "Ensalada mixta",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 230000,
+    "desc": "سالاد کاهو و گوجه با تن ماهی، زیتون و تخم‌مرغ.",
+    "contents": "کاهو، گوجه، پیاز، تن ماهی، زیتون، تخم‌مرغ، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-03",
+    "name": "سالاد مالاگایی",
+    "nativeName": "Ensalada malagueña",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 275000,
+    "desc": "سالاد سیب‌زمینی، پرتقال و کاد؛ سرو سرد.",
+    "contents": "سیب‌زمینی، پرتقال، ماهی کاد نمک‌زدایی‌شده، زیتون، پیاز",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-04",
+    "name": "اسکالیوادا",
+    "nativeName": "Escalivada",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 240000,
+    "desc": "بادمجان و فلفل کبابی با پیاز و روغن زیتون.",
+    "contents": "بادمجان، فلفل قرمز، پیاز، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-05",
+    "name": "پیستوی مانچگو",
+    "nativeName": "Pisto manchego",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 260000,
+    "desc": "خوراک سبزیجات تفت‌خورده در گوجه؛ بدون تخم‌مرغ در نمونه.",
+    "contents": "کدو، بادمجان، فلفل، پیاز، گوجه، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-06",
+    "name": "اسفناج و نخود سویل",
+    "nativeName": "Espinacas con garbanzos",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 250000,
+    "desc": "خوراک اسفناج و نخود با زیره و سیر.",
+    "contents": "اسفناج، نخود، نان گندم، سیر، زیره، پاپریکا",
+    "cat": "food"
+  },
+  {
+    "id": "es-08-07",
+    "name": "اسکیشادای کاد",
+    "nativeName": "Esqueixada de bacallà",
+    "nativeLanguage": "es",
+    "groups": [
+      "سالاد و سبزیجات اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 320000,
+    "desc": "سالاد کاد نمک‌زدایی‌شده با گوجه، پیاز و زیتون.",
+    "contents": "ماهی کاد، گوجه، پیاز، زیتون، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-09-01",
+    "name": "تورتیلای سیب‌زمینی اسپانیایی",
+    "nativeName": "Tortilla de patatas",
+    "nativeLanguage": "es",
+    "groups": [
+      "صبحانه و تخم‌مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 250000,
+    "desc": "املت ضخیم سیب‌زمینی؛ در دستور نمونه با پیاز تهیه می‌شود.",
+    "contents": "تخم‌مرغ، سیب‌زمینی، پیاز، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-09-02",
+    "name": "تخم‌مرغ شکسته با خامون",
+    "nativeName": "Huevos rotos con jamón",
+    "nativeLanguage": "es",
+    "groups": [
+      "صبحانه و تخم‌مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 340000,
+    "desc": "تخم‌مرغ روی سیب‌زمینی سرخ‌شده همراه خامون خوک.",
+    "contents": "تخم‌مرغ، سیب‌زمینی، خامون خوک، روغن",
+    "cat": "food"
+  },
+  {
+    "id": "es-09-03",
+    "name": "تخم‌مرغ فلامنکا",
+    "nativeName": "Huevos a la flamenca",
+    "nativeLanguage": "es",
+    "groups": [
+      "صبحانه و تخم‌مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 350000,
+    "desc": "تخم‌مرغ تنوری در سس گوجه و سبزیجات، با چوریزوی خوک.",
+    "contents": "تخم‌مرغ، گوجه، نخودفرنگی، سیب‌زمینی، چوریزوی خوک",
+    "cat": "food"
+  },
+  {
+    "id": "es-09-04",
+    "name": "تخم‌مرغ هم‌زده با قارچ",
+    "nativeName": "Revuelto de setas",
+    "nativeLanguage": "es",
+    "groups": [
+      "صبحانه و تخم‌مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 240000,
+    "desc": "تخم‌مرغ هم‌زده نرم با قارچ تفت‌خورده.",
+    "contents": "تخم‌مرغ، قارچ، سیر، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-09-05",
+    "name": "تست گوجه و خامون",
+    "nativeName": "Tostada con tomate y jamón",
+    "nativeLanguage": "es",
+    "groups": [
+      "صبحانه و تخم‌مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 230000,
+    "desc": "نان تست با گوجه رنده‌شده و خامون خوک.",
+    "contents": "نان گندم، گوجه، خامون خوک، روغن زیتون",
+    "cat": "food"
+  },
+  {
+    "id": "es-09-06",
+    "name": "چوروس با شکلات",
+    "nativeName": "Churros con chocolate",
+    "nativeLanguage": "es",
+    "groups": [
+      "صبحانه و تخم‌مرغ اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 220000,
+    "desc": "خمیر سرخ‌شده همراه شکلات گرم غلیظ برای صبحانه یا میان‌وعده.",
+    "contents": "آرد گندم، آب، روغن، شکر؛ سس کاکائو، شیر و نشاسته",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-01",
+    "name": "کرم کاتالان",
+    "nativeName": "Crema catalana",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 220000,
+    "desc": "کرم شیر و زرده با لایه شکر کاراملی و عطر مرکبات.",
+    "contents": "شیر، زرده تخم‌مرغ، شکر، نشاسته، دارچین، پوست لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-02",
+    "name": "فلن تخم‌مرغ اسپانیایی",
+    "nativeName": "Flan de huevo",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 190000,
+    "desc": "کاسترد تخم‌مرغ با سس کارامل، سرو سرد.",
+    "contents": "شیر، تخم‌مرغ، شکر",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-03",
+    "name": "کیک بادام سانتیاگو",
+    "nativeName": "Tarta de Santiago",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 240000,
+    "desc": "برش کیک بادام گالیسیایی با پودر قند.",
+    "contents": "بادام، تخم‌مرغ، شکر، پوست لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-04",
+    "name": "چیزکیک باسکی",
+    "nativeName": "Tarta de queso vasca",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 270000,
+    "desc": "چیزکیک تنوری با رویه برشته و بافت نرم.",
+    "contents": "پنیر خامه‌ای، خامه، تخم‌مرغ، شکر، آرد گندم",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-05",
+    "name": "پودینگ برنج اسپانیایی",
+    "nativeName": "Arroz con leche",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 180000,
+    "desc": "دسر برنج و شیر با دارچین و عطر پوست لیمو.",
+    "contents": "برنج، شیر، شکر، دارچین، پوست لیمو",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-06",
+    "name": "توریخاس",
+    "nativeName": "Torrijas",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 210000,
+    "desc": "نان آغشته به شیر و تخم‌مرغ، سرخ‌شده و پوشیده از شکر و دارچین.",
+    "contents": "نان گندم، شیر، تخم‌مرغ، شکر، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-07",
+    "name": "لچه فریتا",
+    "nativeName": "Leche frita",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 220000,
+    "desc": "قطعات کرم شیر سفت‌شده با پوشش سرخ‌شده و دارچین.",
+    "contents": "شیر، آرد گندم، نشاسته، تخم‌مرغ، شکر، دارچین",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-08",
+    "name": "توچینو د سیلو",
+    "nativeName": "Tocino de cielo",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 200000,
+    "desc": "دسر زرده تخم‌مرغ و شربت شکر؛ نام آن به معنی وجود گوشت نیست.",
+    "contents": "زرده تخم‌مرغ، شکر، آب",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-09",
+    "name": "انسی‌مادای مایورکا",
+    "nativeName": "Ensaimada mallorquina",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 230000,
+    "desc": "شیرینی مارپیچی؛ در دستور سنتی نمونه از چربی خوک استفاده می‌شود.",
+    "contents": "آرد گندم، تخم‌مرغ، شکر، مخمر، چربی خوک",
+    "cat": "food"
+  },
+  {
+    "id": "es-10-10",
+    "name": "پستینیوس",
+    "nativeName": "Pestiños",
+    "nativeLanguage": "es",
+    "groups": [
+      "دسرهای اسپانیایی"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 180000,
+    "desc": "شیرینی سرخ‌شده با عطر انیسون؛ خمیر نمونه حاوی شراب سفید است.",
+    "contents": "آرد گندم، روغن، انیسون، کنجد، شراب سفید، عسل",
+    "cat": "food"
+  },
+  {
+    "id": "es-11-01",
+    "name": "قهوه با شیر اسپانیایی",
+    "nativeName": "Café con leche",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 120000,
+    "desc": "قهوه اسپرسو با شیر گرم؛ یک فنجان.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "es-11-02",
+    "name": "کورتادو اسپانیایی",
+    "nativeName": "Cortado",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 105000,
+    "desc": "اسپرسو با مقدار کمی شیر گرم.",
+    "contents": "قهوه، شیر",
+    "cat": "hot"
+  },
+  {
+    "id": "es-11-03",
+    "name": "قهوه بومبون",
+    "nativeName": "Café bombón",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 135000,
+    "desc": "اسپرسو روی شیر تغلیظ‌شده شیرین؛ یک فنجان کوچک.",
+    "contents": "قهوه، شیر تغلیظ‌شده شیرین",
+    "cat": "hot"
+  },
+  {
+    "id": "es-11-04",
+    "name": "شکلات گرم اسپانیایی",
+    "nativeName": "Chocolate a la taza",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 150000,
+    "desc": "شکلات گرم غلیظ مناسب همراهی چوروس.",
+    "contents": "شیر، کاکائو، شکر، نشاسته",
+    "cat": "hot"
+  },
+  {
+    "id": "es-11-05",
+    "name": "قهوه سولو",
+    "nativeName": "Café solo",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 90000,
+    "desc": "یک فنجان کوچک اسپرسوی ساده.",
+    "contents": "قهوه، آب",
+    "cat": "hot"
+  },
+  {
+    "id": "es-12-01",
+    "name": "اورچاتای چوفا",
+    "nativeName": "Horchata de chufa",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 130000,
+    "desc": "نوشیدنی سرد چوفا (غدهٔ خوراکی جگن)؛ در نمونه بدون شیر لبنی.",
+    "contents": "چوفا، آب، شکر، دارچین",
+    "cat": "cold"
+  },
+  {
+    "id": "es-12-02",
+    "name": "گرانیزادوی لیمو",
+    "nativeName": "Granizado de limón",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 110000,
+    "desc": "یخ‌دربهشت لیمویی با بافت یخ خردشده.",
+    "contents": "آب لیمو، آب، شکر، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "es-12-03",
+    "name": "آب پرتقال تازه اسپانیایی",
+    "nativeName": "Zumo de naranja natural",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 130000,
+    "desc": "آب پرتقال تازه، یک لیوان.",
+    "contents": "پرتقال",
+    "cat": "cold"
+  },
+  {
+    "id": "es-12-04",
+    "name": "لچه مرنگادا",
+    "nativeName": "Leche merengada",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 145000,
+    "desc": "نوشیدنی یخی شیر با دارچین و مرنگ؛ نمونه با سفیده پاستوریزه.",
+    "contents": "شیر، سفیده تخم‌مرغ پاستوریزه، شکر، دارچین، پوست لیمو",
+    "cat": "cold"
+  },
+  {
+    "id": "es-12-05",
+    "name": "موستوی انگور",
+    "nativeName": "Mosto sin alcohol",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 100000,
+    "desc": "آب انگور غیرالکلی، سرو خنک.",
+    "contents": "آب انگور غیرالکلی",
+    "cat": "cold"
+  },
+  {
+    "id": "es-13-01",
+    "name": "سانگریای کلاسیک",
+    "nativeName": "Sangría",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های الکلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 260000,
+    "desc": "نوشیدنی الکلی شراب قرمز با میوه و سودا؛ یک لیوان.",
+    "contents": "شراب قرمز، پرتقال، لیمو، سیب، سودا، شکر",
+    "cat": "cold"
+  },
+  {
+    "id": "es-13-02",
+    "name": "تینتو د ورانو",
+    "nativeName": "Tinto de verano",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های الکلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 220000,
+    "desc": "نوشیدنی الکلی شراب قرمز و سودای لیمویی با یخ.",
+    "contents": "شراب قرمز، سودای لیمویی، یخ",
+    "cat": "cold"
+  },
+  {
+    "id": "es-13-03",
+    "name": "ورموت اسپانیایی",
+    "nativeName": "Vermut rojo",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های الکلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 230000,
+    "desc": "ورموت قرمز الکلی، روی یخ همراه برش پرتقال.",
+    "contents": "ورموت قرمز، یخ، پرتقال",
+    "cat": "cold"
+  },
+  {
+    "id": "es-13-04",
+    "name": "کاوا",
+    "nativeName": "Cava",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های الکلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 280000,
+    "desc": "شراب گازدار اسپانیایی؛ قیمت نمونه برای یک لیوان.",
+    "contents": "شراب گازدار کاوا",
+    "cat": "cold"
+  },
+  {
+    "id": "es-13-05",
+    "name": "سیدر آستوریایی",
+    "nativeName": "Sidra asturiana",
+    "nativeLanguage": "es",
+    "groups": [
+      "نوشیدنی‌های الکلی اسپانیا"
+    ],
+    "cuisines": [
+      "es"
+    ],
+    "markets": [
+      "es"
+    ],
+    "price": 210000,
+    "desc": "سیدر الکلی سیب به سبک آستوریاس؛ یک لیوان.",
+    "contents": "سیدر سیب الکلی",
+    "cat": "cold"
+  }
+]
