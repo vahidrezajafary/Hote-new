@@ -1,0 +1,60 @@
+ELY PORTABLE RELEASE — Ubuntu x86-64
+
+One reusable release contains the application, pinned container images, migrations,
+complete starter menu library, translations, sample prices and bundled photographs.
+It contains no customer accounts, orders, guests, provider keys or uploaded private
+documents. Each new installation generates independent database and encryption keys.
+
+NEW CUSTOMER
+1. Transfer ELY-<version>-amd64.tar and its .sha256 file to the target server.
+2. Check the transfer: sha256sum -c ELY-<version>-amd64.tar.sha256
+3. Extract into /opt/ely/releases/<version> (keep releases in their own folders).
+4. In that folder run: sudo ./prerequisites.sh
+5. Run: sudo ./ely install --name hotel
+6. Read initial credentials locally: sudo cat /opt/ely/instances/hotel/owner-login.txt
+7. From your workstation open an SSH tunnel:
+   ssh -L 18090:127.0.0.1:8080 ubuntu@SERVER_IP
+   Open http://localhost:18090/super-admin and sign in.
+8. Select business type, Iran/Turkey, modules, departments and menu items in setup.
+   Disable unneeded content instead of deleting it. Review all sample prices.
+   Fill the business details and complete the required setup checks.
+9. Configure the customer's own domain and HTTPS from Connections.
+   Public 80/443 must reach the server. Database/Auth internal ports stay private.
+
+The initial public HTTP page is deliberately a setup notice. The operational app
+is available through the private SSH tunnel until public HTTPS is configured.
+Services start automatically with Docker after a server reboot.
+The Windows print connector remains on the customer's local network.
+
+MOVE AN EXISTING CUSTOMER (includes private data)
+Source: sudo ./ely backup --name hotel --backup /secure/location/hotel-backup.tar.gz
+Transfer that backup AND the exact release archive to the new server.
+Target: sudo ./ely restore --name hotel --backup /secure/location/hotel-backup.tar.gz
+The backup contains database, private Storage files, encryption keys, certificate
+state and connection-service state. Protect it like the database password.
+Source data is retained. Writers are briefly stopped for the backup and restarted.
+For final cutover prevent writes on the old server after the final backup; verify
+the restored service and then switch DNS. Avoid running two writable copies.
+
+CHECK / STOP / START
+sudo ./ely status --name hotel
+sudo ./ely stop --name hotel
+sudo ./ely start --name hotel
+
+UPDATE (no build or source edit on the customer server)
+Extract and verify the new release in a new directory.
+Run its command: sudo ./ely update --name hotel
+An automatic pre-update private backup is saved under the instance's backups/.
+Migration hashes are checked. Previous migrations must never be edited in place.
+If health checks fail the previous application is restarted. Database downgrade is
+NOT automatic: incompatible schema migrations require a reviewed recovery plan.
+Full rollback restores the saved backup into a separate instance and verifies it
+before switching traffic; never overwrite newer business transactions blindly.
+
+For multiple isolated instances on one host provide unique --name, --http-port,
+--https-port and --local-port. Each instance has its own DB, keys and volumes.
+No paid cloud services are created. Server/storage/network charges depend on your
+provider and account plan. The release currently supports Ubuntu x86-64 only.
+No internet image pulls or app compilation are needed after prerequisite setup.
+Installations that fail are retained for inspection; never delete their volumes
+or rerun installation over existing customer data to hide an initialization error.

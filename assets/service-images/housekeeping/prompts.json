@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "shared_prompt": "Create one photorealistic premium hospitality service catalog photograph. Landscape 4:3 framing, subject centered with generous safe margins for thumbnail crops. Professional commercial photography, true material detail, believable proportions, gentle shadows, consistent warm daylight, understated high-end hotel aesthetic. No text, watermarks, collage, border, branding or illustration.",
+  "subjects": {
+    "hk-clean": "A spotless upscale hotel guest bedroom after professional housekeeping: crisply made white bed, a neatly organized housekeeping trolley discreetly near doorway, warm neutral wood, beige and sage accents, natural window daylight. No people.",
+    "hk-towels": "Freshly laundered fluffy white hotel towels folded and rolled neatly on a warm stone bathroom counter, one tiny green leaf, softly blurred upscale hotel bathroom. No toiletries bottles.",
+    "hk-linen": "Close-up of freshly changed crisp white linen and pillowcases on a premium hotel bed, precise soft folds, warm neutral headboard and morning window light, no towels.",
+    "hk-amenities": "Unbranded hotel bathroom amenities arranged neatly on a small elegant tray: sealed toothbrush kit, soap, shampoo and body-wash containers, neutral ivory packaging without any text, beige stone counter, warm soft lighting.",
+    "hk-trash": "An immaculate modern hotel room corner, small clean waste bin with a fresh white liner beside a tidy housekeeping caddy, folded microfiber cloth, warm neutral contemporary decor. Hygienic and discreet; no trash contents, no logos, no people."
+  },
+  "web_encoding": "JPEG quality 85, original PNG retained"
+}

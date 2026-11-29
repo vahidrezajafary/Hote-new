@@ -1,0 +1,139 @@
+name: hotel
+services:
+  db:
+    image: supabase/postgres:17.6.1.136
+    restart: unless-stopped
+    env_file: ${HOTEL_ENV_FILE:?Set HOTEL_ENV_FILE}
+    environment:
+      POSTGRES_HOST: /var/run/postgresql
+      POSTGRES_DB: postgres
+      PGDATABASE: postgres
+      PGPORT: '5432'
+      POSTGRES_PORT: '5432'
+      JWT_EXP: '3600'
+    command: [postgres, -c, config_file=/etc/postgresql/postgresql.conf]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - dbconfig:/etc/postgresql-custom
+      - ./db/roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-roles.sql:ro
+      - ./db/jwt.sql:/docker-entrypoint-initdb.d/init-scripts/99-jwt.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U postgres -d postgres']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  auth:
+    image: supabase/gotrue:v2.197.0
+    restart: unless-stopped
+    env_file: ${HOTEL_ENV_FILE}
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: '9999'
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:${POSTGRES_PASSWORD}@db:5432/${HOTEL_DB:-postgres}
+      GOTRUE_SITE_URL: http://localhost:8080
+      API_EXTERNAL_URL: http://localhost:8080/supabase
+      GOTRUE_URI_ALLOW_LIST: http://localhost:8080
+      GOTRUE_DISABLE_SIGNUP: 'true'
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: 'true'
+      GOTRUE_EXTERNAL_ANONYMOUS_USERS_ENABLED: 'false'
+      GOTRUE_EXTERNAL_PHONE_ENABLED: 'false'
+      GOTRUE_MAILER_AUTOCONFIRM: 'false'
+      GOTRUE_JWT_SECRET: ${JWT_SECRET}
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_EXP: '3600'
+    depends_on:
+      db: {condition: service_healthy}
+  rest:
+    image: postgrest/postgrest:v14.18
+    restart: unless-stopped
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${POSTGRES_PASSWORD}@db:5432/${HOTEL_DB:-postgres}
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_EXTRA_SEARCH_PATH: public,extensions
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: ${JWT_SECRET}
+      PGRST_DB_MAX_ROWS: '1000'
+    depends_on:
+      db: {condition: service_healthy}
+  storage:
+    image: supabase/storage-api:v1.89.12
+    restart: unless-stopped
+    environment:
+      ANON_KEY: ${ANON_KEY}
+      SERVICE_KEY: ${SERVICE_ROLE_KEY}
+      POSTGREST_URL: http://rest:3000
+      AUTH_JWT_SECRET: ${JWT_SECRET}
+      DATABASE_URL: postgres://supabase_storage_admin:${POSTGRES_PASSWORD}@db:5432/${HOTEL_DB:-postgres}
+      STORAGE_PUBLIC_URL: http://localhost:8080/supabase
+      REQUEST_ALLOW_X_FORWARDED_PATH: 'true'
+      STORAGE_BACKEND: file
+      FILE_STORAGE_BACKEND_PATH: /var/lib/storage
+      FILE_SIZE_LIMIT: '52428800'
+      GLOBAL_S3_BUCKET: stub
+      TENANT_ID: stub
+      REGION: local
+      ENABLE_IMAGE_TRANSFORMATION: 'false'
+    volumes: [storage-data:/var/lib/storage]
+    depends_on:
+      db: {condition: service_healthy}
+      rest: {condition: service_started}
+  gateway:
+    image: caddy:2.11.9
+    restart: unless-stopped
+    ports: ['80:80', '443:443', '443:443/udp', '127.0.0.1:8080:8081']
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+      - caddyconfig:/config
+      - caddyadmin:/admin
+    depends_on: [auth, rest, storage]
+  secure-link:
+    build: ./secure-link
+    restart: unless-stopped
+    environment:
+      HOTEL_CONTROL_KEY: ${HOTEL_CONTROL_KEY}
+    volumes: [securelinkstate:/state]
+    tmpfs: [/tmp]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  control:
+    build: ./control
+    restart: unless-stopped
+    environment:
+      HOTEL_CONTROL_KEY: ${HOTEL_CONTROL_KEY}
+    volumes: [controlstate:/control/state, caddyadmin:/admin]
+    user: "0:0"
+    depends_on: [gateway]
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+      args:
+        PUBLIC_AUTH_KEY: runtime-configured
+    restart: unless-stopped
+    env_file: ${HOTEL_ENV_FILE}
+    environment:
+      SUPABASE_URL: http://gateway:8080
+      SUPABASE_PUBLISHABLE_KEY: ${ANON_KEY}
+      SUPABASE_SERVICE_ROLE_KEY: ${SERVICE_ROLE_KEY}
+      HOTEL_SECURE_LINK_URL: http://secure-link:9091
+      HOTEL_CONTROL_URL: http://control:9090
+      HOTEL_CONTROL_KEY: ${HOTEL_CONTROL_KEY}
+      HOTEL_OWNER_INITIAL_PASSWORD: ''
+    volumes:
+      - ./scripts/upload-storage.mjs:/import/upload-storage.mjs:ro
+      - ./import/storage:/import/storage:ro
+    depends_on: [gateway, control, secure-link]
+volumes:
+  pgdata:
+  dbconfig:
+  storage-data:
+  caddydata:
+  caddyconfig:
+  controlstate:
+  caddyadmin:
+  securelinkstate:

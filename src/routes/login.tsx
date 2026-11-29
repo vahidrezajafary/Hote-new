@@ -49,22 +49,22 @@ function Login() {
       <div className="flex min-h-screen flex-col p-6 sm:p-10">
         <div className="flex flex-wrap items-center justify-between gap-3">{installerLogin ? <strong>پنل راه‌اندازی ELY</strong> : <Logo />}{launch?.active && <div className="flex items-center gap-2"><ExperienceThemeButton /><LangSwitch /></div>}</div>
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center py-10">
-          <div className="rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8">
+          <div className="glass animate-fade-up rounded-lg p-6 sm:p-8">
           <h1 className="text-2xl font-semibold">{!installerLogin && launch?.active ? t("login_title") : "ورود مسئول راه‌اندازی"}</h1>
           <form aria-busy={busy} onSubmit={(e) => { e.preventDefault(); submit(); }} className="mt-8 space-y-4">
-            <div><label htmlFor="login-username" className="mb-2 block text-sm font-medium">{t("username")}</label><div className="flex items-center gap-3 rounded-xl border border-input bg-background px-4 focus-within:ring-2 focus-within:ring-primary/30">
+            <label className="flex h-13 items-center gap-3 rounded-2xl border border-input bg-card/60 px-4 focus-within:border-primary">
               <UserIcon className="h-4 w-4 text-muted-foreground" />
-              <input id="login-username" aria-invalid={err} aria-describedby={err ? "login-error" : undefined} value={u} onChange={(e) => { setU(e.target.value); setErr(false); }} placeholder={t("username")} className="h-12 min-w-0 flex-1 bg-transparent outline-none" autoComplete="username" />
-            </div></div>
-            <div><label htmlFor="login-password" className="mb-2 block text-sm font-medium">{t("password")}</label><div className="flex items-center gap-3 rounded-xl border border-input bg-background px-4 focus-within:ring-2 focus-within:ring-primary/30">
+              <input id="login-username" aria-label={t("username")} aria-invalid={err} aria-describedby={err ? "login-error" : undefined} value={u} onChange={(e) => { setU(e.target.value); setErr(false); }} placeholder={t("username")} className="h-12 min-w-0 flex-1 bg-transparent outline-none" autoComplete="username" />
+            </label>
+            <label className="flex items-center gap-3 rounded-2xl border border-input bg-card/60 px-4 focus-within:border-primary">
               <Lock className="h-4 w-4 text-muted-foreground" />
-              <input id="login-password" aria-invalid={err} aria-describedby={err ? "login-error" : undefined} type={showPassword ? "text" : "password"} value={p} onChange={(e) => { setP(e.target.value); setErr(false); }} placeholder={t("password")} className="h-12 min-w-0 flex-1 bg-transparent outline-none" autoComplete="current-password" />
+              <input id="login-password" aria-label={t("password")} aria-invalid={err} aria-describedby={err ? "login-error" : undefined} type={showPassword ? "text" : "password"} value={p} onChange={(e) => { setP(e.target.value); setErr(false); }} placeholder={t("password")} className="h-12 min-w-0 flex-1 bg-transparent outline-none" autoComplete="current-password" />
               <Button type="button" variant="ghost" size="icon" className="shrink-0" aria-label={t("password")} title={t("password")} aria-pressed={showPassword} onClick={() => setShowPassword((visible) => !visible)}>
                 {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
               </Button>
-            </div></div>
-            {err && <p id="login-error" role="alert" className="rounded-lg bg-destructive/10 p-3 text-sm text-destructive">{t("login_err")}</p>}
-            <Button type="submit" disabled={busy} className="min-h-12 w-full">{busy && <span aria-hidden="true" className="size-4 animate-spin rounded-full border-2 border-current border-t-transparent" />}{t("nav_login")}</Button>
+            </label>
+            {err && <p id="login-error" role="alert" className="text-sm text-destructive">{t("login_err")}</p>}
+            <Button type="submit" disabled={busy} className="w-full">{t("nav_login")}</Button>
           </form>
           </div>
         </div>

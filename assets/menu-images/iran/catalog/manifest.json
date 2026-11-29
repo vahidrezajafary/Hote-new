@@ -1,0 +1,4565 @@
+[
+  {
+    "id": "food-02-01",
+    "name": "چلوگوشت",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-01/%DA%86%D9%84%D9%88%DA%AF%D9%88%D8%B4%D8%AA.webp",
+    "generated": true,
+    "bytes": 245212
+  },
+  {
+    "id": "food-02-02",
+    "name": "چلوماهیچه",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-02/%DA%86%D9%84%D9%88%D9%85%D8%A7%D9%87%DB%8C%DA%86%D9%87.webp",
+    "generated": true,
+    "bytes": 197430
+  },
+  {
+    "id": "food-02-03",
+    "name": "چلوگردن",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-03/%DA%86%D9%84%D9%88%DA%AF%D8%B1%D8%AF%D9%86.webp",
+    "generated": true,
+    "bytes": 211332
+  },
+  {
+    "id": "food-02-04",
+    "name": "باقالی‌پلو با ماهیچه",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-04/%D8%A8%D8%A7%D9%82%D8%A7%D9%84%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%D9%85%D8%A7%D9%87%DB%8C%DA%86%D9%87.webp",
+    "generated": true,
+    "bytes": 208316
+  },
+  {
+    "id": "food-02-05",
+    "name": "باقالی‌پلو با گردن",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-05/%D8%A8%D8%A7%D9%82%D8%A7%D9%84%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%DA%AF%D8%B1%D8%AF%D9%86.webp",
+    "generated": true,
+    "bytes": 205292
+  },
+  {
+    "id": "food-02-06",
+    "name": "باقالی‌پلو با گوشت",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-06/%D8%A8%D8%A7%D9%82%D8%A7%D9%84%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%DA%AF%D9%88%D8%B4%D8%AA.webp",
+    "generated": true,
+    "bytes": 222010
+  },
+  {
+    "id": "food-02-07",
+    "name": "باقالی‌پلو با مرغ",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-07/%D8%A8%D8%A7%D9%82%D8%A7%D9%84%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 207078
+  },
+  {
+    "id": "food-02-08",
+    "name": "زرشک‌پلو با مرغ",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-08/%D8%B2%D8%B1%D8%B4%DA%A9%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 207632
+  },
+  {
+    "id": "food-02-09",
+    "name": "اکبرجوجه",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-09/%D8%A7%DA%A9%D8%A8%D8%B1%D8%AC%D9%88%D8%AC%D9%87.webp",
+    "generated": true,
+    "bytes": 195638
+  },
+  {
+    "id": "food-02-10",
+    "name": "مرغ شکم‌پر",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-10/%D9%85%D8%B1%D8%BA%20%D8%B4%DA%A9%D9%85%E2%80%8C%D9%BE%D8%B1.webp",
+    "generated": true,
+    "bytes": 225686
+  },
+  {
+    "id": "food-02-11",
+    "name": "مرغ ترش",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-11/%D9%85%D8%B1%D8%BA%20%D8%AA%D8%B1%D8%B4.webp",
+    "generated": true,
+    "bytes": 213088
+  },
+  {
+    "id": "food-02-12",
+    "name": "مرغ ناردونی",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-12/%D9%85%D8%B1%D8%BA%20%D9%86%D8%A7%D8%B1%D8%AF%D9%88%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 215582
+  },
+  {
+    "id": "food-02-13",
+    "name": "اردک شکم‌پر",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-13/%D8%A7%D8%B1%D8%AF%DA%A9%20%D8%B4%DA%A9%D9%85%E2%80%8C%D9%BE%D8%B1.webp",
+    "generated": true,
+    "bytes": 213314
+  },
+  {
+    "id": "food-02-14",
+    "name": "اردک با سس انار",
+    "groups": [
+      "گوشت و مرغ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-02-14/%D8%A7%D8%B1%D8%AF%DA%A9%20%D8%A8%D8%A7%20%D8%B3%D8%B3%20%D8%A7%D9%86%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 211142
+  },
+  {
+    "id": "food-03-01",
+    "name": "خورش قورمه‌سبزی",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-01/%D8%AE%D9%88%D8%B1%D8%B4%20%D9%82%D9%88%D8%B1%D9%85%D9%87%E2%80%8C%D8%B3%D8%A8%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 203560
+  },
+  {
+    "id": "food-03-02",
+    "name": "خورش قیمه سیب‌زمینی",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-02/%D8%AE%D9%88%D8%B1%D8%B4%20%D9%82%DB%8C%D9%85%D9%87%20%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 173738
+  },
+  {
+    "id": "food-03-03",
+    "name": "خورش قیمه بادمجان",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-03/%D8%AE%D9%88%D8%B1%D8%B4%20%D9%82%DB%8C%D9%85%D9%87%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 196014
+  },
+  {
+    "id": "food-03-04",
+    "name": "خورش فسنجان با مرغ",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-04/%D8%AE%D9%88%D8%B1%D8%B4%20%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 202912
+  },
+  {
+    "id": "food-03-05",
+    "name": "خورش فسنجان با گوشت قلقلی",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-05/%D8%AE%D9%88%D8%B1%D8%B4%20%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86%20%D8%A8%D8%A7%20%DA%AF%D9%88%D8%B4%D8%AA%20%D9%82%D9%84%D9%82%D9%84%DB%8C.webp",
+    "generated": true,
+    "bytes": 200492
+  },
+  {
+    "id": "food-03-06",
+    "name": "خورش بادمجان",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-06/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 221018
+  },
+  {
+    "id": "food-03-07",
+    "name": "خورش کرفس",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-07/%D8%AE%D9%88%D8%B1%D8%B4%20%DA%A9%D8%B1%D9%81%D8%B3.webp",
+    "generated": true,
+    "bytes": 214206
+  },
+  {
+    "id": "food-03-08",
+    "name": "خورش بامیه",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-08/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%A8%D8%A7%D9%85%DB%8C%D9%87.webp",
+    "generated": true,
+    "bytes": 206882
+  },
+  {
+    "id": "food-03-09",
+    "name": "خورش آلو اسفناج",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-09/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%A2%D9%84%D9%88%20%D8%A7%D8%B3%D9%81%D9%86%D8%A7%D8%AC.webp",
+    "generated": true,
+    "bytes": 240144
+  },
+  {
+    "id": "food-03-10",
+    "name": "خورش آلو مسما",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-10/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%A2%D9%84%D9%88%20%D9%85%D8%B3%D9%85%D8%A7.webp",
+    "generated": true,
+    "bytes": 194122
+  },
+  {
+    "id": "food-03-11",
+    "name": "خورش خلال کرمانشاهی",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-11/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%AE%D9%84%D8%A7%D9%84%20%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87%DB%8C.webp",
+    "generated": true,
+    "bytes": 195474
+  },
+  {
+    "id": "food-03-12",
+    "name": "خورش به‌آلو",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-12/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%A8%D9%87%E2%80%8C%D8%A2%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 213702
+  },
+  {
+    "id": "food-03-13",
+    "name": "خورش ریواس",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-13/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%B1%DB%8C%D9%88%D8%A7%D8%B3.webp",
+    "generated": true,
+    "bytes": 213102
+  },
+  {
+    "id": "food-03-14",
+    "name": "خورش کنگر",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-14/%D8%AE%D9%88%D8%B1%D8%B4%20%DA%A9%D9%86%DA%AF%D8%B1.webp",
+    "generated": true,
+    "bytes": 189130
+  },
+  {
+    "id": "food-03-15",
+    "name": "خورش داوودپاشا",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-15/%D8%AE%D9%88%D8%B1%D8%B4%20%D8%AF%D8%A7%D9%88%D9%88%D8%AF%D9%BE%D8%A7%D8%B4%D8%A7.webp",
+    "generated": true,
+    "bytes": 217182
+  },
+  {
+    "id": "food-03-16",
+    "name": "قلیه‌ماهی",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-16/%D9%82%D9%84%DB%8C%D9%87%E2%80%8C%D9%85%D8%A7%D9%87%DB%8C.webp",
+    "generated": true,
+    "bytes": 241146
+  },
+  {
+    "id": "food-03-17",
+    "name": "قلیه‌میگو",
+    "groups": [
+      "خورش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-03-17/%D9%82%D9%84%DB%8C%D9%87%E2%80%8C%D9%85%DB%8C%DA%AF%D9%88.webp",
+    "generated": true,
+    "bytes": 216062
+  },
+  {
+    "id": "food-04-01",
+    "name": "ته‌چین مرغ",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-01/%D8%AA%D9%87%E2%80%8C%DA%86%DB%8C%D9%86%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 235890
+  },
+  {
+    "id": "food-04-02",
+    "name": "ته‌چین گوشت",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-02/%D8%AA%D9%87%E2%80%8C%DA%86%DB%8C%D9%86%20%DA%AF%D9%88%D8%B4%D8%AA.webp",
+    "generated": true,
+    "bytes": 221414
+  },
+  {
+    "id": "food-04-03",
+    "name": "ته‌چین بادمجان",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-03/%D8%AA%D9%87%E2%80%8C%DA%86%DB%8C%D9%86%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 191066
+  },
+  {
+    "id": "food-04-04",
+    "name": "لوبیاپلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-04/%D9%84%D9%88%D8%A8%DB%8C%D8%A7%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 198504
+  },
+  {
+    "id": "food-04-05",
+    "name": "عدس‌پلو با گوشت چرخ‌کرده",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-05/%D8%B9%D8%AF%D8%B3%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%DA%AF%D9%88%D8%B4%D8%AA%20%DA%86%D8%B1%D8%AE%E2%80%8C%DA%A9%D8%B1%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 250774
+  },
+  {
+    "id": "food-04-06",
+    "name": "عدس‌پلو با کشمش و خرما",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-06/%D8%B9%D8%AF%D8%B3%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%DA%A9%D8%B4%D9%85%D8%B4%20%D9%88%20%D8%AE%D8%B1%D9%85%D8%A7.webp",
+    "generated": true,
+    "bytes": 241826
+  },
+  {
+    "id": "food-04-07",
+    "name": "آلبالوپلو با مرغ",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-07/%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 223470
+  },
+  {
+    "id": "food-04-08",
+    "name": "آلبالوپلو با گوشت قلقلی",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-08/%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%DA%AF%D9%88%D8%B4%D8%AA%20%D9%82%D9%84%D9%82%D9%84%DB%8C.webp",
+    "generated": true,
+    "bytes": 201788
+  },
+  {
+    "id": "food-04-09",
+    "name": "شیرین‌پلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-09/%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 205798
+  },
+  {
+    "id": "food-04-10",
+    "name": "مرصع‌پلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-10/%D9%85%D8%B1%D8%B5%D8%B9%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 187818
+  },
+  {
+    "id": "food-04-11",
+    "name": "هویج‌پلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-11/%D9%87%D9%88%DB%8C%D8%AC%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 215556
+  },
+  {
+    "id": "food-04-12",
+    "name": "کلم‌پلو شیرازی",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-12/%DA%A9%D9%84%D9%85%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 198108
+  },
+  {
+    "id": "food-04-13",
+    "name": "ماش‌پلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-13/%D9%85%D8%A7%D8%B4%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 200344
+  },
+  {
+    "id": "food-04-14",
+    "name": "رشته‌پلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-14/%D8%B1%D8%B4%D8%AA%D9%87%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 200854
+  },
+  {
+    "id": "food-04-15",
+    "name": "استانبولی‌پلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-15/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%A8%D9%88%D9%84%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 201972
+  },
+  {
+    "id": "food-04-16",
+    "name": "سبزی‌پلو",
+    "groups": [
+      "پلو و ته‌چین",
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-16/%D8%B3%D8%A8%D8%B2%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 206992
+  },
+  {
+    "id": "food-04-17",
+    "name": "شویدپلو",
+    "groups": [
+      "پلو و ته‌چین",
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-17/%D8%B4%D9%88%DB%8C%D8%AF%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 205490
+  },
+  {
+    "id": "food-04-18",
+    "name": "میگوپلو",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-18/%D9%85%DB%8C%DA%AF%D9%88%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 225668
+  },
+  {
+    "id": "food-04-19",
+    "name": "قنبرپلو شیرازی",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-19/%D9%82%D9%86%D8%A8%D8%B1%D9%BE%D9%84%D9%88%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 215702
+  },
+  {
+    "id": "food-04-20",
+    "name": "قیمه‌نثار قزوینی",
+    "groups": [
+      "پلو و ته‌چین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-04-20/%D9%82%DB%8C%D9%85%D9%87%E2%80%8C%D9%86%D8%AB%D8%A7%D8%B1%20%D9%82%D8%B2%D9%88%DB%8C%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 186556
+  },
+  {
+    "id": "food-05-01",
+    "name": "سبزی‌پلو با ماهی",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-01/%D8%B3%D8%A8%D8%B2%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88%20%D8%A8%D8%A7%20%D9%85%D8%A7%D9%87%DB%8C.webp",
+    "generated": true,
+    "bytes": 225696
+  },
+  {
+    "id": "food-05-02",
+    "name": "ماهی قزل‌آلای کبابی",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-02/%D9%85%D8%A7%D9%87%DB%8C%20%D9%82%D8%B2%D9%84%E2%80%8C%D8%A2%D9%84%D8%A7%DB%8C%20%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C.webp",
+    "generated": true,
+    "bytes": 219478
+  },
+  {
+    "id": "food-05-03",
+    "name": "ماهی قزل‌آلای سرخ‌شده",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-03/%D9%85%D8%A7%D9%87%DB%8C%20%D9%82%D8%B2%D9%84%E2%80%8C%D8%A2%D9%84%D8%A7%DB%8C%20%D8%B3%D8%B1%D8%AE%E2%80%8C%D8%B4%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 217838
+  },
+  {
+    "id": "food-05-04",
+    "name": "ماهی سفید",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-04/%D9%85%D8%A7%D9%87%DB%8C%20%D8%B3%D9%81%DB%8C%D8%AF.webp",
+    "generated": true,
+    "bytes": 192168
+  },
+  {
+    "id": "food-05-05",
+    "name": "ماهی شیر",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-05/%D9%85%D8%A7%D9%87%DB%8C%20%D8%B4%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 189278
+  },
+  {
+    "id": "food-05-06",
+    "name": "ماهی شکم‌پر",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-06/%D9%85%D8%A7%D9%87%DB%8C%20%D8%B4%DA%A9%D9%85%E2%80%8C%D9%BE%D8%B1.webp",
+    "generated": true,
+    "bytes": 239280
+  },
+  {
+    "id": "food-05-07",
+    "name": "ماهی تنوری",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-07/%D9%85%D8%A7%D9%87%DB%8C%20%D8%AA%D9%86%D9%88%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 227066
+  },
+  {
+    "id": "food-05-08",
+    "name": "ماهی سوخاری",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-08/%D9%85%D8%A7%D9%87%DB%8C%20%D8%B3%D9%88%D8%AE%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 227604
+  },
+  {
+    "id": "food-05-09",
+    "name": "میگو کبابی",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-09/%D9%85%DB%8C%DA%AF%D9%88%20%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C.webp",
+    "generated": true,
+    "bytes": 205196
+  },
+  {
+    "id": "food-05-10",
+    "name": "میگو سوخاری",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-10/%D9%85%DB%8C%DA%AF%D9%88%20%D8%B3%D9%88%D8%AE%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 177472
+  },
+  {
+    "id": "food-05-11",
+    "name": "میگو دوپیازه",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-11/%D9%85%DB%8C%DA%AF%D9%88%20%D8%AF%D9%88%D9%BE%DB%8C%D8%A7%D8%B2%D9%87.webp",
+    "generated": true,
+    "bytes": 188050
+  },
+  {
+    "id": "food-05-12",
+    "name": "هواری ماهی",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-12/%D9%87%D9%88%D8%A7%D8%B1%DB%8C%20%D9%85%D8%A7%D9%87%DB%8C.webp",
+    "generated": true,
+    "bytes": 210580
+  },
+  {
+    "id": "food-05-13",
+    "name": "هواری میگو",
+    "groups": [
+      "ماهی و دریایی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-05-13/%D9%87%D9%88%D8%A7%D8%B1%DB%8C%20%D9%85%DB%8C%DA%AF%D9%88.webp",
+    "generated": true,
+    "bytes": 234102
+  },
+  {
+    "id": "food-06-01",
+    "name": "دیزی سنگی",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-01/%D8%AF%DB%8C%D8%B2%DB%8C%20%D8%B3%D9%86%DA%AF%DB%8C.webp",
+    "generated": true,
+    "bytes": 200852
+  },
+  {
+    "id": "food-06-02",
+    "name": "آبگوشت",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-02/%D8%A2%D8%A8%DA%AF%D9%88%D8%B4%D8%AA.webp",
+    "generated": true,
+    "bytes": 187312
+  },
+  {
+    "id": "food-06-03",
+    "name": "بریانی اصفهان",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-03/%D8%A8%D8%B1%DB%8C%D8%A7%D9%86%DB%8C%20%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 246114
+  },
+  {
+    "id": "food-06-04",
+    "name": "کوفته تبریزی",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-04/%DA%A9%D9%88%D9%81%D8%AA%D9%87%20%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 220204
+  },
+  {
+    "id": "food-06-05",
+    "name": "کوفته سبزی شیرازی",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-05/%DA%A9%D9%88%D9%81%D8%AA%D9%87%20%D8%B3%D8%A8%D8%B2%DB%8C%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 208588
+  },
+  {
+    "id": "food-06-06",
+    "name": "دلمه برگ مو",
+    "groups": [
+      "سنتی و محلی",
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-06/%D8%AF%D9%84%D9%85%D9%87%20%D8%A8%D8%B1%DA%AF%20%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 193970
+  },
+  {
+    "id": "food-06-07",
+    "name": "دلمه فلفل دلمه‌ای",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-07/%D8%AF%D9%84%D9%85%D9%87%20%D9%81%D9%84%D9%81%D9%84%20%D8%AF%D9%84%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C.webp",
+    "generated": true,
+    "bytes": 199724
+  },
+  {
+    "id": "food-06-08",
+    "name": "دلمه بادمجان",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-08/%D8%AF%D9%84%D9%85%D9%87%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 213454
+  },
+  {
+    "id": "food-06-09",
+    "name": "دلمه کلم",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-09/%D8%AF%D9%84%D9%85%D9%87%20%DA%A9%D9%84%D9%85.webp",
+    "generated": true,
+    "bytes": 208922
+  },
+  {
+    "id": "food-06-10",
+    "name": "شفته اراکی",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-10/%D8%B4%D9%81%D8%AA%D9%87%20%D8%A7%D8%B1%D8%A7%DA%A9%DB%8C.webp",
+    "generated": true,
+    "bytes": 206540
+  },
+  {
+    "id": "food-06-11",
+    "name": "بزقرمه کرمانی",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-11/%D8%A8%D8%B2%D9%82%D8%B1%D9%85%D9%87%20%DA%A9%D8%B1%D9%85%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 211978
+  },
+  {
+    "id": "food-06-12",
+    "name": "کشک‌بادمجان",
+    "groups": [
+      "سنتی و محلی",
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-12/%DA%A9%D8%B4%DA%A9%E2%80%8C%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 253786
+  },
+  {
+    "id": "food-06-13",
+    "name": "حلیم‌بادمجان",
+    "groups": [
+      "سنتی و محلی",
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-13/%D8%AD%D9%84%DB%8C%D9%85%E2%80%8C%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 230154
+  },
+  {
+    "id": "food-06-14",
+    "name": "میرزاقاسمی",
+    "groups": [
+      "سنتی و محلی",
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-14/%D9%85%DB%8C%D8%B1%D8%B2%D8%A7%D9%82%D8%A7%D8%B3%D9%85%DB%8C.webp",
+    "generated": true,
+    "bytes": 217110
+  },
+  {
+    "id": "food-06-15",
+    "name": "باقلاقاتق",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-15/%D8%A8%D8%A7%D9%82%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%82.webp",
+    "generated": true,
+    "bytes": 217900
+  },
+  {
+    "id": "food-06-16",
+    "name": "ترش‌تره",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-16/%D8%AA%D8%B1%D8%B4%E2%80%8C%D8%AA%D8%B1%D9%87.webp",
+    "generated": true,
+    "bytes": 243286
+  },
+  {
+    "id": "food-06-17",
+    "name": "کال‌جوش",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-17/%DA%A9%D8%A7%D9%84%E2%80%8C%D8%AC%D9%88%D8%B4.webp",
+    "generated": true,
+    "bytes": 185004
+  },
+  {
+    "id": "food-06-18",
+    "name": "یتیمچه",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-18/%DB%8C%D8%AA%DB%8C%D9%85%DA%86%D9%87.webp",
+    "generated": true,
+    "bytes": 206864
+  },
+  {
+    "id": "food-06-19",
+    "name": "دوپیازه آلو شیرازی",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-19/%D8%AF%D9%88%D9%BE%DB%8C%D8%A7%D8%B2%D9%87%20%D8%A2%D9%84%D9%88%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 230252
+  },
+  {
+    "id": "food-06-20",
+    "name": "اشکنه",
+    "groups": [
+      "سنتی و محلی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-06-20/%D8%A7%D8%B4%DA%A9%D9%86%D9%87.webp",
+    "generated": true,
+    "bytes": 232346
+  },
+  {
+    "id": "food-07-01",
+    "name": "خوراک کباب کوبیده",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-01/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%DA%A9%D8%A8%D8%A7%D8%A8%20%DA%A9%D9%88%D8%A8%DB%8C%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 250522
+  },
+  {
+    "id": "food-07-02",
+    "name": "خوراک کباب برگ",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-02/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%DA%A9%D8%A8%D8%A7%D8%A8%20%D8%A8%D8%B1%DA%AF.webp",
+    "generated": true,
+    "bytes": 242726
+  },
+  {
+    "id": "food-07-03",
+    "name": "خوراک کباب چنجه",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-03/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%DA%A9%D8%A8%D8%A7%D8%A8%20%DA%86%D9%86%D8%AC%D9%87.webp",
+    "generated": true,
+    "bytes": 252784
+  },
+  {
+    "id": "food-07-04",
+    "name": "خوراک جوجه‌کباب",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-04/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D8%AC%D9%88%D8%AC%D9%87%E2%80%8C%DA%A9%D8%A8%D8%A7%D8%A8.webp",
+    "generated": true,
+    "bytes": 218968
+  },
+  {
+    "id": "food-07-05",
+    "name": "خوراک ماهیچه",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-05/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D9%85%D8%A7%D9%87%DB%8C%DA%86%D9%87.webp",
+    "generated": true,
+    "bytes": 190704
+  },
+  {
+    "id": "food-07-06",
+    "name": "خوراک زبان",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-06/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D8%B2%D8%A8%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 225280
+  },
+  {
+    "id": "food-07-07",
+    "name": "خوراک گوشت و سبزیجات",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-07/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%DA%AF%D9%88%D8%B4%D8%AA%20%D9%88%20%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 234134
+  },
+  {
+    "id": "food-07-08",
+    "name": "خوراک مرغ",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-08/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 169266
+  },
+  {
+    "id": "food-07-09",
+    "name": "خوراک لوبیا چیتی",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-09/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D9%84%D9%88%D8%A8%DB%8C%D8%A7%20%DA%86%DB%8C%D8%AA%DB%8C.webp",
+    "generated": true,
+    "bytes": 205040
+  },
+  {
+    "id": "food-07-10",
+    "name": "خوراک عدسی",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-10/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D8%B9%D8%AF%D8%B3%DB%8C.webp",
+    "generated": true,
+    "bytes": 181494
+  },
+  {
+    "id": "food-07-11",
+    "name": "کتلت گوشت",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-11/%DA%A9%D8%AA%D9%84%D8%AA%20%DA%AF%D9%88%D8%B4%D8%AA.webp",
+    "generated": true,
+    "bytes": 246804
+  },
+  {
+    "id": "food-07-12",
+    "name": "شامی کباب",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-12/%D8%B4%D8%A7%D9%85%DB%8C%20%DA%A9%D8%A8%D8%A7%D8%A8.webp",
+    "generated": true,
+    "bytes": 205294
+  },
+  {
+    "id": "food-07-13",
+    "name": "شامی رودباری",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-13/%D8%B4%D8%A7%D9%85%DB%8C%20%D8%B1%D9%88%D8%AF%D8%A8%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 237148
+  },
+  {
+    "id": "food-07-14",
+    "name": "کوکو سبزی",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-14/%DA%A9%D9%88%DA%A9%D9%88%20%D8%B3%D8%A8%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 252610
+  },
+  {
+    "id": "food-07-15",
+    "name": "کوکو سیب‌زمینی",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-15/%DA%A9%D9%88%DA%A9%D9%88%20%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 231780
+  },
+  {
+    "id": "food-07-16",
+    "name": "کوکو بادمجان",
+    "groups": [
+      "خوراک و غذای نانی"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-07-16/%DA%A9%D9%88%DA%A9%D9%88%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 221406
+  },
+  {
+    "id": "food-08-01",
+    "name": "سوپ جو قرمز",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-01/%D8%B3%D9%88%D9%BE%20%D8%AC%D9%88%20%D9%82%D8%B1%D9%85%D8%B2.webp",
+    "generated": true,
+    "bytes": 177056
+  },
+  {
+    "id": "food-08-02",
+    "name": "سوپ جو و شیر",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-02/%D8%B3%D9%88%D9%BE%20%D8%AC%D9%88%20%D9%88%20%D8%B4%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 146342
+  },
+  {
+    "id": "food-08-03",
+    "name": "سوپ قارچ و خامه",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-03/%D8%B3%D9%88%D9%BE%20%D9%82%D8%A7%D8%B1%DA%86%20%D9%88%20%D8%AE%D8%A7%D9%85%D9%87.webp",
+    "generated": true,
+    "bytes": 173914
+  },
+  {
+    "id": "food-08-04",
+    "name": "سوپ مرغ",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-04/%D8%B3%D9%88%D9%BE%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 164412
+  },
+  {
+    "id": "food-08-05",
+    "name": "سوپ ورمیشل",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-05/%D8%B3%D9%88%D9%BE%20%D9%88%D8%B1%D9%85%DB%8C%D8%B4%D9%84.webp",
+    "generated": true,
+    "bytes": 150458
+  },
+  {
+    "id": "food-08-06",
+    "name": "سوپ سبزیجات",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-06/%D8%B3%D9%88%D9%BE%20%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 169740
+  },
+  {
+    "id": "food-08-07",
+    "name": "سوپ عدس",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-07/%D8%B3%D9%88%D9%BE%20%D8%B9%D8%AF%D8%B3.webp",
+    "generated": true,
+    "bytes": 148646
+  },
+  {
+    "id": "food-08-08",
+    "name": "سوپ گوجه‌فرنگی",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-08/%D8%B3%D9%88%D9%BE%20%DA%AF%D9%88%D8%AC%D9%87%E2%80%8C%D9%81%D8%B1%D9%86%DA%AF%DB%8C.webp",
+    "generated": true,
+    "bytes": 141680
+  },
+  {
+    "id": "food-08-09",
+    "name": "سوپ کدوحلوایی",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-09/%D8%B3%D9%88%D9%BE%20%DA%A9%D8%AF%D9%88%D8%AD%D9%84%D9%88%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 148476
+  },
+  {
+    "id": "food-08-10",
+    "name": "سوپ ذرت",
+    "groups": [
+      "سوپ‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-08-10/%D8%B3%D9%88%D9%BE%20%D8%B0%D8%B1%D8%AA.webp",
+    "generated": true,
+    "bytes": 154254
+  },
+  {
+    "id": "food-09-01",
+    "name": "آش رشته",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-01/%D8%A2%D8%B4%20%D8%B1%D8%B4%D8%AA%D9%87.webp",
+    "generated": true,
+    "bytes": 229282
+  },
+  {
+    "id": "food-09-02",
+    "name": "آش دوغ",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-02/%D8%A2%D8%B4%20%D8%AF%D9%88%D8%BA.webp",
+    "generated": true,
+    "bytes": 187206
+  },
+  {
+    "id": "food-09-03",
+    "name": "آش جو",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-03/%D8%A2%D8%B4%20%D8%AC%D9%88.webp",
+    "generated": true,
+    "bytes": 194482
+  },
+  {
+    "id": "food-09-04",
+    "name": "آش شله‌قلمکار",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-04/%D8%A2%D8%B4%20%D8%B4%D9%84%D9%87%E2%80%8C%D9%82%D9%84%D9%85%DA%A9%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 215138
+  },
+  {
+    "id": "food-09-05",
+    "name": "آش کشک",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-05/%D8%A2%D8%B4%20%DA%A9%D8%B4%DA%A9.webp",
+    "generated": true,
+    "bytes": 199178
+  },
+  {
+    "id": "food-09-06",
+    "name": "آش ترخینه",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-06/%D8%A2%D8%B4%20%D8%AA%D8%B1%D8%AE%DB%8C%D9%86%D9%87.webp",
+    "generated": true,
+    "bytes": 187022
+  },
+  {
+    "id": "food-09-07",
+    "name": "آش سبزی شیرازی",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-07/%D8%A2%D8%B4%20%D8%B3%D8%A8%D8%B2%DB%8C%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 199854
+  },
+  {
+    "id": "food-09-08",
+    "name": "آش انار",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-08/%D8%A2%D8%B4%20%D8%A7%D9%86%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 192624
+  },
+  {
+    "id": "food-09-09",
+    "name": "آش گوجه‌فرنگی",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-09/%D8%A2%D8%B4%20%DA%AF%D9%88%D8%AC%D9%87%E2%80%8C%D9%81%D8%B1%D9%86%DA%AF%DB%8C.webp",
+    "generated": true,
+    "bytes": 172102
+  },
+  {
+    "id": "food-09-10",
+    "name": "آش میوه",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-10/%D8%A2%D8%B4%20%D9%85%DB%8C%D9%88%D9%87.webp",
+    "generated": true,
+    "bytes": 155466
+  },
+  {
+    "id": "food-09-11",
+    "name": "شله مشهدی",
+    "groups": [
+      "آش‌ها"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-09-11/%D8%B4%D9%84%D9%87%20%D9%85%D8%B4%D9%87%D8%AF%DB%8C.webp",
+    "generated": true,
+    "bytes": 189484
+  },
+  {
+    "id": "food-10-01",
+    "name": "سالاد شیرازی",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-01/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 188398
+  },
+  {
+    "id": "food-10-02",
+    "name": "سالاد فصل",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-02/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D9%81%D8%B5%D9%84.webp",
+    "generated": true,
+    "bytes": 185378
+  },
+  {
+    "id": "food-10-03",
+    "name": "سالاد کاهو",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-03/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%DA%A9%D8%A7%D9%87%D9%88.webp",
+    "generated": true,
+    "bytes": 157080
+  },
+  {
+    "id": "food-10-04",
+    "name": "سالاد کلم",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-04/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%DA%A9%D9%84%D9%85.webp",
+    "generated": true,
+    "bytes": 172366
+  },
+  {
+    "id": "food-10-05",
+    "name": "سالاد کلم و هویج",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-05/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%DA%A9%D9%84%D9%85%20%D9%88%20%D9%87%D9%88%DB%8C%D8%AC.webp",
+    "generated": true,
+    "bytes": 161252
+  },
+  {
+    "id": "food-10-06",
+    "name": "سالاد خیار و گوجه",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-06/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%AE%DB%8C%D8%A7%D8%B1%20%D9%88%20%DA%AF%D9%88%D8%AC%D9%87.webp",
+    "generated": true,
+    "bytes": 172868
+  },
+  {
+    "id": "food-10-07",
+    "name": "سالاد سبزیجات",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-07/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 178898
+  },
+  {
+    "id": "food-10-08",
+    "name": "سالاد سزار با مرغ گریل",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-08/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%B3%D8%B2%D8%A7%D8%B1%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%BA%20%DA%AF%D8%B1%DB%8C%D9%84.webp",
+    "generated": true,
+    "bytes": 212020
+  },
+  {
+    "id": "food-10-09",
+    "name": "سالاد سزار با مرغ سوخاری",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-09/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%B3%D8%B2%D8%A7%D8%B1%20%D8%A8%D8%A7%20%D9%85%D8%B1%D8%BA%20%D8%B3%D9%88%D8%AE%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 196054
+  },
+  {
+    "id": "food-10-10",
+    "name": "سالاد یونانی",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-10/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%DB%8C%D9%88%D9%86%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 181956
+  },
+  {
+    "id": "food-10-11",
+    "name": "سالاد فتوش",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-11/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D9%81%D8%AA%D9%88%D8%B4.webp",
+    "generated": true,
+    "bytes": 206170
+  },
+  {
+    "id": "food-10-12",
+    "name": "سالاد تبوله",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-12/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%AA%D8%A8%D9%88%D9%84%D9%87.webp",
+    "generated": true,
+    "bytes": 196000
+  },
+  {
+    "id": "food-10-13",
+    "name": "سالاد اسفناج و انار",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-13/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%A7%D8%B3%D9%81%D9%86%D8%A7%D8%AC%20%D9%88%20%D8%A7%D9%86%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 197994
+  },
+  {
+    "id": "food-10-14",
+    "name": "سالاد لبو",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-14/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D9%84%D8%A8%D9%88.webp",
+    "generated": true,
+    "bytes": 185694
+  },
+  {
+    "id": "food-10-15",
+    "name": "سالاد ماکارونی",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-15/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 180186
+  },
+  {
+    "id": "food-10-16",
+    "name": "سالاد الویه",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-16/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%A7%D9%84%D9%88%DB%8C%D9%87.webp",
+    "generated": true,
+    "bytes": 159124
+  },
+  {
+    "id": "food-10-17",
+    "name": "سالاد سیب‌زمینی",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-17/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 153068
+  },
+  {
+    "id": "food-10-18",
+    "name": "سالاد لوبیا",
+    "groups": [
+      "سالادها"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-10-18/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D9%84%D9%88%D8%A8%DB%8C%D8%A7.webp",
+    "generated": true,
+    "bytes": 201838
+  },
+  {
+    "id": "food-11-05",
+    "name": "قارچ شکم‌پر",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-05/%D9%82%D8%A7%D8%B1%DA%86%20%D8%B4%DA%A9%D9%85%E2%80%8C%D9%BE%D8%B1.webp",
+    "generated": true,
+    "bytes": 205688
+  },
+  {
+    "id": "food-11-06",
+    "name": "قارچ سوخاری",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-06/%D9%82%D8%A7%D8%B1%DA%86%20%D8%B3%D9%88%D8%AE%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 197196
+  },
+  {
+    "id": "food-11-07",
+    "name": "سیب‌زمینی سرخ‌کرده",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-07/%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C%20%D8%B3%D8%B1%D8%AE%E2%80%8C%DA%A9%D8%B1%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 167674
+  },
+  {
+    "id": "food-11-08",
+    "name": "سیب‌زمینی تنوری",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-08/%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C%20%D8%AA%D9%86%D9%88%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 171522
+  },
+  {
+    "id": "food-11-09",
+    "name": "سیب‌زمینی با پنیر",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-09/%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C%20%D8%A8%D8%A7%20%D9%BE%D9%86%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 183426
+  },
+  {
+    "id": "food-11-10",
+    "name": "نان سیر",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-10/%D9%86%D8%A7%D9%86%20%D8%B3%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 207260
+  },
+  {
+    "id": "food-11-11",
+    "name": "پیاز سوخاری",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-11/%D9%BE%DB%8C%D8%A7%D8%B2%20%D8%B3%D9%88%D8%AE%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 189038
+  },
+  {
+    "id": "food-11-12",
+    "name": "سمبوسه",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-12/%D8%B3%D9%85%D8%A8%D9%88%D8%B3%D9%87.webp",
+    "generated": true,
+    "bytes": 168970
+  },
+  {
+    "id": "food-11-13",
+    "name": "فلافل",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-13/%D9%81%D9%84%D8%A7%D9%81%D9%84.webp",
+    "generated": true,
+    "bytes": 201348
+  },
+  {
+    "id": "food-11-14",
+    "name": "لقمه کوکو سبزی",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-14/%D9%84%D9%82%D9%85%D9%87%20%DA%A9%D9%88%DA%A9%D9%88%20%D8%B3%D8%A8%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 209118
+  },
+  {
+    "id": "food-11-15",
+    "name": "لقمه کشک‌بادمجان",
+    "groups": [
+      "پیش‌غذای گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-11-15/%D9%84%D9%82%D9%85%D9%87%20%DA%A9%D8%B4%DA%A9%E2%80%8C%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 185936
+  },
+  {
+    "id": "food-12-01",
+    "name": "ماست ساده",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-01/%D9%85%D8%A7%D8%B3%D8%AA%20%D8%B3%D8%A7%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 142358
+  },
+  {
+    "id": "food-12-02",
+    "name": "ماست چکیده",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-02/%D9%85%D8%A7%D8%B3%D8%AA%20%DA%86%DA%A9%DB%8C%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 155236
+  },
+  {
+    "id": "food-12-03",
+    "name": "ماست‌وخیار",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-03/%D9%85%D8%A7%D8%B3%D8%AA%E2%80%8C%D9%88%D8%AE%DB%8C%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 164472
+  },
+  {
+    "id": "food-12-04",
+    "name": "ماست موسیر",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-04/%D9%85%D8%A7%D8%B3%D8%AA%20%D9%85%D9%88%D8%B3%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 143270
+  },
+  {
+    "id": "food-12-05",
+    "name": "بورانی اسفناج",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-05/%D8%A8%D9%88%D8%B1%D8%A7%D9%86%DB%8C%20%D8%A7%D8%B3%D9%81%D9%86%D8%A7%D8%AC.webp",
+    "generated": true,
+    "bytes": 188042
+  },
+  {
+    "id": "food-12-06",
+    "name": "بورانی بادمجان",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-06/%D8%A8%D9%88%D8%B1%D8%A7%D9%86%DB%8C%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 184024
+  },
+  {
+    "id": "food-12-07",
+    "name": "بورانی لبو",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-07/%D8%A8%D9%88%D8%B1%D8%A7%D9%86%DB%8C%20%D9%84%D8%A8%D9%88.webp",
+    "generated": true,
+    "bytes": 168120
+  },
+  {
+    "id": "food-12-08",
+    "name": "آبدوغ‌خیار",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-08/%D8%A2%D8%A8%D8%AF%D9%88%D8%BA%E2%80%8C%D8%AE%DB%8C%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 157098
+  },
+  {
+    "id": "food-12-09",
+    "name": "حمص",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-09/%D8%AD%D9%85%D8%B5.webp",
+    "generated": true,
+    "bytes": 164250
+  },
+  {
+    "id": "food-12-10",
+    "name": "باباغنوش",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-10/%D8%A8%D8%A7%D8%A8%D8%A7%D8%BA%D9%86%D9%88%D8%B4.webp",
+    "generated": true,
+    "bytes": 206676
+  },
+  {
+    "id": "food-12-11",
+    "name": "سینی پنیر، گردو و سبزی",
+    "groups": [
+      "پیش‌غذای سرد و لبنیات"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-12-11/%D8%B3%DB%8C%D9%86%DB%8C%20%D9%BE%D9%86%DB%8C%D8%B1%D8%8C%20%DA%AF%D8%B1%D8%AF%D9%88%20%D9%88%20%D8%B3%D8%A8%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 170842
+  },
+  {
+    "id": "food-13-01",
+    "name": "سبزی‌خوردن",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-01/%D8%B3%D8%A8%D8%B2%DB%8C%E2%80%8C%D8%AE%D9%88%D8%B1%D8%AF%D9%86.webp",
+    "generated": true,
+    "bytes": 195676
+  },
+  {
+    "id": "food-13-02",
+    "name": "پیاز تازه",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-02/%D9%BE%DB%8C%D8%A7%D8%B2%20%D8%AA%D8%A7%D8%B2%D9%87.webp",
+    "generated": true,
+    "bytes": 124066
+  },
+  {
+    "id": "food-13-03",
+    "name": "زیتون ساده",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-03/%D8%B2%DB%8C%D8%AA%D9%88%D9%86%20%D8%B3%D8%A7%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 147064
+  },
+  {
+    "id": "food-13-04",
+    "name": "زیتون پرورده",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-04/%D8%B2%DB%8C%D8%AA%D9%88%D9%86%20%D9%BE%D8%B1%D9%88%D8%B1%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 183220
+  },
+  {
+    "id": "food-13-05",
+    "name": "خیارشور",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-05/%D8%AE%DB%8C%D8%A7%D8%B1%D8%B4%D9%88%D8%B1.webp",
+    "generated": true,
+    "bytes": 172956
+  },
+  {
+    "id": "food-13-06",
+    "name": "ترشی مخلوط",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-06/%D8%AA%D8%B1%D8%B4%DB%8C%20%D9%85%D8%AE%D9%84%D9%88%D8%B7.webp",
+    "generated": true,
+    "bytes": 182864
+  },
+  {
+    "id": "food-13-07",
+    "name": "ترشی لیته",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-07/%D8%AA%D8%B1%D8%B4%DB%8C%20%D9%84%DB%8C%D8%AA%D9%87.webp",
+    "generated": true,
+    "bytes": 164926
+  },
+  {
+    "id": "food-13-08",
+    "name": "سیرترشی",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-08/%D8%B3%DB%8C%D8%B1%D8%AA%D8%B1%D8%B4%DB%8C.webp",
+    "generated": true,
+    "bytes": 148572
+  },
+  {
+    "id": "food-13-09",
+    "name": "ترشی بادمجان",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-09/%D8%AA%D8%B1%D8%B4%DB%8C%20%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 199310
+  },
+  {
+    "id": "food-13-10",
+    "name": "ترشی فلفل",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-10/%D8%AA%D8%B1%D8%B4%DB%8C%20%D9%81%D9%84%D9%81%D9%84.webp",
+    "generated": true,
+    "bytes": 142216
+  },
+  {
+    "id": "food-13-11",
+    "name": "شور مخلوط",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-11/%D8%B4%D9%88%D8%B1%20%D9%85%D8%AE%D9%84%D9%88%D8%B7.webp",
+    "generated": true,
+    "bytes": 133004
+  },
+  {
+    "id": "food-13-12",
+    "name": "لیموترش تازه",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-12/%D9%84%DB%8C%D9%85%D9%88%D8%AA%D8%B1%D8%B4%20%D8%AA%D8%A7%D8%B2%D9%87.webp",
+    "generated": true,
+    "bytes": 147632
+  },
+  {
+    "id": "food-13-13",
+    "name": "نارنج تازه",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-13/%D9%86%D8%A7%D8%B1%D9%86%D8%AC%20%D8%AA%D8%A7%D8%B2%D9%87.webp",
+    "generated": true,
+    "bytes": 164610
+  },
+  {
+    "id": "food-13-14",
+    "name": "گوجه کبابی",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-14/%DA%AF%D9%88%D8%AC%D9%87%20%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C.webp",
+    "generated": true,
+    "bytes": 193618
+  },
+  {
+    "id": "food-13-15",
+    "name": "فلفل کبابی",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-15/%D9%81%D9%84%D9%81%D9%84%20%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C.webp",
+    "generated": true,
+    "bytes": 205052
+  },
+  {
+    "id": "food-13-16",
+    "name": "بادمجان کبابی",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-16/%D8%A8%D8%A7%D8%AF%D9%85%D8%AC%D8%A7%D9%86%20%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C.webp",
+    "generated": true,
+    "bytes": 209032
+  },
+  {
+    "id": "food-13-17",
+    "name": "سبزیجات بخارپز",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-17/%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA%20%D8%A8%D8%AE%D8%A7%D8%B1%D9%BE%D8%B2.webp",
+    "generated": true,
+    "bytes": 166932
+  },
+  {
+    "id": "food-13-18",
+    "name": "سبزیجات گریل",
+    "groups": [
+      "مخلفات و دورچین"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-13-18/%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA%20%DA%AF%D8%B1%DB%8C%D9%84.webp",
+    "generated": true,
+    "bytes": 232252
+  },
+  {
+    "id": "food-14-01",
+    "name": "چلو ساده",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-01/%DA%86%D9%84%D9%88%20%D8%B3%D8%A7%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 161728
+  },
+  {
+    "id": "food-14-02",
+    "name": "چلو زعفرانی",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-02/%DA%86%D9%84%D9%88%20%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 175300
+  },
+  {
+    "id": "food-14-03",
+    "name": "کته",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-03/%DA%A9%D8%AA%D9%87.webp",
+    "generated": true,
+    "bytes": 136942
+  },
+  {
+    "id": "food-14-04",
+    "name": "باقالی‌پلو",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-04/%D8%A8%D8%A7%D9%82%D8%A7%D9%84%DB%8C%E2%80%8C%D9%BE%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 217708
+  },
+  {
+    "id": "food-14-07",
+    "name": "ته‌دیگ برنج",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-07/%D8%AA%D9%87%E2%80%8C%D8%AF%DB%8C%DA%AF%20%D8%A8%D8%B1%D9%86%D8%AC.webp",
+    "generated": true,
+    "bytes": 202130
+  },
+  {
+    "id": "food-14-08",
+    "name": "ته‌دیگ سیب‌زمینی",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-08/%D8%AA%D9%87%E2%80%8C%D8%AF%DB%8C%DA%AF%20%D8%B3%DB%8C%D8%A8%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 199780
+  },
+  {
+    "id": "food-14-09",
+    "name": "ته‌دیگ نان",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-09/%D8%AA%D9%87%E2%80%8C%D8%AF%DB%8C%DA%AF%20%D9%86%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 230232
+  },
+  {
+    "id": "food-14-10",
+    "name": "ته‌دیگ با خورش",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-10/%D8%AA%D9%87%E2%80%8C%D8%AF%DB%8C%DA%AF%20%D8%A8%D8%A7%20%D8%AE%D9%88%D8%B1%D8%B4.webp",
+    "generated": true,
+    "bytes": 215568
+  },
+  {
+    "id": "food-14-11",
+    "name": "نان سنگک",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-11/%D9%86%D8%A7%D9%86%20%D8%B3%D9%86%DA%AF%DA%A9.webp",
+    "generated": true,
+    "bytes": 240704
+  },
+  {
+    "id": "food-14-12",
+    "name": "نان بربری",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-12/%D9%86%D8%A7%D9%86%20%D8%A8%D8%B1%D8%A8%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 232792
+  },
+  {
+    "id": "food-14-13",
+    "name": "نان تافتون",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-13/%D9%86%D8%A7%D9%86%20%D8%AA%D8%A7%D9%81%D8%AA%D9%88%D9%86.webp",
+    "generated": true,
+    "bytes": 195412
+  },
+  {
+    "id": "food-14-14",
+    "name": "نان لواش",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-14/%D9%86%D8%A7%D9%86%20%D9%84%D9%88%D8%A7%D8%B4.webp",
+    "generated": true,
+    "bytes": 235814
+  },
+  {
+    "id": "food-14-15",
+    "name": "نان محلی تازه",
+    "groups": [
+      "برنج، نان و ته‌دیگ"
+    ],
+    "outlets": [
+      "restaurant"
+    ],
+    "url": "/menu-images/iran/catalog/food-14-15/%D9%86%D8%A7%D9%86%20%D9%85%D8%AD%D9%84%DB%8C%20%D8%AA%D8%A7%D8%B2%D9%87.webp",
+    "generated": true,
+    "bytes": 227426
+  },
+  {
+    "id": "food-15-01",
+    "name": "شله‌زرد",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-01/%D8%B4%D9%84%D9%87%E2%80%8C%D8%B2%D8%B1%D8%AF.webp",
+    "generated": true,
+    "bytes": 142372
+  },
+  {
+    "id": "food-15-02",
+    "name": "فرنی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-02/%D9%81%D8%B1%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 146338
+  },
+  {
+    "id": "food-15-03",
+    "name": "شیربرنج",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-03/%D8%B4%DB%8C%D8%B1%D8%A8%D8%B1%D9%86%D8%AC.webp",
+    "generated": true,
+    "bytes": 168702
+  },
+  {
+    "id": "food-15-04",
+    "name": "مسقطی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-04/%D9%85%D8%B3%D9%82%D8%B7%DB%8C.webp",
+    "generated": true,
+    "bytes": 176950
+  },
+  {
+    "id": "food-15-05",
+    "name": "رنگینک",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-05/%D8%B1%D9%86%DA%AF%DB%8C%D9%86%DA%A9.webp",
+    "generated": true,
+    "bytes": 178082
+  },
+  {
+    "id": "food-15-06",
+    "name": "حلوا",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-06/%D8%AD%D9%84%D9%88%D8%A7.webp",
+    "generated": true,
+    "bytes": 182078
+  },
+  {
+    "id": "food-15-07",
+    "name": "حلوای هویج",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-07/%D8%AD%D9%84%D9%88%D8%A7%DB%8C%20%D9%87%D9%88%DB%8C%D8%AC.webp",
+    "generated": true,
+    "bytes": 187232
+  },
+  {
+    "id": "food-15-08",
+    "name": "کاچی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-08/%DA%A9%D8%A7%DA%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 168136
+  },
+  {
+    "id": "food-15-09",
+    "name": "خورش ماست اصفهانی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-09/%D8%AE%D9%88%D8%B1%D8%B4%20%D9%85%D8%A7%D8%B3%D8%AA%20%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 132566
+  },
+  {
+    "id": "food-15-10",
+    "name": "دیگچه مشهدی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-10/%D8%AF%DB%8C%DA%AF%DA%86%D9%87%20%D9%85%D8%B4%D9%87%D8%AF%DB%8C.webp",
+    "generated": true,
+    "bytes": 175284
+  },
+  {
+    "id": "food-15-11",
+    "name": "مشکوفی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-11/%D9%85%D8%B4%DA%A9%D9%88%D9%81%DB%8C.webp",
+    "generated": true,
+    "bytes": 140514
+  },
+  {
+    "id": "food-15-12",
+    "name": "بستنی سنتی زعفرانی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-12/%D8%A8%D8%B3%D8%AA%D9%86%DB%8C%20%D8%B3%D9%86%D8%AA%DB%8C%20%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 174916
+  },
+  {
+    "id": "food-15-13",
+    "name": "فالوده شیرازی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-13/%D9%81%D8%A7%D9%84%D9%88%D8%AF%D9%87%20%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 152648
+  },
+  {
+    "id": "food-15-14",
+    "name": "بستنی و فالوده",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-14/%D8%A8%D8%B3%D8%AA%D9%86%DB%8C%20%D9%88%20%D9%81%D8%A7%D9%84%D9%88%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 173590
+  },
+  {
+    "id": "food-15-15",
+    "name": "سینی شیرینی ایرانی",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-15/%D8%B3%DB%8C%D9%86%DB%8C%20%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 226712
+  },
+  {
+    "id": "food-15-16",
+    "name": "میوه فصل",
+    "groups": [
+      "دسرهای ایرانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-15-16/%D9%85%DB%8C%D9%88%D9%87%20%D9%81%D8%B5%D9%84.webp",
+    "generated": true,
+    "bytes": 217930
+  },
+  {
+    "id": "food-16-01",
+    "name": "ژله",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-01/%DA%98%D9%84%D9%87.webp",
+    "generated": true,
+    "bytes": 162580
+  },
+  {
+    "id": "food-16-02",
+    "name": "ژله میوه‌ای",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-02/%DA%98%D9%84%D9%87%20%D9%85%DB%8C%D9%88%D9%87%E2%80%8C%D8%A7%DB%8C.webp",
+    "generated": true,
+    "bytes": 168276
+  },
+  {
+    "id": "food-16-03",
+    "name": "کرم کارامل",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-03/%DA%A9%D8%B1%D9%85%20%DA%A9%D8%A7%D8%B1%D8%A7%D9%85%D9%84.webp",
+    "generated": true,
+    "bytes": 133910
+  },
+  {
+    "id": "food-16-04",
+    "name": "پاناکوتا",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-04/%D9%BE%D8%A7%D9%86%D8%A7%DA%A9%D9%88%D8%AA%D8%A7.webp",
+    "generated": true,
+    "bytes": 130932
+  },
+  {
+    "id": "food-16-05",
+    "name": "موس شکلات",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-05/%D9%85%D9%88%D8%B3%20%D8%B4%DA%A9%D9%84%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 150276
+  },
+  {
+    "id": "food-16-06",
+    "name": "تیرامیسو",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-06/%D8%AA%DB%8C%D8%B1%D8%A7%D9%85%DB%8C%D8%B3%D9%88.webp",
+    "generated": true,
+    "bytes": 229776
+  },
+  {
+    "id": "food-16-07",
+    "name": "چیزکیک",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-07/%DA%86%DB%8C%D8%B2%DA%A9%DB%8C%DA%A9.webp",
+    "generated": true,
+    "bytes": 154886
+  },
+  {
+    "id": "food-16-08",
+    "name": "کیک شکلاتی",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-08/%DA%A9%DB%8C%DA%A9%20%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C.webp",
+    "generated": true,
+    "bytes": 180246
+  },
+  {
+    "id": "food-16-09",
+    "name": "براونی با بستنی",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-09/%D8%A8%D8%B1%D8%A7%D9%88%D9%86%DB%8C%20%D8%A8%D8%A7%20%D8%A8%D8%B3%D8%AA%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 176770
+  },
+  {
+    "id": "food-16-10",
+    "name": "سالاد میوه",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-10/%D8%B3%D8%A7%D9%84%D8%A7%D8%AF%20%D9%85%DB%8C%D9%88%D9%87.webp",
+    "generated": true,
+    "bytes": 138406
+  },
+  {
+    "id": "food-16-11",
+    "name": "بستنی اسکوپی",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-16-11/%D8%A8%D8%B3%D8%AA%D9%86%DB%8C%20%D8%A7%D8%B3%DA%A9%D9%88%D9%BE%DB%8C.webp",
+    "generated": true,
+    "bytes": 154554
+  },
+  {
+    "id": "food-17-01",
+    "name": "دوغ ساده",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-01/%D8%AF%D9%88%D8%BA%20%D8%B3%D8%A7%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 123482
+  },
+  {
+    "id": "food-17-02",
+    "name": "دوغ محلی",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-02/%D8%AF%D9%88%D8%BA%20%D9%85%D8%AD%D9%84%DB%8C.webp",
+    "generated": true,
+    "bytes": 121822
+  },
+  {
+    "id": "food-17-03",
+    "name": "دوغ گازدار",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-03/%D8%AF%D9%88%D8%BA%20%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 147624
+  },
+  {
+    "id": "food-17-04",
+    "name": "دوغ نعناع",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-04/%D8%AF%D9%88%D8%BA%20%D9%86%D8%B9%D9%86%D8%A7%D8%B9.webp",
+    "generated": true,
+    "bytes": 108262
+  },
+  {
+    "id": "food-17-05",
+    "name": "آب معدنی",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-05/%D8%A2%D8%A8%20%D9%85%D8%B9%D8%AF%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 144666
+  },
+  {
+    "id": "food-17-06",
+    "name": "آب گازدار",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-06/%D8%A2%D8%A8%20%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 158410
+  },
+  {
+    "id": "food-17-07",
+    "name": "نوشابه",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-07/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87.webp",
+    "generated": true,
+    "bytes": 168698
+  },
+  {
+    "id": "food-17-08",
+    "name": "ماءالشعیر",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-08/%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 134294
+  },
+  {
+    "id": "food-17-09",
+    "name": "شربت سکنجبین",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-09/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%B3%DA%A9%D9%86%D8%AC%D8%A8%DB%8C%D9%86.webp",
+    "generated": true,
+    "bytes": 158642
+  },
+  {
+    "id": "food-17-10",
+    "name": "شربت خاکشیر",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-10/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%AE%D8%A7%DA%A9%D8%B4%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 160388
+  },
+  {
+    "id": "food-17-11",
+    "name": "شربت تخم‌شربتی",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-11/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%AA%D8%AE%D9%85%E2%80%8C%D8%B4%D8%B1%D8%A8%D8%AA%DB%8C.webp",
+    "generated": true,
+    "bytes": 146888
+  },
+  {
+    "id": "food-17-12",
+    "name": "شربت زعفران",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-12/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 151408
+  },
+  {
+    "id": "food-17-13",
+    "name": "شربت به‌لیمو",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-13/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%A8%D9%87%E2%80%8C%D9%84%DB%8C%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 150930
+  },
+  {
+    "id": "food-17-14",
+    "name": "شربت آلبالو",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-14/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 147768
+  },
+  {
+    "id": "food-17-15",
+    "name": "شربت آبلیمو",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-15/%D8%B4%D8%B1%D8%A8%D8%AA%20%D8%A2%D8%A8%D9%84%DB%8C%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 123644
+  },
+  {
+    "id": "food-17-16",
+    "name": "آب‌انار",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-16/%D8%A2%D8%A8%E2%80%8C%D8%A7%D9%86%D8%A7%D8%B1.webp",
+    "generated": true,
+    "bytes": 159178
+  },
+  {
+    "id": "food-17-17",
+    "name": "آب‌پرتقال",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-17-17/%D8%A2%D8%A8%E2%80%8C%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84.webp",
+    "generated": true,
+    "bytes": 141650
+  },
+  {
+    "id": "food-18-01",
+    "name": "پیتزا مارگاریتا",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-01/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D9%85%D8%A7%D8%B1%DA%AF%D8%A7%D8%B1%DB%8C%D8%AA%D8%A7.webp",
+    "generated": true,
+    "bytes": 203062
+  },
+  {
+    "id": "food-18-02",
+    "name": "پیتزا پپرونی",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-02/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D9%BE%D9%BE%D8%B1%D9%88%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 222582
+  },
+  {
+    "id": "food-18-03",
+    "name": "پیتزا مخلوط",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-03/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D9%85%D8%AE%D9%84%D9%88%D8%B7.webp",
+    "generated": true,
+    "bytes": 246164
+  },
+  {
+    "id": "food-18-04",
+    "name": "پیتزا مخصوص",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-04/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5.webp",
+    "generated": true,
+    "bytes": 227490
+  },
+  {
+    "id": "food-18-05",
+    "name": "پیتزا گوشت و قارچ",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-05/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%DA%AF%D9%88%D8%B4%D8%AA%20%D9%88%20%D9%82%D8%A7%D8%B1%DA%86.webp",
+    "generated": true,
+    "bytes": 229748
+  },
+  {
+    "id": "food-18-06",
+    "name": "پیتزا مرغ و قارچ",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-06/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D9%85%D8%B1%D8%BA%20%D9%88%20%D9%82%D8%A7%D8%B1%DA%86.webp",
+    "generated": true,
+    "bytes": 230102
+  },
+  {
+    "id": "food-18-07",
+    "name": "پیتزا استیک",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-07/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9.webp",
+    "generated": true,
+    "bytes": 258010
+  },
+  {
+    "id": "food-18-08",
+    "name": "پیتزا مرغ باربیکیو",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-08/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D9%85%D8%B1%D8%BA%20%D8%A8%D8%A7%D8%B1%D8%A8%DB%8C%DA%A9%DB%8C%D9%88.webp",
+    "generated": true,
+    "bytes": 211068
+  },
+  {
+    "id": "food-18-09",
+    "name": "پیتزا سبزیجات",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-09/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 244186
+  },
+  {
+    "id": "food-18-10",
+    "name": "پیتزا چهار پنیر",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-10/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%DA%86%D9%87%D8%A7%D8%B1%20%D9%BE%D9%86%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 199416
+  },
+  {
+    "id": "food-18-11",
+    "name": "پیتزا آلفردو",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-11/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D8%A2%D9%84%D9%81%D8%B1%D8%AF%D9%88.webp",
+    "generated": true,
+    "bytes": 242944
+  },
+  {
+    "id": "food-18-12",
+    "name": "پیتزا سوسیس و قارچ",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-12/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D8%B3%D9%88%D8%B3%DB%8C%D8%B3%20%D9%88%20%D9%82%D8%A7%D8%B1%DA%86.webp",
+    "generated": true,
+    "bytes": 210472
+  },
+  {
+    "id": "food-18-13",
+    "name": "پیتزا ژامبون و قارچ",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-13/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%DA%98%D8%A7%D9%85%D8%A8%D9%88%D9%86%20%D9%88%20%D9%82%D8%A7%D8%B1%DA%86.webp",
+    "generated": true,
+    "bytes": 221758
+  },
+  {
+    "id": "food-18-14",
+    "name": "پیتزا دریایی",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-14/%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7%20%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 236836
+  },
+  {
+    "id": "food-18-15",
+    "name": "کالزونه",
+    "groups": [
+      "پیتزا"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/food-18-15/%DA%A9%D8%A7%D9%84%D8%B2%D9%88%D9%86%D9%87.webp",
+    "generated": true,
+    "bytes": 174600
+  },
+  {
+    "id": "it-01-01",
+    "name": "بروسکتای گوجه",
+    "groups": [
+      "پیش‌غذاهای ایتالیایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "lounge",
+      "cafe"
+    ],
+    "url": "/menu-images/iran/catalog/it-01-01/%D8%A8%D8%B1%D9%88%D8%B3%DA%A9%D8%AA%D8%A7%DB%8C%20%DA%AF%D9%88%D8%AC%D9%87.webp",
+    "generated": true,
+    "bytes": 213036
+  },
+  {
+    "id": "it-10-02",
+    "name": "فوکاچای رزماری",
+    "groups": [
+      "نان و ساندویچ ایتالیایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-10-02/%D9%81%D9%88%DA%A9%D8%A7%DA%86%D8%A7%DB%8C%20%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 197528
+  },
+  {
+    "id": "it-10-04",
+    "name": "پنینی کاپرزه",
+    "groups": [
+      "نان و ساندویچ ایتالیایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-10-04/%D9%BE%D9%86%DB%8C%D9%86%DB%8C%20%DA%A9%D8%A7%D9%BE%D8%B1%D8%B2%D9%87.webp",
+    "generated": true,
+    "bytes": 187898
+  },
+  {
+    "id": "it-11-09",
+    "name": "آفوگاتو",
+    "groups": [
+      "دسرهای رستورانی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-11-09/%D8%A2%D9%81%D9%88%DA%AF%D8%A7%D8%AA%D9%88.webp",
+    "generated": true,
+    "bytes": 129602
+  },
+  {
+    "id": "it-12-01",
+    "name": "اسپرسوی ایتالیایی",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-12-01/%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88%DB%8C%20%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 126694
+  },
+  {
+    "id": "it-12-02",
+    "name": "کاپوچینوی ایتالیایی",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-12-02/%DA%A9%D8%A7%D9%BE%D9%88%DA%86%DB%8C%D9%86%D9%88%DB%8C%20%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 144388
+  },
+  {
+    "id": "it-12-03",
+    "name": "ماکیاتوی ایتالیایی",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-12-03/%D9%85%D8%A7%DA%A9%DB%8C%D8%A7%D8%AA%D9%88%DB%8C%20%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 128204
+  },
+  {
+    "id": "it-12-04",
+    "name": "لاته ماکیاتو",
+    "groups": [
+      "نوشیدنی‌های گرم"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/it-12-04/%D9%84%D8%A7%D8%AA%D9%87%20%D9%85%D8%A7%DA%A9%DB%8C%D8%A7%D8%AA%D9%88.webp",
+    "generated": true,
+    "bytes": 109588
+  },
+  {
+    "id": "us-01-01",
+    "name": "همبرگر کلاسیک آمریکایی",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/us-01-01/%D9%87%D9%85%D8%A8%D8%B1%DA%AF%D8%B1%20%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 179896
+  },
+  {
+    "id": "us-01-02",
+    "name": "چیزبرگر آمریکایی",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/us-01-02/%DA%86%DB%8C%D8%B2%D8%A8%D8%B1%DA%AF%D8%B1%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 170724
+  },
+  {
+    "id": "us-01-03",
+    "name": "دبل اسمش‌برگر",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/us-01-03/%D8%AF%D8%A8%D9%84%20%D8%A7%D8%B3%D9%85%D8%B4%E2%80%8C%D8%A8%D8%B1%DA%AF%D8%B1.webp",
+    "generated": true,
+    "bytes": 150676
+  },
+  {
+    "id": "us-01-05",
+    "name": "برگر قارچ و سوئیس",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/us-01-05/%D8%A8%D8%B1%DA%AF%D8%B1%20%D9%82%D8%A7%D8%B1%DA%86%20%D9%88%20%D8%B3%D9%88%D8%A6%DB%8C%D8%B3.webp",
+    "generated": true,
+    "bytes": 176084
+  },
+  {
+    "id": "us-01-06",
+    "name": "برگر لوبیای سیاه",
+    "groups": [
+      "برگرهای آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "cafe"
+    ],
+    "url": "/menu-images/iran/catalog/us-01-06/%D8%A8%D8%B1%DA%AF%D8%B1%20%D9%84%D9%88%D8%A8%DB%8C%D8%A7%DB%8C%20%D8%B3%DB%8C%D8%A7%D9%87.webp",
+    "generated": true,
+    "bytes": 193576
+  },
+  {
+    "id": "us-02-06",
+    "name": "گریلد چیز",
+    "groups": [
+      "ساندویچ و هات‌داگ آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "cafe"
+    ],
+    "url": "/menu-images/iran/catalog/us-02-06/%DA%AF%D8%B1%DB%8C%D9%84%D8%AF%20%DA%86%DB%8C%D8%B2.webp",
+    "generated": true,
+    "bytes": 200282
+  },
+  {
+    "id": "us-04-03",
+    "name": "بال بوفالو",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-04-03/%D8%A8%D8%A7%D9%84%20%D8%A8%D9%88%D9%81%D8%A7%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 197796
+  },
+  {
+    "id": "us-04-04",
+    "name": "چیکن تندرز",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-04-04/%DA%86%DB%8C%DA%A9%D9%86%20%D8%AA%D9%86%D8%AF%D8%B1%D8%B2.webp",
+    "generated": true,
+    "bytes": 181796
+  },
+  {
+    "id": "us-04-06",
+    "name": "ساندویچ مرغ سوخاری آمریکایی",
+    "groups": [
+      "مرغ و بال آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood"
+    ],
+    "url": "/menu-images/iran/catalog/us-04-06/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%D9%85%D8%B1%D8%BA%20%D8%B3%D9%88%D8%AE%D8%A7%D8%B1%DB%8C%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 167644
+  },
+  {
+    "id": "us-07-04",
+    "name": "کسادیای پنیر",
+    "groups": [
+      "تکس‌مکس آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-07-04/%DA%A9%D8%B3%D8%A7%D8%AF%DB%8C%D8%A7%DB%8C%20%D9%BE%D9%86%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 184614
+  },
+  {
+    "id": "us-10-03",
+    "name": "موزارلا استیکس",
+    "groups": [
+      "پیش‌غذا و مخلفات آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "fastfood",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-10-03/%D9%85%D9%88%D8%B2%D8%A7%D8%B1%D9%84%D8%A7%20%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%D8%B3.webp",
+    "generated": true,
+    "bytes": 209228
+  },
+  {
+    "id": "us-11-01",
+    "name": "پنکیک باترمیلک",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-11-01/%D9%BE%D9%86%DA%A9%DB%8C%DA%A9%20%D8%A8%D8%A7%D8%AA%D8%B1%D9%85%DB%8C%D9%84%DA%A9.webp",
+    "generated": true,
+    "bytes": 206976
+  },
+  {
+    "id": "us-11-02",
+    "name": "وافل آمریکایی",
+    "groups": [
+      "صبحانه آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-11-02/%D9%88%D8%A7%D9%81%D9%84%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 195088
+  },
+  {
+    "id": "us-13-02",
+    "name": "قهوه کلدبرو",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-13-02/%D9%82%D9%87%D9%88%D9%87%20%DA%A9%D9%84%D8%AF%D8%A8%D8%B1%D9%88.webp",
+    "generated": true,
+    "bytes": 155876
+  },
+  {
+    "id": "us-13-03",
+    "name": "لاته وانیلی آمریکایی",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-13-03/%D9%84%D8%A7%D8%AA%D9%87%20%D9%88%D8%A7%D9%86%DB%8C%D9%84%DB%8C%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 120924
+  },
+  {
+    "id": "us-13-04",
+    "name": "موکای آمریکایی",
+    "groups": [
+      "نوشیدنی‌های کافه آمریکایی"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-13-04/%D9%85%D9%88%DA%A9%D8%A7%DB%8C%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 127586
+  },
+  {
+    "id": "us-14-01",
+    "name": "میلک‌شیک وانیلی آمریکایی",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-14-01/%D9%85%DB%8C%D9%84%DA%A9%E2%80%8C%D8%B4%DB%8C%DA%A9%20%D9%88%D8%A7%D9%86%DB%8C%D9%84%DB%8C%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 113012
+  },
+  {
+    "id": "us-14-02",
+    "name": "میلک‌شیک شکلاتی آمریکایی",
+    "groups": [
+      "نوشیدنی‌ها"
+    ],
+    "outlets": [
+      "restaurant",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/us-14-02/%D9%85%DB%8C%D9%84%DA%A9%E2%80%8C%D8%B4%DB%8C%DA%A9%20%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 111304
+  },
+  {
+    "id": "outlet-01-01",
+    "name": "ساندویچ بندری",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-01/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%D8%A8%D9%86%D8%AF%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 220772
+  },
+  {
+    "id": "outlet-01-02",
+    "name": "ساندویچ فلافل",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-02/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%D9%81%D9%84%D8%A7%D9%81%D9%84.webp",
+    "generated": true,
+    "bytes": 233060
+  },
+  {
+    "id": "outlet-01-03",
+    "name": "ساندویچ کتلت",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-03/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%DA%A9%D8%AA%D9%84%D8%AA.webp",
+    "generated": true,
+    "bytes": 205338
+  },
+  {
+    "id": "outlet-01-04",
+    "name": "ساندویچ کوکو سبزی",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-04/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%DA%A9%D9%88%DA%A9%D9%88%20%D8%B3%D8%A8%D8%B2%DB%8C.webp",
+    "generated": true,
+    "bytes": 238756
+  },
+  {
+    "id": "outlet-01-05",
+    "name": "ساندویچ مرغ و قارچ",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-05/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%D9%85%D8%B1%D8%BA%20%D9%88%20%D9%82%D8%A7%D8%B1%DA%86.webp",
+    "generated": true,
+    "bytes": 187048
+  },
+  {
+    "id": "outlet-01-06",
+    "name": "ساندویچ ژامبون بوقلمون",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-06/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%DA%98%D8%A7%D9%85%D8%A8%D9%88%D9%86%20%D8%A8%D9%88%D9%82%D9%84%D9%85%D9%88%D9%86.webp",
+    "generated": true,
+    "bytes": 181536
+  },
+  {
+    "id": "outlet-01-07",
+    "name": "ساندویچ رست‌بیف",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-07/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%D8%B1%D8%B3%D8%AA%E2%80%8C%D8%A8%DB%8C%D9%81.webp",
+    "generated": true,
+    "bytes": 187234
+  },
+  {
+    "id": "outlet-01-08",
+    "name": "هات‌داگ گوشت گاو",
+    "groups": [
+      "ساندویچ و لقمه"
+    ],
+    "outlets": [
+      "fastfood",
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-01-08/%D9%87%D8%A7%D8%AA%E2%80%8C%D8%AF%D8%A7%DA%AF%20%DA%AF%D9%88%D8%B4%D8%AA%20%DA%AF%D8%A7%D9%88.webp",
+    "generated": true,
+    "bytes": 199646
+  },
+  {
+    "id": "outlet-03-01",
+    "name": "آمریکانو",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-01/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D9%86%D9%88.webp",
+    "generated": true,
+    "bytes": 172478
+  },
+  {
+    "id": "outlet-03-02",
+    "name": "لاته ساده",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-02/%D9%84%D8%A7%D8%AA%D9%87%20%D8%B3%D8%A7%D8%AF%D9%87.webp",
+    "generated": true,
+    "bytes": 128778
+  },
+  {
+    "id": "outlet-03-03",
+    "name": "فلت‌وایت",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-03/%D9%81%D9%84%D8%AA%E2%80%8C%D9%88%D8%A7%DB%8C%D8%AA.webp",
+    "generated": true,
+    "bytes": 109352
+  },
+  {
+    "id": "outlet-03-04",
+    "name": "قهوه فرانسه دمی",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-04/%D9%82%D9%87%D9%88%D9%87%20%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87%20%D8%AF%D9%85%DB%8C.webp",
+    "generated": true,
+    "bytes": 143640
+  },
+  {
+    "id": "outlet-03-05",
+    "name": "هات‌چاکلت کلاسیک",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-05/%D9%87%D8%A7%D8%AA%E2%80%8C%DA%86%D8%A7%DA%A9%D9%84%D8%AA%20%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9.webp",
+    "generated": true,
+    "bytes": 146260
+  },
+  {
+    "id": "outlet-03-06",
+    "name": "وایت‌چاکلت گرم",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-06/%D9%88%D8%A7%DB%8C%D8%AA%E2%80%8C%DA%86%D8%A7%DA%A9%D9%84%D8%AA%20%DA%AF%D8%B1%D9%85.webp",
+    "generated": true,
+    "bytes": 107774
+  },
+  {
+    "id": "outlet-03-07",
+    "name": "چای ماسالا",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-07/%DA%86%D8%A7%DB%8C%20%D9%85%D8%A7%D8%B3%D8%A7%D9%84%D8%A7.webp",
+    "generated": true,
+    "bytes": 146170
+  },
+  {
+    "id": "outlet-03-08",
+    "name": "شیر عسل گرم",
+    "groups": [
+      "قهوه و نوشیدنی گرم"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-03-08/%D8%B4%DB%8C%D8%B1%20%D8%B9%D8%B3%D9%84%20%DA%AF%D8%B1%D9%85.webp",
+    "generated": true,
+    "bytes": 119344
+  },
+  {
+    "id": "outlet-04-01",
+    "name": "چای ایرانی",
+    "groups": [
+      "چای و دمنوش"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-04-01/%DA%86%D8%A7%DB%8C%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 128834
+  },
+  {
+    "id": "outlet-04-02",
+    "name": "چای زعفران",
+    "groups": [
+      "چای و دمنوش"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-04-02/%DA%86%D8%A7%DB%8C%20%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86.webp",
+    "generated": true,
+    "bytes": 156334
+  },
+  {
+    "id": "outlet-04-03",
+    "name": "دمنوش گل‌گاوزبان و لیمو",
+    "groups": [
+      "چای و دمنوش"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-04-03/%D8%AF%D9%85%D9%86%D9%88%D8%B4%20%DA%AF%D9%84%E2%80%8C%DA%AF%D8%A7%D9%88%D8%B2%D8%A8%D8%A7%D9%86%20%D9%88%20%D9%84%DB%8C%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 168942
+  },
+  {
+    "id": "outlet-04-04",
+    "name": "دمنوش به‌لیمو",
+    "groups": [
+      "چای و دمنوش"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-04-04/%D8%AF%D9%85%D9%86%D9%88%D8%B4%20%D8%A8%D9%87%E2%80%8C%D9%84%DB%8C%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 158544
+  },
+  {
+    "id": "outlet-04-05",
+    "name": "دمنوش سیب و دارچین",
+    "groups": [
+      "چای و دمنوش"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-04-05/%D8%AF%D9%85%D9%86%D9%88%D8%B4%20%D8%B3%DB%8C%D8%A8%20%D9%88%20%D8%AF%D8%A7%D8%B1%DA%86%DB%8C%D9%86.webp",
+    "generated": true,
+    "bytes": 145884
+  },
+  {
+    "id": "outlet-06-01",
+    "name": "آیس‌آمریکانو",
+    "groups": [
+      "قهوه و نوشیدنی سرد"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-06-01/%D8%A2%DB%8C%D8%B3%E2%80%8C%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D9%86%D9%88.webp",
+    "generated": true,
+    "bytes": 159836
+  },
+  {
+    "id": "outlet-06-02",
+    "name": "آیس‌لاته",
+    "groups": [
+      "قهوه و نوشیدنی سرد"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-06-02/%D8%A2%DB%8C%D8%B3%E2%80%8C%D9%84%D8%A7%D8%AA%D9%87.webp",
+    "generated": true,
+    "bytes": 125768
+  },
+  {
+    "id": "outlet-06-03",
+    "name": "آیس‌موکا",
+    "groups": [
+      "قهوه و نوشیدنی سرد"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-06-03/%D8%A2%DB%8C%D8%B3%E2%80%8C%D9%85%D9%88%DA%A9%D8%A7.webp",
+    "generated": true,
+    "bytes": 123220
+  },
+  {
+    "id": "outlet-06-04",
+    "name": "فراپه قهوه",
+    "groups": [
+      "قهوه و نوشیدنی سرد"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-06-04/%D9%81%D8%B1%D8%A7%D9%BE%D9%87%20%D9%82%D9%87%D9%88%D9%87.webp",
+    "generated": true,
+    "bytes": 115262
+  },
+  {
+    "id": "outlet-06-05",
+    "name": "آیس‌تی هلو",
+    "groups": [
+      "قهوه و نوشیدنی سرد"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-06-05/%D8%A2%DB%8C%D8%B3%E2%80%8C%D8%AA%DB%8C%20%D9%87%D9%84%D9%88.webp",
+    "generated": true,
+    "bytes": 162366
+  },
+  {
+    "id": "outlet-06-06",
+    "name": "آیس‌تی لیمو",
+    "groups": [
+      "قهوه و نوشیدنی سرد"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-06-06/%D8%A2%DB%8C%D8%B3%E2%80%8C%D8%AA%DB%8C%20%D9%84%DB%8C%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 134946
+  },
+  {
+    "id": "outlet-07-01",
+    "name": "شیک توت‌فرنگی",
+    "groups": [
+      "شیک و اسموتی"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-07-01/%D8%B4%DB%8C%DA%A9%20%D8%AA%D9%88%D8%AA%E2%80%8C%D9%81%D8%B1%D9%86%DA%AF%DB%8C.webp",
+    "generated": true,
+    "bytes": 114370
+  },
+  {
+    "id": "outlet-07-02",
+    "name": "شیک موز",
+    "groups": [
+      "شیک و اسموتی"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-07-02/%D8%B4%DB%8C%DA%A9%20%D9%85%D9%88%D8%B2.webp",
+    "generated": true,
+    "bytes": 104806
+  },
+  {
+    "id": "outlet-07-03",
+    "name": "شیک کره بادام‌زمینی",
+    "groups": [
+      "شیک و اسموتی"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-07-03/%D8%B4%DB%8C%DA%A9%20%DA%A9%D8%B1%D9%87%20%D8%A8%D8%A7%D8%AF%D8%A7%D9%85%E2%80%8C%D8%B2%D9%85%DB%8C%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 127042
+  },
+  {
+    "id": "outlet-07-04",
+    "name": "شیک پسته",
+    "groups": [
+      "شیک و اسموتی"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-07-04/%D8%B4%DB%8C%DA%A9%20%D9%BE%D8%B3%D8%AA%D9%87.webp",
+    "generated": true,
+    "bytes": 93992
+  },
+  {
+    "id": "outlet-07-05",
+    "name": "اسموتی انبه و موز",
+    "groups": [
+      "شیک و اسموتی"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-07-05/%D8%A7%D8%B3%D9%85%D9%88%D8%AA%DB%8C%20%D8%A7%D9%86%D8%A8%D9%87%20%D9%88%20%D9%85%D9%88%D8%B2.webp",
+    "generated": true,
+    "bytes": 112502
+  },
+  {
+    "id": "outlet-07-06",
+    "name": "اسموتی توت‌های قرمز",
+    "groups": [
+      "شیک و اسموتی"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-07-06/%D8%A7%D8%B3%D9%85%D9%88%D8%AA%DB%8C%20%D8%AA%D9%88%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%82%D8%B1%D9%85%D8%B2.webp",
+    "generated": true,
+    "bytes": 153024
+  },
+  {
+    "id": "outlet-08-01",
+    "name": "موهیتو بدون الکل",
+    "groups": [
+      "موکتل بدون الکل"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-08-01/%D9%85%D9%88%D9%87%DB%8C%D8%AA%D9%88%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D9%84%DA%A9%D9%84.webp",
+    "generated": true,
+    "bytes": 186934
+  },
+  {
+    "id": "outlet-08-02",
+    "name": "بری‌موهیتو بدون الکل",
+    "groups": [
+      "موکتل بدون الکل"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-08-02/%D8%A8%D8%B1%DB%8C%E2%80%8C%D9%85%D9%88%D9%87%DB%8C%D8%AA%D9%88%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D9%84%DA%A9%D9%84.webp",
+    "generated": true,
+    "bytes": 194672
+  },
+  {
+    "id": "outlet-08-03",
+    "name": "پیناکولادای بدون الکل",
+    "groups": [
+      "موکتل بدون الکل"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-08-03/%D9%BE%DB%8C%D9%86%D8%A7%DA%A9%D9%88%D9%84%D8%A7%D8%AF%D8%A7%DB%8C%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D9%84%DA%A9%D9%84.webp",
+    "generated": true,
+    "bytes": 144408
+  },
+  {
+    "id": "outlet-08-04",
+    "name": "موکتل انار و رزماری",
+    "groups": [
+      "موکتل بدون الکل"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-08-04/%D9%85%D9%88%DA%A9%D8%AA%D9%84%20%D8%A7%D9%86%D8%A7%D8%B1%20%D9%88%20%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C.webp",
+    "generated": true,
+    "bytes": 164254
+  },
+  {
+    "id": "outlet-08-05",
+    "name": "موکتل خیار و لیمو",
+    "groups": [
+      "موکتل بدون الکل"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-08-05/%D9%85%D9%88%DA%A9%D8%AA%D9%84%20%D8%AE%DB%8C%D8%A7%D8%B1%20%D9%88%20%D9%84%DB%8C%D9%85%D9%88.webp",
+    "generated": true,
+    "bytes": 155594
+  },
+  {
+    "id": "outlet-09-01",
+    "name": "کیک هویج و گردو",
+    "groups": [
+      "کیک و شیرینی کافه"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-09-01/%DA%A9%DB%8C%DA%A9%20%D9%87%D9%88%DB%8C%D8%AC%20%D9%88%20%DA%AF%D8%B1%D8%AF%D9%88.webp",
+    "generated": true,
+    "bytes": 187086
+  },
+  {
+    "id": "outlet-09-02",
+    "name": "کیک لیمویی",
+    "groups": [
+      "کیک و شیرینی کافه"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-09-02/%DA%A9%DB%8C%DA%A9%20%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C.webp",
+    "generated": true,
+    "bytes": 203500
+  },
+  {
+    "id": "outlet-09-03",
+    "name": "کوکی شکلاتی",
+    "groups": [
+      "کیک و شیرینی کافه"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-09-03/%DA%A9%D9%88%DA%A9%DB%8C%20%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C.webp",
+    "generated": true,
+    "bytes": 220570
+  },
+  {
+    "id": "outlet-09-04",
+    "name": "کروسان کره‌ای",
+    "groups": [
+      "کیک و شیرینی کافه"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-09-04/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86%20%DA%A9%D8%B1%D9%87%E2%80%8C%D8%A7%DB%8C.webp",
+    "generated": true,
+    "bytes": 197444
+  },
+  {
+    "id": "outlet-09-05",
+    "name": "وافل میوه و شکلات",
+    "groups": [
+      "کیک و شیرینی کافه"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-09-05/%D9%88%D8%A7%D9%81%D9%84%20%D9%85%DB%8C%D9%88%D9%87%20%D9%88%20%D8%B4%DA%A9%D9%84%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 202772
+  },
+  {
+    "id": "outlet-11-01",
+    "name": "صبحانه ایرانی",
+    "groups": [
+      "صبحانه و غذای سبک"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-11-01/%D8%B5%D8%A8%D8%AD%D8%A7%D9%86%D9%87%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 211100
+  },
+  {
+    "id": "outlet-11-02",
+    "name": "املت گوجه ایرانی",
+    "groups": [
+      "صبحانه و غذای سبک"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-11-02/%D8%A7%D9%85%D9%84%D8%AA%20%DA%AF%D9%88%D8%AC%D9%87%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C.webp",
+    "generated": true,
+    "bytes": 254532
+  },
+  {
+    "id": "outlet-11-03",
+    "name": "عدسی صبحانه",
+    "groups": [
+      "صبحانه و غذای سبک"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-11-03/%D8%B9%D8%AF%D8%B3%DB%8C%20%D8%B5%D8%A8%D8%AD%D8%A7%D9%86%D9%87.webp",
+    "generated": true,
+    "bytes": 220336
+  },
+  {
+    "id": "outlet-11-04",
+    "name": "خوراک لوبیا صبحانه",
+    "groups": [
+      "صبحانه و غذای سبک"
+    ],
+    "outlets": [
+      "cafe",
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-11-04/%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%20%D9%84%D9%88%D8%A8%DB%8C%D8%A7%20%D8%B5%D8%A8%D8%AD%D8%A7%D9%86%D9%87.webp",
+    "generated": true,
+    "bytes": 212260
+  },
+  {
+    "id": "outlet-12-01",
+    "name": "سینی مینی‌ساندویچ مرغ",
+    "groups": [
+      "بشقاب اشتراکی و فینگرفود"
+    ],
+    "outlets": [
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-12-01/%D8%B3%DB%8C%D9%86%DB%8C%20%D9%85%DB%8C%D9%86%DB%8C%E2%80%8C%D8%B3%D8%A7%D9%86%D8%AF%D9%88%DB%8C%DA%86%20%D9%85%D8%B1%D8%BA.webp",
+    "generated": true,
+    "bytes": 213018
+  },
+  {
+    "id": "outlet-12-02",
+    "name": "رول سبزیجات و پنیر",
+    "groups": [
+      "بشقاب اشتراکی و فینگرفود"
+    ],
+    "outlets": [
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-12-02/%D8%B1%D9%88%D9%84%20%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA%20%D9%88%20%D9%BE%D9%86%DB%8C%D8%B1.webp",
+    "generated": true,
+    "bytes": 185384
+  },
+  {
+    "id": "outlet-12-03",
+    "name": "سینی پنیر و میوه",
+    "groups": [
+      "بشقاب اشتراکی و فینگرفود"
+    ],
+    "outlets": [
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-12-03/%D8%B3%DB%8C%D9%86%DB%8C%20%D9%BE%D9%86%DB%8C%D8%B1%20%D9%88%20%D9%85%DB%8C%D9%88%D9%87.webp",
+    "generated": true,
+    "bytes": 172746
+  },
+  {
+    "id": "outlet-12-04",
+    "name": "سینی دیپ و سبزیجات",
+    "groups": [
+      "بشقاب اشتراکی و فینگرفود"
+    ],
+    "outlets": [
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-12-04/%D8%B3%DB%8C%D9%86%DB%8C%20%D8%AF%DB%8C%D9%BE%20%D9%88%20%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA.webp",
+    "generated": true,
+    "bytes": 187340
+  },
+  {
+    "id": "outlet-12-05",
+    "name": "سیخ کوچک مرغ گریل",
+    "groups": [
+      "بشقاب اشتراکی و فینگرفود"
+    ],
+    "outlets": [
+      "lounge"
+    ],
+    "url": "/menu-images/iran/catalog/outlet-12-05/%D8%B3%DB%8C%D8%AE%20%DA%A9%D9%88%DA%86%DA%A9%20%D9%85%D8%B1%D8%BA%20%DA%AF%D8%B1%DB%8C%D9%84.webp",
+    "generated": true,
+    "bytes": 194658
+  }
+]

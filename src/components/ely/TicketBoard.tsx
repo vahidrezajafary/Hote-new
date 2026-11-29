@@ -15,7 +15,7 @@ import { usePanelActivity } from "./PanelActivity";
 
 // Row colours by status: received = orange, in progress = blue, delivered = green.
 const ROW: Record<Status, string> = {
-  new: "border-s-warning bg-warning/10",
+  new: "border-s-warning bg-warning/15 animate-row-flash",
   progress: "border-s-info bg-info/12",
   done: "border-s-success bg-success/10",
   cancelled: "border-s-border opacity-55",
@@ -59,7 +59,7 @@ export function TicketBoard({ tickets, showDept, alerts = true, onManageRooms, o
 
   return (
     <div className="mx-auto w-full max-w-6xl">
-      <section className="ticket-surface overflow-hidden rounded-2xl border border-border bg-card">
+      <section className="ticket-surface overflow-hidden rounded-3xl border border-border bg-card/55 shadow-lg backdrop-blur-md">
         <div className="flex flex-wrap gap-2 border-b border-border p-3">
           <OrderCreateDialog onManageRooms={onManageRooms} onManageGuests={onManageGuests} />
           {(["new", "progress", "done", "all"] as const).map((f) => (
@@ -69,10 +69,10 @@ export function TicketBoard({ tickets, showDept, alerts = true, onManageRooms, o
             </button>
           ))}
         </div>
-        <div className="max-h-[72dvh] overflow-auto">
+        <div className="max-h-[72vh] overflow-auto">
           {!list.length ? <div className="flex min-h-52 flex-col items-center justify-center gap-2 p-12 text-muted-foreground"><Inbox className="h-8 w-8" />{t("no_requests")}</div> : (
-            <table className="block w-full border-collapse text-start lg:table lg:min-w-[760px]">
-              <thead className="sticky top-0 z-10 hidden bg-card text-xs text-muted-foreground lg:table-header-group">
+            <table className="w-full min-w-[760px] border-collapse text-start">
+              <thead className="sticky top-0 z-10 bg-card/95 text-xs text-muted-foreground backdrop-blur-xl">
                 <tr className="border-b border-border">
                   <th scope="col" className="w-14 px-3 py-2.5 text-center font-medium">#</th>
                   <th scope="col" className="w-24 px-3 py-2.5 text-start font-medium">{t("room")}</th>
@@ -82,33 +82,33 @@ export function TicketBoard({ tickets, showDept, alerts = true, onManageRooms, o
                   <th scope="col" className="w-36 px-3 py-2.5 text-start font-medium"><span className="sr-only">{t("orders")}</span></th>
                 </tr>
               </thead>
-              <tbody className="block lg:table-row-group">
+              <tbody>
                 {list.map((x, index) => {
                   const g = db.users.find((u) => u.id === x.guestId);
                   const total = ticketTotal(db, x);
                   const unread = x.messages.at(-1)?.from === x.guestId;
                   return (
                     <tr key={x.id} tabIndex={0} onClick={() => setSel(x.id)} onKeyDown={(e) => { if (e.target === e.currentTarget && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setSel(x.id); } }}
-                      className={cn("grid grid-cols-2 items-center cursor-pointer border-b border-s-4 border-b-border p-3 transition-colors hover:bg-muted/50 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary lg:table-row lg:h-16 lg:p-0", ROW[x.status], sel === x.id && "ring-2 ring-inset ring-primary")}>
-                      <td className="hidden px-3 py-2 text-center font-mono text-sm text-muted-foreground lg:table-cell">{index + 1}</td>
-                      <td className="block px-2 py-2 lg:table-cell lg:px-3">
-                        <span className="mb-1 block text-xs text-muted-foreground lg:hidden">{t("room")}</span><div className="inline-flex min-h-10 min-w-16 items-center justify-center rounded-lg bg-background px-2 text-lg font-semibold leading-none">{x.serviceLocation ?? g?.room ?? "—"}</div>
+                      className={cn("h-16 cursor-pointer border-b border-s-4 border-b-border transition-colors hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary", ROW[x.status], sel === x.id && "ring-2 ring-inset ring-primary")}>
+                      <td className="px-3 py-2 text-center font-mono text-sm text-muted-foreground">{index + 1}</td>
+                      <td className="px-3 py-2">
+                        <div className="grid h-10 w-16 place-items-center rounded-xl bg-background/60 font-display text-xl leading-none">{x.serviceLocation ?? g?.room ?? "—"}</div>
                       </td>
-                      <td className="col-span-2 row-start-2 block min-w-0 px-2 py-2 lg:table-cell lg:max-w-0 lg:px-3">
+                      <td className="max-w-0 px-3 py-2">
                         <div className="flex flex-wrap items-center gap-2">
-                          <span className="min-w-0 break-words text-sm font-semibold lg:truncate">{summary(x) || "—"}</span>{x.delivery && <small className="w-full text-muted-foreground">{deliveryLabel(lang)} · {deliveryText(x,lang)}</small>}
+                          <span className="truncate text-sm font-semibold">{summary(x) || "—"}</span>{x.delivery && <small className="w-full text-muted-foreground">{deliveryLabel(lang)} · {deliveryText(x,lang)}</small>}
                           {unread && <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-primary animate-pulse-ring" />}
                         </div>
                         <div className="mt-0.5 flex items-center gap-2 truncate text-[11px] text-muted-foreground">
                           <span dir="ltr">#{x.code}</span><span>·</span><span className="truncate">{g?.name} · {g?.lang.toUpperCase()}</span><span>·</span><span className="whitespace-nowrap">{timeAgo(x.createdAt, lang)}</span>
                         </div>
                       </td>
-                      {showDept && <td className="col-span-2 block px-2 py-2 text-xs lg:table-cell lg:px-3">{tl(db.depts.find((d) => d.id === x.deptId)?.name)}</td>}
-                      <td className="col-start-2 row-start-1 block whitespace-nowrap px-2 py-2 text-end text-sm font-semibold lg:table-cell lg:px-3">{total > 0 ? money(total) : "—"}</td>
-                      <td className="col-span-2 block px-2 py-2 lg:table-cell lg:px-3" onClick={(e) => e.stopPropagation()}>
+                      {showDept && <td className="px-3 py-2 text-xs">{tl(db.depts.find((d) => d.id === x.deptId)?.name)}</td>}
+                      <td className="whitespace-nowrap px-3 py-2 text-xs font-medium">{total > 0 ? money(total) : "—"}</td>
+                      <td className="px-3 py-2" onClick={(e) => e.stopPropagation()}>
                         <div className="flex items-center justify-end">
-                          {x.status === "new" && <button aria-label={`${t("start")} #${x.code}`} onClick={() => act(x.id, "progress")} className="flex min-h-11 items-center gap-1.5 rounded-full bg-info px-3 text-xs font-semibold text-background">{startIcon(x.deptId,"h-4 w-4")}<span>{t("start")}</span></button>}
-                          {x.status === "progress" && <button aria-label={`${t("deliver")} #${x.code}`} onClick={() => act(x.id, "done")} className="flex min-h-11 items-center gap-1.5 rounded-full bg-success px-3 text-xs font-semibold text-background"><Check className="h-4 w-4" /><span>{t("deliver")}</span></button>}
+                          {x.status === "new" && <button aria-label={`${t("start")} #${x.code}`} onClick={() => act(x.id, "progress")} className="flex h-8 items-center gap-1.5 rounded-full bg-info px-3 text-xs font-semibold text-background">{startIcon(x.deptId,"h-4 w-4")}<span className="hidden xl:inline">{t("start")}</span></button>}
+                          {x.status === "progress" && <button aria-label={`${t("deliver")} #${x.code}`} onClick={() => act(x.id, "done")} className="flex h-8 items-center gap-1.5 rounded-full bg-success px-3 text-xs font-semibold text-background"><Check className="h-4 w-4" /><span className="hidden xl:inline">{t("deliver")}</span></button>}
                           {(x.status === "done" || x.status === "cancelled") && <StatusBadge s={x.status} />}
                         </div>
                       </td>
@@ -122,7 +122,7 @@ export function TicketBoard({ tickets, showDept, alerts = true, onManageRooms, o
       </section>
 
       <Dialog open={panelActive.current && !!tk} onOpenChange={(open) => !open && panelActive.current && setSel(null)}>
-        <DialogContent className="max-h-[88dvh] max-w-2xl overflow-y-auto rounded-2xl">
+        <DialogContent className="max-h-[88vh] max-w-2xl overflow-y-auto rounded-3xl">
           {tk && <div className="space-y-5 animate-fade-up" key={tk.id}>
             <div className="flex flex-wrap items-start justify-between gap-3 pe-8">
               <div>
@@ -151,11 +151,11 @@ export function TicketBoard({ tickets, showDept, alerts = true, onManageRooms, o
 
       {/* Big new-order popup, readable from across the kitchen */}
       <Dialog open={panelActive.current && !!pop} onOpenChange={(o) => !o && panelActive.current && setPopup(null)}>
-        <DialogContent className="max-h-[90dvh] max-w-2xl overflow-y-auto rounded-2xl border-2 border-warning p-5 sm:p-8">
+        <DialogContent className="max-w-2xl rounded-3xl border-4 border-warning p-8">
           {pop && (() => { const g = db.users.find((u) => u.id === pop.guestId); return (<>
             <div className="flex items-center gap-3 text-warning"><BellRing className="h-8 w-8 animate-blink rounded-full" /><DialogTitle className="font-display text-4xl text-warning">{t("new_order_alert")}</DialogTitle></div>
             <DialogDescription className="text-lg text-muted-foreground">{showDept && tl(db.depts.find((d) => d.id === pop.deptId)?.name) + " · "}{g?.name} · <span dir="ltr">#{pop.code}</span></DialogDescription>
-            <div className="my-2 font-display text-4xl leading-none sm:text-6xl">{t("room")} {pop.serviceLocation ?? g?.room}</div>
+            <div className="my-2 font-display text-6xl leading-none">{t("room")} {pop.serviceLocation ?? g?.room}</div>
             <div className="space-y-2 rounded-2xl bg-background/60 p-5 text-2xl">
               {pop.items.map((i) => <div key={i.itemId}><span className="font-bold text-primary">{i.qty}×</span> {tl(db.menu.find((m) => m.id === i.itemId)?.name)}</div>)}
               {pop.presets.map(key => <div key={key}>{tl(ALL_PRESETS[key])}</div>)}

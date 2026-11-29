@@ -1,0 +1,1 @@
+- `translate-ui.ts` fills only missing keys in `src/locales/*.json` with the hotel's Gemini key; re-run after adding UI text instead of re-translating everything.

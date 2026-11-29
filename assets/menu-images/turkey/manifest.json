@@ -1,0 +1,2998 @@
+[
+  {
+    "id": "tr-15-01",
+    "source": "menu-images/16-cay-kahve/turk-cayi.webp",
+    "archive": 1,
+    "sha256": "da97edaac6d532fb153d68d4999ae5ca24fd0717a06e5ed1e4460fec12aa02df",
+    "selected": true
+  },
+  {
+    "id": "tr-09-01",
+    "source": "menu-images/09-mezeler/haydari.webp",
+    "archive": 1,
+    "sha256": "908cc5efc072500aa709d5f2617ced0dcf02142dbac6aebebb96ec48684871ae",
+    "selected": true
+  },
+  {
+    "id": "tr-05-01",
+    "source": "menu-images/05-borek-gozleme/su-boregi.webp",
+    "archive": 1,
+    "sha256": "52c0ff6e0950a98f5b0afa6cfeaa16190a74cc31078f9a6c2b761fc685aaecef",
+    "selected": true
+  },
+  {
+    "id": "tr-08-01",
+    "source": "menu-images/08-corbalar/mercimek-corbasi.webp",
+    "archive": 1,
+    "sha256": "a4e4383e636a1bc054cb7ee63b8276ea51304f26000a365638ce9e050ff5f948",
+    "selected": true
+  },
+  {
+    "id": "outlet-08-01",
+    "source": "menu-images/26-mocktail/virgin-mojito.webp",
+    "archive": 1,
+    "sha256": "7b6b95c3879867e09a5164fc58c96d56bb0d66ed222415f850372a0900c3a1cf",
+    "selected": false
+  },
+  {
+    "id": "tr-12-01",
+    "source": "menu-images/12-pilavlar/sehriyeli-pilav.webp",
+    "archive": 1,
+    "sha256": "43b851f54b218d35fab6c884ccb92217d325d96995bb132a376681ea9bcbbe7c",
+    "selected": true
+  },
+  {
+    "id": "tr-10-01",
+    "source": "menu-images/10-salatalar/coban-salatasi.webp",
+    "archive": 1,
+    "sha256": "2eaa2d06126b449ac5c7da7209446dfafec97f9dda5082e624bb614dce3999b8",
+    "selected": true
+  },
+  {
+    "id": "tr-07-01",
+    "source": "menu-images/07-deniz-urunleri/levrek-izgara.webp",
+    "archive": 1,
+    "sha256": "dcd2c8725b7737e12033c7502c4174dfa3bf690373e49622177c0e8da7651ce6",
+    "selected": true
+  },
+  {
+    "id": "tr-14-01",
+    "source": "menu-images/14-tatlilar/fistikli-baklava.webp",
+    "archive": 1,
+    "sha256": "eeeb5a3aef499a4dbf66fc5966e24fa4e6bf1764aa2a9d84e7fc8b3ededf5beb",
+    "selected": true
+  },
+  {
+    "id": "outlet-12-01",
+    "source": "menu-images/28-finger-food/mini-chicken-sandwich-platter.webp",
+    "archive": 1,
+    "sha256": "976c4f8e0e3c2eb2046534d9a0d628dede645095937e9d251afa69e23399fc22",
+    "selected": false
+  },
+  {
+    "id": "us-11-01",
+    "source": "menu-images/22-intl-kahvalti/buttermilk-pancakes.webp",
+    "archive": 1,
+    "sha256": "9c1fd0c927aaea9d3d64b69ea3541181245cb5ed188c1c25e2a387ca81cbf4dd",
+    "selected": false
+  },
+  {
+    "id": "tr-02-01",
+    "source": "menu-images/02-doner-durum/et-doner-porsiyon.webp",
+    "archive": 1,
+    "sha256": "659dbc13bb2fb99c308889243b130f51dc05e2665d2db4638d49e074ee5638fd",
+    "selected": true
+  },
+  {
+    "id": "tr-13-01",
+    "source": "menu-images/13-kahvalti/menemen.webp",
+    "archive": 1,
+    "sha256": "982b461981937def773b1ebe4496ae84c22353bb6d426e9f5c5c7799f39172ed",
+    "selected": true
+  },
+  {
+    "id": "tr-04-01",
+    "source": "menu-images/04-pide-lahmacun/kiymali-pide.webp",
+    "archive": 1,
+    "sha256": "6b03973b287f4f7c060ec6e5c6452a4c9713c4ca4628312166ec12bbe2e8af3e",
+    "selected": true
+  },
+  {
+    "id": "us-01-01",
+    "source": "menu-images/19-burgerler/classic-hamburger.webp",
+    "archive": 1,
+    "sha256": "2161b277e58c45358a7464bda65a1306308863a5322745e1a16ea19f96512eb6",
+    "selected": false
+  },
+  {
+    "id": "us-13-02",
+    "source": "menu-images/24-soguk-icecek/cold-brew.webp",
+    "archive": 1,
+    "sha256": "3b5b835853735a717613e7da0b1a96b0d0438f6c3125409625c899dcdfb9bdef",
+    "selected": false
+  },
+  {
+    "id": "tr-16-01",
+    "source": "menu-images/15-turk-icecekleri/ayran.webp",
+    "archive": 1,
+    "sha256": "688f776fa83b0ab5e22bd9be0ecb4bd519abf00596ae793a43701252d7c6f1f4",
+    "selected": true
+  },
+  {
+    "id": "tr-03-01",
+    "source": "menu-images/03-kofteler/inegol-kofte.webp",
+    "archive": 1,
+    "sha256": "73f343f54105eb099c82c7b16768bb78fd83283d70ae209a79fa61cb8f51d498",
+    "selected": true
+  },
+  {
+    "id": "outlet-10-02",
+    "source": "menu-images/18-turk-pastane/trilece.webp",
+    "archive": 1,
+    "sha256": "33fb2289ac866364b16612a2071a816e2e886559c5cd586c9b1cf7d2f9af74f8",
+    "selected": true
+  },
+  {
+    "id": "tr-01-01",
+    "source": "menu-images/01-kebaplar/adana-kebabi.webp",
+    "archive": 1,
+    "sha256": "e7a686c6fdbf2bb4c9ec1fdc0b9905fc661e097b6c40094efdfc77b6bceb53f1",
+    "selected": true
+  },
+  {
+    "id": "food-11-06",
+    "source": "menu-images/21-atistirmalik/citir-mantar.webp",
+    "archive": 1,
+    "sha256": "eea87dd8aecf7cc96cbb32d608bacc0d4389ee7e1446a26dfe4c806896a32662",
+    "selected": false
+  },
+  {
+    "id": "es-10-04",
+    "source": "menu-images/27-tatli-kek/basque-cheesecake.webp",
+    "archive": 1,
+    "sha256": "04d99ef4df7344b27bcdee153d07e0ec8e8a21ac9da41fe5ce2ce97a8d48e111",
+    "selected": true
+  },
+  {
+    "id": "outlet-02-01",
+    "source": "menu-images/17-turk-sandvic/kasarli-tost.webp",
+    "archive": 1,
+    "sha256": "b1753446fa338b0d39f76c9cc8173e2db03484daa40b066ac8b76a2cc5d25a7d",
+    "selected": true
+  },
+  {
+    "id": "us-14-01",
+    "source": "menu-images/25-milkshake/vanilla-milkshake.webp",
+    "archive": 1,
+    "sha256": "073c6be5423f3d0e0235069fc79fbb2ea0b28d40d5ea13a11aef08ab960426d7",
+    "selected": false
+  },
+  {
+    "id": "tr-11-01",
+    "source": "menu-images/11-zeytinyaglilar/zeytinyagli-yaprak-sarma.webp",
+    "archive": 1,
+    "sha256": "aa778bd40f74d0e0e80010dc09c318d0ebdf50be48edcfc58a41c374bf77d36b",
+    "selected": true
+  },
+  {
+    "id": "us-02-06",
+    "source": "menu-images/20-hafif-yemekler/grilled-cheese.webp",
+    "archive": 1,
+    "sha256": "e3663be47f40ecf5909e0da53b7aa4bfa5c272ca4c601a2268b60c53485db51e",
+    "selected": false
+  },
+  {
+    "id": "it-12-01",
+    "source": "menu-images/23-sicak-icecek/espresso.webp",
+    "archive": 1,
+    "sha256": "b1614323a919f4f658bd71886f77a56097d2653c636ca04dfbe8353a7e3a6d39",
+    "selected": false
+  },
+  {
+    "id": "tr-15-02",
+    "source": "menu-images/16-cay-kahve/sade-turk-kahvesi.webp",
+    "archive": 1,
+    "sha256": "b2785a589c14fd2916bfc7818695702bc202829f12d8057a07a8e76fa6ff4e61",
+    "selected": true
+  },
+  {
+    "id": "tr-06-01",
+    "source": "menu-images/06-turk-yemekleri/hunkar-begendi.webp",
+    "archive": 1,
+    "sha256": "b2f0baa68fe5e90d521c76adb506d9593c321772931db7c423d48ceaa41592ff",
+    "selected": true
+  },
+  {
+    "id": "tr-09-02",
+    "source": "menu-images/09-mezeler/acili-ezme.webp",
+    "archive": 1,
+    "sha256": "398c51e7a2e67e8738f1f23ef36cb36b6cbea2457f23cc6f166d0221aaaa0038",
+    "selected": true
+  },
+  {
+    "id": "tr-05-02",
+    "source": "menu-images/05-borek-gozleme/sigara-boregi.webp",
+    "archive": 1,
+    "sha256": "9c7fbe82994f724ccc5bbe9ac3ada500f80346296d010cf2e040af94d1198440",
+    "selected": true
+  },
+  {
+    "id": "tr-08-02",
+    "source": "menu-images/08-corbalar/ezogelin-corbasi.webp",
+    "archive": 1,
+    "sha256": "3bc19926c8675ada2cb59032eee299c5261ab5f504a70fd32647a94fdd61f951",
+    "selected": true
+  },
+  {
+    "id": "tr-12-02",
+    "source": "menu-images/12-pilavlar/bulgur-pilavi.webp",
+    "archive": 1,
+    "sha256": "28420d9f83701416dff78257e643ad2c99608a84703ab5bb35ecdad3832b6b51",
+    "selected": true
+  },
+  {
+    "id": "outlet-08-02",
+    "source": "menu-images/26-mocktail/berry-mojito.webp",
+    "archive": 1,
+    "sha256": "3da9a208b89db9f4982ac4892acc5f8ee5735277ea6fdbacf47a38ec11ee4f29",
+    "selected": false
+  },
+  {
+    "id": "tr-10-02",
+    "source": "menu-images/10-salatalar/gavurdagi-salatasi.webp",
+    "archive": 1,
+    "sha256": "b8fb00c7b2554b99dee90dbd3f25c061707b6a21d6fae86db9f5262439a63a9a",
+    "selected": true
+  },
+  {
+    "id": "tr-07-02",
+    "source": "menu-images/07-deniz-urunleri/cipura-izgara.webp",
+    "archive": 1,
+    "sha256": "361db36cc3a8fdff65a0446b9828b70d17b95fb6da6e47b2e525ae96fa9297ec",
+    "selected": true
+  },
+  {
+    "id": "tr-14-02",
+    "source": "menu-images/14-tatlilar/cevizli-baklava.webp",
+    "archive": 1,
+    "sha256": "64771ddb6dd1229945c322f6dafcf5b6a3cee305df67c3e5a9550b57379e584c",
+    "selected": true
+  },
+  {
+    "id": "outlet-12-02",
+    "source": "menu-images/28-finger-food/vegetable-cheese-rolls.webp",
+    "archive": 1,
+    "sha256": "313c4817815932987d5c7d043ec2c60ebd850d238b2d20a76fa1c6d4b2f8294c",
+    "selected": false
+  },
+  {
+    "id": "tr-02-02",
+    "source": "menu-images/02-doner-durum/tavuk-doner-porsiyon.webp",
+    "archive": 1,
+    "sha256": "e277016c3d5ddbf57be1c23be7bf5aef161327415bc59f252fb118de507b174e",
+    "selected": true
+  },
+  {
+    "id": "us-11-02",
+    "source": "menu-images/22-intl-kahvalti/american-waffle.webp",
+    "archive": 1,
+    "sha256": "241f35b5f75d97137c741a48f63cdb429fdaac9a383357bf6a8932e6687a9cec",
+    "selected": false
+  },
+  {
+    "id": "tr-13-02",
+    "source": "menu-images/13-kahvalti/sucuklu-yumurta.webp",
+    "archive": 1,
+    "sha256": "9fab125ad36d980d4f45fd1c1d82fc6533a9b92e712718c2a07add9dbfd88c07",
+    "selected": true
+  },
+  {
+    "id": "tr-16-02",
+    "source": "menu-images/15-turk-icecekleri/susurluk-ayrani.webp",
+    "archive": 1,
+    "sha256": "61653c1f1691445897c1c814098c329a21f79e7830e64361c23cc119f020f0ca",
+    "selected": true
+  },
+  {
+    "id": "tr-04-02",
+    "source": "menu-images/04-pide-lahmacun/kusbasili-pide.webp",
+    "archive": 1,
+    "sha256": "9a8b1a93203bbcadc471e1f7622b1158a4ab34a1249eeb277d11c271098340fa",
+    "selected": true
+  },
+  {
+    "id": "us-01-02",
+    "source": "menu-images/19-burgerler/cheeseburger.webp",
+    "archive": 1,
+    "sha256": "4a536fbfecbfe129b8faf5649c85a0a65e7f4a62a59ffe59aa403bb4436eaf3d",
+    "selected": false
+  },
+  {
+    "id": "tr-03-02",
+    "source": "menu-images/03-kofteler/akcaabat-kofte.webp",
+    "archive": 1,
+    "sha256": "adab7ca65af5b281da3efb6743739137f7c37d11b4392465995ee5e993802391",
+    "selected": true
+  },
+  {
+    "id": "outlet-06-01",
+    "source": "menu-images/24-soguk-icecek/iced-americano.webp",
+    "archive": 1,
+    "sha256": "7ba6be5157cce0176f6a9b3e1f746aab9ff52856dc0faf095f890398e9df66ca",
+    "selected": false
+  },
+  {
+    "id": "outlet-10-03",
+    "source": "menu-images/18-turk-pastane/magnolia.webp",
+    "archive": 1,
+    "sha256": "665250328cc1159dcbe9f7a6f56c63f4f415d99ee37ad50a852f96d1a0bf5869",
+    "selected": true
+  },
+  {
+    "id": "food-11-07",
+    "source": "menu-images/21-atistirmalik/patates-kizartmasi.webp",
+    "archive": 1,
+    "sha256": "6d65d0cfd35a1b092e15539da9ddcdc16e614e958f385a569ddd12cda8213010",
+    "selected": false
+  },
+  {
+    "id": "food-16-07",
+    "source": "menu-images/27-tatli-kek/cheesecake.webp",
+    "archive": 1,
+    "sha256": "28820c7da6720adf6bb52bd63ec751aeae28509797e7945e1e0a7253fef9c92a",
+    "selected": false
+  },
+  {
+    "id": "us-14-02",
+    "source": "menu-images/25-milkshake/chocolate-milkshake.webp",
+    "archive": 1,
+    "sha256": "912509d47539952d7764c211253f71dc7af9efbe0ab829e364004eb31a5c0f36",
+    "selected": false
+  },
+  {
+    "id": "tr-01-02",
+    "source": "menu-images/01-kebaplar/urfa-kebabi.webp",
+    "archive": 1,
+    "sha256": "a6280d3afe916dd234643d5bc899cecea1f29949feef17b1d313bc2c404f2297",
+    "selected": true
+  },
+  {
+    "id": "outlet-02-02",
+    "source": "menu-images/17-turk-sandvic/sucuklu-tost.webp",
+    "archive": 1,
+    "sha256": "09c0049bb4f7b47a6aa5737e54a26744727c358c6adc07a0a33207ecf8c3fda6",
+    "selected": true
+  },
+  {
+    "id": "it-12-02",
+    "source": "menu-images/23-sicak-icecek/cappuccino.webp",
+    "archive": 1,
+    "sha256": "1cb08446bc70381e273865c5e6629772828582553b61bd0a20e03696bd781401",
+    "selected": false
+  },
+  {
+    "id": "tr-11-02",
+    "source": "menu-images/11-zeytinyaglilar/etli-yaprak-sarma.webp",
+    "archive": 1,
+    "sha256": "4c8631362f968517cd9f0c6ae9beab5992b86d8a62977fd9cfc5e3b33f12c407",
+    "selected": true
+  },
+  {
+    "id": "us-04-06",
+    "source": "menu-images/20-hafif-yemekler/crispy-chicken-sandwich.webp",
+    "archive": 1,
+    "sha256": "c716c4927e97d14068b3bd5190e7a279a2659ed7c72b728866227ad9329362c3",
+    "selected": false
+  },
+  {
+    "id": "outlet-08-03",
+    "source": "menu-images/26-mocktail/virgin-pina-colada.webp",
+    "archive": 1,
+    "sha256": "fd0150835666c2ae0359cb3171b3d6844640fbfdf0a422fae5e7408a4e0ed9b7",
+    "selected": false
+  },
+  {
+    "id": "tr-06-02",
+    "source": "menu-images/06-turk-yemekleri/karniyarik.webp",
+    "archive": 1,
+    "sha256": "cecd5af0c133d30649a24e6e30f2089e9baa8399be4c9418ebcc417acde7fe3b",
+    "selected": true
+  },
+  {
+    "id": "tr-09-03",
+    "source": "menu-images/09-mezeler/kozlenmis-patlican-salatasi.webp",
+    "archive": 1,
+    "sha256": "0b1862b207165e0c759fa4b04fd1ef625f659ff12f44b5c82292d5e807c5863f",
+    "selected": true
+  },
+  {
+    "id": "tr-08-03",
+    "source": "menu-images/08-corbalar/tarhana-corbasi.webp",
+    "archive": 1,
+    "sha256": "967134b9fe2a4633c7b6683700300b008e8e46dd80e848fce4ac3a30cb7045a9",
+    "selected": true
+  },
+  {
+    "id": "tr-12-03",
+    "source": "menu-images/12-pilavlar/ic-pilav.webp",
+    "archive": 1,
+    "sha256": "44a3e41b5a80e6fd1d7cfd3dd85413e08cd82dde6abd5ba7c84be66de216baaa",
+    "selected": true
+  },
+  {
+    "id": "tr-10-03",
+    "source": "menu-images/10-salatalar/piyaz.webp",
+    "archive": 1,
+    "sha256": "2970ea6620911602a4d966d3ccd85c88b111ffdaa2bb008e667e9bec2d388157",
+    "selected": true
+  },
+  {
+    "id": "tr-05-03",
+    "source": "menu-images/05-borek-gozleme/kiymali-kol-boregi.webp",
+    "archive": 1,
+    "sha256": "98394749a61fca19a301a8ac5757f572a91b4b576d8406659c31a60b3fd6c54c",
+    "selected": true
+  },
+  {
+    "id": "tr-14-03",
+    "source": "menu-images/14-tatlilar/kunefe.webp",
+    "archive": 1,
+    "sha256": "3dde1947cf6ba017c48f07a1db6783ab662045f0bd70742ea5023f949865531f",
+    "selected": true
+  },
+  {
+    "id": "outlet-12-03",
+    "source": "menu-images/28-finger-food/cheese-fruit-platter.webp",
+    "archive": 1,
+    "sha256": "b27c6c2fc73578c1094983dba0d77aeddf9e7da5858de948a74ddb749d3a33df",
+    "selected": false
+  },
+  {
+    "id": "tr-02-03",
+    "source": "menu-images/02-doner-durum/et-durum.webp",
+    "archive": 1,
+    "sha256": "9ec5d9463fee09cfde7a58bed4b79b045fd2b3f93a4e9ce18660fc772e37bb25",
+    "selected": true
+  },
+  {
+    "id": "tr-07-03",
+    "source": "menu-images/07-deniz-urunleri/hamsi-tava.webp",
+    "archive": 1,
+    "sha256": "d6823980219bb84365279d49b048d082d3ee819471f1446bed64035daad9a315",
+    "selected": true
+  },
+  {
+    "id": "tr-13-03",
+    "source": "menu-images/13-kahvalti/cilbir.webp",
+    "archive": 1,
+    "sha256": "575bc2e3b908d6f742e19ec293a5cd32129925dc06162d041d7023fc7d932b83",
+    "selected": true
+  },
+  {
+    "id": "tr-04-03",
+    "source": "menu-images/04-pide-lahmacun/kasarli-pide.webp",
+    "archive": 1,
+    "sha256": "1e308a6d6e3944c3b2c32e296a2cbc7479b5736d50416accdb6cc8aa09f00744",
+    "selected": true
+  },
+  {
+    "id": "us-01-03",
+    "source": "menu-images/19-burgerler/double-smash-burger.webp",
+    "archive": 1,
+    "sha256": "a43b0c373f63125bef6592d00d6e3e33e512838015abcc296a626f76edaa2a1e",
+    "selected": false
+  },
+  {
+    "id": "tr-16-03",
+    "source": "menu-images/15-turk-icecekleri/acisiz-salgam.webp",
+    "archive": 1,
+    "sha256": "90ba28cb582d000a93b9649b131867243df7f00be369655c4d80dad59ea548e7",
+    "selected": true
+  },
+  {
+    "id": "outlet-10-04",
+    "source": "menu-images/18-turk-pastane/peynirli-pogaca.webp",
+    "archive": 1,
+    "sha256": "a8a55f5d59bcb68b04f88872d1c8d97d05b24d68b1ee6ebec721d9d055b3d701",
+    "selected": true
+  },
+  {
+    "id": "tr-03-03",
+    "source": "menu-images/03-kofteler/izmir-kofte.webp",
+    "archive": 1,
+    "sha256": "7bcc2ed45f5a9fff3e2f5d2b328698fb1ac5d4f66a8271be40622b302df29abf",
+    "selected": true
+  },
+  {
+    "id": "outlet-07-01",
+    "source": "menu-images/25-milkshake/strawberry-shake.webp",
+    "archive": 1,
+    "sha256": "57c84c8b934c8dc5f900fe29250125b6d5172e7300d925c992c498de4d6d89f2",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-02",
+    "source": "menu-images/24-soguk-icecek/iced-latte.webp",
+    "archive": 1,
+    "sha256": "9b065e5e02f20b43b36da58d4c68370febd90f09a9fb3d4c797b6a3d6aa99750",
+    "selected": false
+  },
+  {
+    "id": "it-12-03",
+    "source": "menu-images/23-sicak-icecek/macchiato.webp",
+    "archive": 1,
+    "sha256": "8e5972718be677bb38799756838c0cf5281b424af657561a9b46dd67ab7e09b5",
+    "selected": false
+  },
+  {
+    "id": "food-11-10",
+    "source": "menu-images/21-atistirmalik/sarimsakli-ekmek.webp",
+    "archive": 1,
+    "sha256": "f1cda021c48956c6b3e8fd36e6f47f28051701eccb34daf45b350aed2c65ce5a",
+    "selected": false
+  },
+  {
+    "id": "outlet-02-03",
+    "source": "menu-images/17-turk-sandvic/ayvalik-tostu.webp",
+    "archive": 1,
+    "sha256": "6ee7e97d277305cdc8871fcf462c4f29f3171034d75b81326ae9316d51c14692",
+    "selected": true
+  },
+  {
+    "id": "food-16-04",
+    "source": "menu-images/27-tatli-kek/panna-cotta.webp",
+    "archive": 1,
+    "sha256": "9cf4d2946a7b9c4e5b85bc378af708fc3e26e8e93ee03c4cd88320faacf8ccf1",
+    "selected": false
+  },
+  {
+    "id": "tr-15-03",
+    "source": "menu-images/16-cay-kahve/az-sekerli-turk-kahvesi.webp",
+    "archive": 1,
+    "sha256": "4e3ae8b1380a557809f1b90ec81a358055ba145b8b49e7359745a4ceee01a5e1",
+    "selected": true
+  },
+  {
+    "id": "it-10-04",
+    "source": "menu-images/20-hafif-yemekler/caprese-panini.webp",
+    "archive": 1,
+    "sha256": "1a71e758cb076058db8f258267c974b84b3c99cb433db6ff428aa08a26609786",
+    "selected": false
+  },
+  {
+    "id": "outlet-08-04",
+    "source": "menu-images/26-mocktail/pomegranate-rosemary-mocktail.webp",
+    "archive": 1,
+    "sha256": "ad0b2ca9d1323e96f8ec82ed0db3ae36e28f54bef5d2d23069b1fcba181bd4dd",
+    "selected": false
+  },
+  {
+    "id": "tr-06-03",
+    "source": "menu-images/06-turk-yemekleri/tas-kebabi.webp",
+    "archive": 1,
+    "sha256": "7862976a1ca66d7ac19767f4c44f7d92f583de370ee286a455e143db6694d83d",
+    "selected": true
+  },
+  {
+    "id": "tr-01-03",
+    "source": "menu-images/01-kebaplar/kuzu-sis-kebab.webp",
+    "archive": 1,
+    "sha256": "b200a1e08a5b2b608db9a0e3d21be233c07999b3dcd5b22451f71c408d6cf308",
+    "selected": true
+  },
+  {
+    "id": "tr-09-04",
+    "source": "menu-images/09-mezeler/muhammara.webp",
+    "archive": 1,
+    "sha256": "345a9aacc2c3da82cca78b66b4d831c17560d2e3096586b1ca46fccc1155b177",
+    "selected": true
+  },
+  {
+    "id": "tr-12-04",
+    "source": "menu-images/12-pilavlar/tavuklu-pilav.webp",
+    "archive": 1,
+    "sha256": "f5d751ca42881bee329626daadeb4d361323f9b4aca834988f88b517c5205a9c",
+    "selected": true
+  },
+  {
+    "id": "tr-05-04",
+    "source": "menu-images/05-borek-gozleme/peynirli-borek.webp",
+    "archive": 1,
+    "sha256": "2f4d34fb6673d870c2f0d04762734f69ae62bcf05dd7bcce942e4c409ed25237",
+    "selected": true
+  },
+  {
+    "id": "tr-10-04",
+    "source": "menu-images/10-salatalar/kisir.webp",
+    "archive": 1,
+    "sha256": "00bf061232955207eaac3c53de33ba0a26be4309c72f5420616cd5546ac5983b",
+    "selected": true
+  },
+  {
+    "id": "tr-11-03",
+    "source": "menu-images/11-zeytinyaglilar/zeytinyagli-biber-dolmasi.webp",
+    "archive": 1,
+    "sha256": "45685d0ceec0ee5cd1403a12725ffbb9d54191e8161dba21b196e359a334c76b",
+    "selected": true
+  },
+  {
+    "id": "tr-08-04",
+    "source": "menu-images/08-corbalar/yayla-corbasi.webp",
+    "archive": 1,
+    "sha256": "8018571f56a98375fe63be3788fe52e5f6ec2b59a95ea41c71fa6efdfe67d3ef",
+    "selected": true
+  },
+  {
+    "id": "outlet-12-04",
+    "source": "menu-images/28-finger-food/dip-vegetable-platter.webp",
+    "archive": 1,
+    "sha256": "592913af427dca6e62c1f4f97547eb8bca053ef2ae25ecb75074a38bd2f78a30",
+    "selected": false
+  },
+  {
+    "id": "tr-14-04",
+    "source": "menu-images/14-tatlilar/firin-sutlac.webp",
+    "archive": 1,
+    "sha256": "96ad224aff0422b6f77f9ac61e85f8901a1461611af1971d4f26aa82d6bc09d6",
+    "selected": true
+  },
+  {
+    "id": "tr-07-04",
+    "source": "menu-images/07-deniz-urunleri/balik-ekmek.webp",
+    "archive": 1,
+    "sha256": "a5bc96bbb1bde1ed168f190cef424fc21063d941f62175c3b369965d08ad9589",
+    "selected": true
+  },
+  {
+    "id": "tr-02-04",
+    "source": "menu-images/02-doner-durum/tavuk-durum.webp",
+    "archive": 1,
+    "sha256": "444aa83d6ddedce77484154a4a1f046ca9d826397762678deee0580dca4996c1",
+    "selected": true
+  },
+  {
+    "id": "tr-13-04",
+    "source": "menu-images/13-kahvalti/kuymak.webp",
+    "archive": 1,
+    "sha256": "040781bf0eee54b877219830af20ac2d3410f15b3f47befe553edf215b5a9048",
+    "selected": true
+  },
+  {
+    "id": "tr-04-04",
+    "source": "menu-images/04-pide-lahmacun/sucuklu-pide.webp",
+    "archive": 1,
+    "sha256": "cf2891ce0e97f55aeb424b25aa228c126b2267d1d018f9e3d64be49584183dc8",
+    "selected": true
+  },
+  {
+    "id": "us-01-05",
+    "source": "menu-images/19-burgerler/mushroom-swiss-burger.webp",
+    "archive": 1,
+    "sha256": "016d4fa7d4d2dbb1177bf31c389d7835aac0af9b8b6bc4bd03f721a15939ed3a",
+    "selected": false
+  },
+  {
+    "id": "outlet-10-05",
+    "source": "menu-images/18-turk-pastane/acma.webp",
+    "archive": 1,
+    "sha256": "be93418aa5e9d73cc0ba1896b25dff3485a4a0df231fd580216eee59080bfd94",
+    "selected": true
+  },
+  {
+    "id": "tr-16-04",
+    "source": "menu-images/15-turk-icecekleri/acili-salgam.webp",
+    "archive": 1,
+    "sha256": "5ff53f7f9cc4cfe2afbf8de11d2ce68b994573b885a326bdcf35d6164840f27b",
+    "selected": true
+  },
+  {
+    "id": "tr-03-04",
+    "source": "menu-images/03-kofteler/kasarli-kofte.webp",
+    "archive": 1,
+    "sha256": "4c83b0256aeb4064c921dbcc2c45c198b21fe31ebb2ec9e276103ca575ab12cb",
+    "selected": true
+  },
+  {
+    "id": "it-12-04",
+    "source": "menu-images/23-sicak-icecek/latte-macchiato.webp",
+    "archive": 1,
+    "sha256": "314d77f4ae33fe1407384b6a269aec2c41299ef547b88d46388ca9e26b55a3d7",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-03",
+    "source": "menu-images/24-soguk-icecek/iced-mocha.webp",
+    "archive": 1,
+    "sha256": "2d16735e9aaf5c3905c721b4adaa3e822bcecc48f382ac12b4abd4363dbb7ee6",
+    "selected": false
+  },
+  {
+    "id": "tr-15-04",
+    "source": "menu-images/16-cay-kahve/orta-sekerli-turk-kahvesi.webp",
+    "archive": 1,
+    "sha256": "29584ea7db9fecc8b20f17378d30d825f2eb8f1d607542d9494ece23caee108e",
+    "selected": true
+  },
+  {
+    "id": "outlet-07-02",
+    "source": "menu-images/25-milkshake/banana-shake.webp",
+    "archive": 1,
+    "sha256": "f6dfaf05c2bc93edc0d0dd1d9f5936a9f4b3835357e4e7e87762dfb702c4fa39",
+    "selected": false
+  },
+  {
+    "id": "food-16-06",
+    "source": "menu-images/27-tatli-kek/tiramisu.webp",
+    "archive": 1,
+    "sha256": "25ae06d359d8695f290c9e8abe5f7d619d6f9315227429a854d6e516a77789bf",
+    "selected": false
+  },
+  {
+    "id": "outlet-02-04",
+    "source": "menu-images/17-turk-sandvic/izmir-kumru.webp",
+    "archive": 1,
+    "sha256": "80f9347a249014f7e441cd44915ea1f6916510fa3d186c3b3ab17b35b5879630",
+    "selected": true
+  },
+  {
+    "id": "us-07-04",
+    "source": "menu-images/20-hafif-yemekler/cheese-quesadilla.webp",
+    "archive": 1,
+    "sha256": "a928eba675626f627b5cf36fde3ad3f7b22614ba61349a3302f8affc4eff2937",
+    "selected": false
+  },
+  {
+    "id": "tr-06-04",
+    "source": "menu-images/06-turk-yemekleri/etli-guvec.webp",
+    "archive": 1,
+    "sha256": "c431ede46109e918938807d7187f8b55d792f07c1f7b61a556779dd901b540d9",
+    "selected": true
+  },
+  {
+    "id": "food-11-11",
+    "source": "menu-images/21-atistirmalik/sogan-halkasi.webp",
+    "archive": 1,
+    "sha256": "2c1b702b50ac70ef2dbb7ad7ed7c152882a16727ba67216bb113123c8ace0299",
+    "selected": false
+  },
+  {
+    "id": "tr-12-05",
+    "source": "menu-images/12-pilavlar/nohutlu-pilav.webp",
+    "archive": 1,
+    "sha256": "87fc1a84f884e91fcee0a02cf609f9742b12bb103e01ddcf79989664ca0b1c4c",
+    "selected": true
+  },
+  {
+    "id": "tr-01-04",
+    "source": "menu-images/01-kebaplar/tavuk-sis-kebab.webp",
+    "archive": 1,
+    "sha256": "ec4ed125533f4e5b347825f532778f8361d91c1a172f97c970a2c553c6661100",
+    "selected": true
+  },
+  {
+    "id": "outlet-08-05",
+    "source": "menu-images/26-mocktail/cucumber-lime-mocktail.webp",
+    "archive": 1,
+    "sha256": "feca664934baf2652adfa011e1621c099c0210d2d877df6397782011e73d23ea",
+    "selected": false
+  },
+  {
+    "id": "tr-05-05",
+    "source": "menu-images/05-borek-gozleme/ispanakli-borek.webp",
+    "archive": 1,
+    "sha256": "aaac493da996b05a2ee0384d1070d75fbfa1213f5dc307a4de008416c14564e7",
+    "selected": true
+  },
+  {
+    "id": "tr-09-05",
+    "source": "menu-images/09-mezeler/cacik.webp",
+    "archive": 1,
+    "sha256": "a766c79e069b2999f431ec3614a3b01a4e393bfdbb986b87acf656daf0b943a9",
+    "selected": true
+  },
+  {
+    "id": "tr-10-05",
+    "source": "menu-images/10-salatalar/roka-salatasi.webp",
+    "archive": 1,
+    "sha256": "b66c3c9825de51f72e8986e8d724b5d91652bd9cbef901cde93f33766b154845",
+    "selected": true
+  },
+  {
+    "id": "tr-11-04",
+    "source": "menu-images/11-zeytinyaglilar/etli-biber-dolmasi.webp",
+    "archive": 1,
+    "sha256": "9f930904a1a6678c720d291b3f86c25bc59b3cc4385ca8bb72dba44ac61af424",
+    "selected": true
+  },
+  {
+    "id": "tr-08-05",
+    "source": "menu-images/08-corbalar/iskembe-corbasi.webp",
+    "archive": 1,
+    "sha256": "ee305fd66d7dcf79e6339e3fd664caabd8b809f75602f8401f7bab92cff850db",
+    "selected": true
+  },
+  {
+    "id": "outlet-12-05",
+    "source": "menu-images/28-finger-food/mini-grilled-chicken-skewers.webp",
+    "archive": 1,
+    "sha256": "9c06de5dfac1b841ea29876bf625682d5bf9903cf6424d2eaf885b18c806d647",
+    "selected": false
+  },
+  {
+    "id": "tr-14-05",
+    "source": "menu-images/14-tatlilar/kazandibi.webp",
+    "archive": 1,
+    "sha256": "3a6207a5a9b0f41ae28e89e0556935fdfe9647dd5539ee62baba767b69a7e67d",
+    "selected": true
+  },
+  {
+    "id": "tr-02-05",
+    "source": "menu-images/02-doner-durum/iskender-kebap.webp",
+    "archive": 1,
+    "sha256": "f1005e82bff77f283ed4708174fbd10920b885c23da7c479a75127a363bce539",
+    "selected": true
+  },
+  {
+    "id": "tr-07-05",
+    "source": "menu-images/07-deniz-urunleri/kalamar-tava.webp",
+    "archive": 1,
+    "sha256": "d63818e437a64bfe71c65477c544a703c83502a4e41967e497400984357b7a33",
+    "selected": true
+  },
+  {
+    "id": "tr-04-05",
+    "source": "menu-images/04-pide-lahmacun/karisik-pide.webp",
+    "archive": 1,
+    "sha256": "31fcdde31513f9bafec2b1ecfccebd70a98bde6768d9f277e08fe034b4bd81f3",
+    "selected": true
+  },
+  {
+    "id": "us-01-06",
+    "source": "menu-images/19-burgerler/black-bean-burger.webp",
+    "archive": 1,
+    "sha256": "c587d0ad2ebe574c747da559409b2ab683967a2567b71bd10a594b00be181755",
+    "selected": false
+  },
+  {
+    "id": "tr-13-05",
+    "source": "menu-images/13-kahvalti/kahvalti-tabagi.webp",
+    "archive": 1,
+    "sha256": "ce2d0b18b4bc005d86f3ad68afa453fd602f6af4793a1a5ff99820050d90077a",
+    "selected": true
+  },
+  {
+    "id": "outlet-07-03",
+    "source": "menu-images/25-milkshake/peanut-butter-shake.webp",
+    "archive": 1,
+    "sha256": "8334a576f062409683f13f73b4a352cb9e49c05843b031d1a82cbf04807375c2",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-04",
+    "source": "menu-images/24-soguk-icecek/coffee-frappe.webp",
+    "archive": 1,
+    "sha256": "a728e4ab5aaee48839d2e7e7172b163a2e714cd0a8c22f7527096139d6b7f22e",
+    "selected": false
+  },
+  {
+    "id": "tr-16-05",
+    "source": "menu-images/15-turk-icecekleri/boza.webp",
+    "archive": 1,
+    "sha256": "11f018ccfb989a56d582176fa26797e8a4a257db07e270cdbcaf75baaceafd69",
+    "selected": true
+  },
+  {
+    "id": "outlet-03-01",
+    "source": "menu-images/23-sicak-icecek/americano.webp",
+    "archive": 1,
+    "sha256": "bd1c213600f1cb36f16c3509a56e322aeca954329004038aa7b3dff088e67705",
+    "selected": false
+  },
+  {
+    "id": "tr-15-05",
+    "source": "menu-images/16-cay-kahve/menengic-kahvesi.webp",
+    "archive": 1,
+    "sha256": "4f93ad0f11da48a236b2b0f1770aa2bcdc219879374b1019b83ac4f8973e64b5",
+    "selected": true
+  },
+  {
+    "id": "outlet-02-05",
+    "source": "menu-images/17-turk-sandvic/islak-burger.webp",
+    "archive": 1,
+    "sha256": "c124b0a464f9218747834d3781b33c82a61672ca3ac7b3a79e862b96264ab6e5",
+    "selected": true
+  },
+  {
+    "id": "it-11-09",
+    "source": "menu-images/27-tatli-kek/affogato.webp",
+    "archive": 1,
+    "sha256": "49c0f77cd70c9ed542d4d42e9359f7a4b6fa2c35efa4d4e29ad2f843ca2066cd",
+    "selected": false
+  },
+  {
+    "id": "us-04-03",
+    "source": "menu-images/20-hafif-yemekler/buffalo-wings.webp",
+    "archive": 1,
+    "sha256": "a982fbafd07b05c14af083d3a8029a34730305d54521ed78005cc22c93eb88aa",
+    "selected": false
+  },
+  {
+    "id": "us-10-03",
+    "source": "menu-images/21-atistirmalik/mozzarella-sticks.webp",
+    "archive": 1,
+    "sha256": "7350fcd11eb164d8cd27fec871021e07982773eca8826bfd442619aacb235c2d",
+    "selected": false
+  },
+  {
+    "id": "tr-12-06",
+    "source": "menu-images/12-pilavlar/perde-pilavi.webp",
+    "archive": 1,
+    "sha256": "f8866cc61443245db2462b78b77555664068e68b87ded7b2563cd7a9d762e4ab",
+    "selected": true
+  },
+  {
+    "id": "tr-03-05",
+    "source": "menu-images/03-kofteler/sulu-kofte.webp",
+    "archive": 1,
+    "sha256": "8e277a2fc0f21fe3afdd90ad149573d33aa7f0c2ece22ad846e998b0077e9c49",
+    "selected": true
+  },
+  {
+    "id": "tr-05-06",
+    "source": "menu-images/05-borek-gozleme/peynirli-gozleme.webp",
+    "archive": 1,
+    "sha256": "8a1f2d089d39106b1534e432055e2de8115784ba07c1cb2a770d9d24de6d617a",
+    "selected": true
+  },
+  {
+    "id": "tr-01-05",
+    "source": "menu-images/01-kebaplar/beyti-kebab.webp",
+    "archive": 1,
+    "sha256": "b8b8d9122c41b9c1886d461255789d297b6498c1839d0b7d80698eb75dcd4307",
+    "selected": true
+  },
+  {
+    "id": "tr-06-05",
+    "source": "menu-images/06-turk-yemekleri/sac-kavurma.webp",
+    "archive": 1,
+    "sha256": "4b6a4872bbe24a8a09b2db21c5c0e4c8ee7b6de92d87cc575e8e930bd805f8a5",
+    "selected": true
+  },
+  {
+    "id": "tr-09-06",
+    "source": "menu-images/09-mezeler/havuc-tarator.webp",
+    "archive": 1,
+    "sha256": "55f50e91e5e3bb43f05eb6b5bf1b60830c4ec428202d8be2c5a4593ed8674faf",
+    "selected": true
+  },
+  {
+    "id": "tr-08-06",
+    "source": "menu-images/08-corbalar/kelle-paca-corbasi.webp",
+    "archive": 1,
+    "sha256": "20f8fa3941aa308a084b36e4a494c7beae8abba29ee17c1735bd1ac0e9f41e99",
+    "selected": true
+  },
+  {
+    "id": "tr-10-06",
+    "source": "menu-images/10-salatalar/kasik-salatasi.webp",
+    "archive": 1,
+    "sha256": "1b9b10984d45e39faf5d7417dfa68404cfcf768111cf2d6c8bf35f6d912aae3d",
+    "selected": true
+  },
+  {
+    "id": "tr-11-05",
+    "source": "menu-images/11-zeytinyaglilar/kuru-patlican-dolmasi.webp",
+    "archive": 1,
+    "sha256": "b969479f9fc0b27923da65870b292d66e028087ac9407cf4610b3c7305ddb78f",
+    "selected": true
+  },
+  {
+    "id": "tr-07-06",
+    "source": "menu-images/07-deniz-urunleri/karides-guvec.webp",
+    "archive": 1,
+    "sha256": "39380473cbbd36bf715ad562d4ff01dd6f207eb97c5819ebed2f0484b311996a",
+    "selected": true
+  },
+  {
+    "id": "tr-13-06",
+    "source": "menu-images/13-kahvalti/peynirli-simit.webp",
+    "archive": 1,
+    "sha256": "8a80130eb38b559a1e8e0bd621d524d4e4e465997a68e9bc4dfffe39bd137246",
+    "selected": true
+  },
+  {
+    "id": "tr-14-06",
+    "source": "menu-images/14-tatlilar/revani.webp",
+    "archive": 1,
+    "sha256": "2e8adf7bd900e5aad98b85a4df787fb0f712d8f7baf22e0dbf690ffabced1570",
+    "selected": true
+  },
+  {
+    "id": "tr-04-06",
+    "source": "menu-images/04-pide-lahmacun/ispanakli-pide.webp",
+    "archive": 1,
+    "sha256": "f9825cdfbefc19f3bc6bfe7163ce276a20e440dfd781b53dff0eb6c890df48cb",
+    "selected": true
+  },
+  {
+    "id": "tr-02-06",
+    "source": "menu-images/02-doner-durum/pilav-ustu-doner.webp",
+    "archive": 1,
+    "sha256": "3854383bb56cfba17d3f12fa809fcd85a45c69e833c229fcc331f97e537f9e7c",
+    "selected": true
+  },
+  {
+    "id": "outlet-06-05",
+    "source": "menu-images/24-soguk-icecek/peach-ice-tea.webp",
+    "archive": 1,
+    "sha256": "61f1658a59ae23fd731f0a315ec174732ce6088fe72f238d89a356b509e6ec30",
+    "selected": false
+  },
+  {
+    "id": "tr-16-06",
+    "source": "menu-images/15-turk-icecekleri/osmanli-serbeti.webp",
+    "archive": 1,
+    "sha256": "00bc02359cdae73e668490398ef3e9fe101ecf36b2ddaa638537848a6ce34349",
+    "selected": true
+  },
+  {
+    "id": "outlet-07-04",
+    "source": "menu-images/25-milkshake/pistachio-shake.webp",
+    "archive": 1,
+    "sha256": "b357812da89866a1d491aa9482852f8d3c07acb88e4641e946bd6065e90aae58",
+    "selected": false
+  },
+  {
+    "id": "outlet-02-06",
+    "source": "menu-images/17-turk-sandvic/ekmek-arasi-kofte.webp",
+    "archive": 1,
+    "sha256": "d3a132d1ac191b59d7b5a60ca4579a9d220b8f21d262f909b546a7a787738be4",
+    "selected": true
+  },
+  {
+    "id": "food-16-08",
+    "source": "menu-images/27-tatli-kek/chocolate-cake.webp",
+    "archive": 1,
+    "sha256": "83c9e1cf13843dbbb040dd9eb0c86e64bafaf392bee95f90c22b5fe5449b6144",
+    "selected": false
+  },
+  {
+    "id": "tr-12-07",
+    "source": "menu-images/12-pilavlar/patates-puresi.webp",
+    "archive": 1,
+    "sha256": "5876dca349ce47120ff81c9a2e4eb1be7b895d4b87173e3f846f82cd1288bb6d",
+    "selected": true
+  },
+  {
+    "id": "tr-03-06",
+    "source": "menu-images/03-kofteler/tekirdag-kofte.webp",
+    "archive": 1,
+    "sha256": "fe706255ba2dc70bdbdd2c1ec3cd85e3190b4adc7ba103d7bbbb051adb5f99a4",
+    "selected": true
+  },
+  {
+    "id": "tr-15-06",
+    "source": "menu-images/16-cay-kahve/sahlep.webp",
+    "archive": 1,
+    "sha256": "4a95d2a3ac124aeca9219caef631069db86fcf8544c6edae9785224691e7d94e",
+    "selected": true
+  },
+  {
+    "id": "outlet-03-02",
+    "source": "menu-images/23-sicak-icecek/caffe-latte.webp",
+    "archive": 1,
+    "sha256": "43f730cdf7632dc4640f7aaa91eb5b8b2ea5b8a4945609972238f68ff61b5e70",
+    "selected": false
+  },
+  {
+    "id": "us-04-04",
+    "source": "menu-images/20-hafif-yemekler/chicken-tenders.webp",
+    "archive": 1,
+    "sha256": "31330bf42ac72f2872e06d70de3a924049ffb12c4d53941cb56762ea73d79da8",
+    "selected": false
+  },
+  {
+    "id": "it-01-01",
+    "source": "menu-images/21-atistirmalik/tomato-bruschetta.webp",
+    "archive": 1,
+    "sha256": "1c48b3caacf0cc5f7a4175f97e4f2464823c2213dc67d5eaea8d2863cf362a5c",
+    "selected": false
+  },
+  {
+    "id": "tr-01-06",
+    "source": "menu-images/01-kebaplar/ali-nazik-kebab.webp",
+    "archive": 1,
+    "sha256": "664fc6d70f52df6cb36cbae3f3f8a8802f79798e2c516bd471ccd1921b105567",
+    "selected": true
+  },
+  {
+    "id": "tr-06-06",
+    "source": "menu-images/06-turk-yemekleri/tavuk-sote.webp",
+    "archive": 1,
+    "sha256": "16f31932a2ce0c39e96c9d8fade5c03612e24533c36674cdc30d8c3e2a68fa45",
+    "selected": true
+  },
+  {
+    "id": "tr-05-07",
+    "source": "menu-images/05-borek-gozleme/patatesli-gozleme.webp",
+    "archive": 1,
+    "sha256": "065fb4b9fb90613173dfbadd90385dcdee23d67e5b9aaac8bb1d06012c0cd21c",
+    "selected": true
+  },
+  {
+    "id": "tr-09-07",
+    "source": "menu-images/09-mezeler/saksuka.webp",
+    "archive": 1,
+    "sha256": "2851ac1714dbd15103e1947b7f2f07c08ec631fb58b31e287847aba8946865a1",
+    "selected": true
+  },
+  {
+    "id": "tr-10-07",
+    "source": "menu-images/10-salatalar/mevsim-salatasi.webp",
+    "archive": 1,
+    "sha256": "930aab3d43aafdef9ab25af0fdabd89ab71f9036355a3bbb94058893bcf9d7f6",
+    "selected": true
+  },
+  {
+    "id": "tr-13-07",
+    "source": "menu-images/13-kahvalti/bal-kaymak.webp",
+    "archive": 1,
+    "sha256": "7e94eace630ee64d3e7713e8a8f5818b223ceea2062a96e6fb7ff95fc4c191da",
+    "selected": true
+  },
+  {
+    "id": "outlet-07-05",
+    "source": "menu-images/25-milkshake/mango-banana-smoothie.webp",
+    "archive": 1,
+    "sha256": "dd419a84eb9cb54022ea4f868a5bf4288de372a3f4ea56ec35e849c429b62aba",
+    "selected": false
+  },
+  {
+    "id": "tr-07-07",
+    "source": "menu-images/07-deniz-urunleri/midye-dolma.webp",
+    "archive": 1,
+    "sha256": "74365e9df54cd28a3ace68bbd7066064ee332a6fda9eb9ab1569c6b01dcfe1ed",
+    "selected": true
+  },
+  {
+    "id": "tr-08-07",
+    "source": "menu-images/08-corbalar/tavuk-corbasi.webp",
+    "archive": 1,
+    "sha256": "2f6bb8b759f7f5f6b3c0d60f8c6b45415f432f15d40dfd79885e27409e744a69",
+    "selected": true
+  },
+  {
+    "id": "outlet-06-06",
+    "source": "menu-images/24-soguk-icecek/lemon-ice-tea.webp",
+    "archive": 1,
+    "sha256": "7bb3badd5a9ba49ab75d9d2fad7583649e6b3c31b37bfb1d01439bef4dcc5fcf",
+    "selected": false
+  },
+  {
+    "id": "tr-04-07",
+    "source": "menu-images/04-pide-lahmacun/etli-ekmek-konya.webp",
+    "archive": 1,
+    "sha256": "6ca97f0bae20425ccf46241dabb1fbb1ece020607cafb61493a1718b03369c1b",
+    "selected": true
+  },
+  {
+    "id": "tr-11-06",
+    "source": "menu-images/11-zeytinyaglilar/imam-bayildi.webp",
+    "archive": 1,
+    "sha256": "59a5fb82d0adfb3544304cd1859efc8b9183cca2636bd9dd9f74a3cb524c2ed9",
+    "selected": true
+  },
+  {
+    "id": "tr-14-07",
+    "source": "menu-images/14-tatlilar/irmik-helvasi.webp",
+    "archive": 1,
+    "sha256": "f5e0d27bb9077b4354da3855a6a578d5948f0a5e0f16caa66047fa8bca67bf3c",
+    "selected": true
+  },
+  {
+    "id": "tr-02-07",
+    "source": "menu-images/02-doner-durum/et-tantuni-durum.webp",
+    "archive": 1,
+    "sha256": "be63a9cb707e1c4ea8c28fbdb82fea186c7cb1b7d39bfd076519de975a25f326",
+    "selected": true
+  },
+  {
+    "id": "food-16-09",
+    "source": "menu-images/27-tatli-kek/brownie-with-ice-cream.webp",
+    "archive": 1,
+    "sha256": "70340bb5094612555f48661365b928c30251a4ca5acc26a3c3e6234f176fccf0",
+    "selected": false
+  },
+  {
+    "id": "tr-16-07",
+    "source": "menu-images/15-turk-icecekleri/demirhindi-serbeti.webp",
+    "archive": 1,
+    "sha256": "71e4e3ac9f7ea447a817d961ef96593adeef24c48fb9383294fc3b5da9b9db11",
+    "selected": true
+  },
+  {
+    "id": "tr-12-08",
+    "source": "menu-images/12-pilavlar/karisik-tursu.webp",
+    "archive": 1,
+    "sha256": "43e9bd715498a2073c9b8f2ad2c8c0deaa06d4f8eb6682400304076d96453d41",
+    "selected": true
+  },
+  {
+    "id": "outlet-02-07",
+    "source": "menu-images/17-turk-sandvic/etsiz-cig-kofte-durum.webp",
+    "archive": 1,
+    "sha256": "241715beac604414943ccda4933b17586729db8d6074c6ad1fb41929101b4ab5",
+    "selected": true
+  },
+  {
+    "id": "tr-15-07",
+    "source": "menu-images/16-cay-kahve/ihlamur.webp",
+    "archive": 1,
+    "sha256": "e18b7cc3dad71ec21cd18ee43e837cc6ccf4ce9cbafd760cda95ff4dc89eb676",
+    "selected": true
+  },
+  {
+    "id": "tr-03-07",
+    "source": "menu-images/03-kofteler/izgara-kofte.webp",
+    "archive": 1,
+    "sha256": "2309a6c7d6d629a01d2781475011dcd1bec3d2351f959173935624873d2f2997",
+    "selected": true
+  },
+  {
+    "id": "outlet-03-03",
+    "source": "menu-images/23-sicak-icecek/flat-white.webp",
+    "archive": 1,
+    "sha256": "c77910e80a700ec4649654f69b94ccff1567c310602a680a481ffe5a52a57bb6",
+    "selected": false
+  },
+  {
+    "id": "it-10-02",
+    "source": "menu-images/21-atistirmalik/rosemary-focaccia.webp",
+    "archive": 1,
+    "sha256": "64b7fef9e3f86ed70a521b3b347781e1f13082c7e0fc89275d94d854f3e4931b",
+    "selected": false
+  },
+  {
+    "id": "tr-01-07",
+    "source": "menu-images/01-kebaplar/patlican-kebabi.webp",
+    "archive": 1,
+    "sha256": "b53649dd1456d04eb8b8a93f72cd1b409e0e9c3c095157496d740c11d1c075ca",
+    "selected": true
+  },
+  {
+    "id": "tr-06-07",
+    "source": "menu-images/06-turk-yemekleri/kuzu-tandir.webp",
+    "archive": 1,
+    "sha256": "47d9b46b7b64fa44ab8fdfbedde5dec7512b78d0301e4ed8133d0b1ecc5c8bd7",
+    "selected": true
+  },
+  {
+    "id": "tr-05-08",
+    "source": "menu-images/05-borek-gozleme/kiymali-gozleme.webp",
+    "archive": 1,
+    "sha256": "b4b6f67b7d3c171292981b66a47b03cb3f48c03eba190d318cd0897e1e6b7214",
+    "selected": true
+  },
+  {
+    "id": "tr-09-08",
+    "source": "menu-images/09-mezeler/atom.webp",
+    "archive": 1,
+    "sha256": "a3976b1f98ed26b355a8090bdf186612b5dd2c25546abacc379fe0f3a925eb1a",
+    "selected": true
+  },
+  {
+    "id": "tr-08-08",
+    "source": "menu-images/08-corbalar/domates-corbasi.webp",
+    "archive": 1,
+    "sha256": "1fee28d879fbc01a79d6e2f6de18a730d538db574e089de59d77f17050a2762d",
+    "selected": true
+  },
+  {
+    "id": "tr-14-08",
+    "source": "menu-images/14-tatlilar/maras-dondurmasi.webp",
+    "archive": 1,
+    "sha256": "32eafa8b58e38b0ae4aa2983114ffadc5239fe234b80c54f915389559cf1c0a5",
+    "selected": true
+  },
+  {
+    "id": "tr-04-08",
+    "source": "menu-images/04-pide-lahmacun/lahmacun.webp",
+    "archive": 1,
+    "sha256": "be27b4a017873c272c3cb58ebf908ed159a7e9d779fad7f3ec15dcc9965c48ce",
+    "selected": true
+  },
+  {
+    "id": "tr-10-08",
+    "source": "menu-images/10-salatalar/yogurtlu-semizotu.webp",
+    "archive": 1,
+    "sha256": "12a4621ab3c4240937b9171cfc94632a0403dfcf202b77b1d16fbc174adc0999",
+    "selected": true
+  },
+  {
+    "id": "tr-11-07",
+    "source": "menu-images/11-zeytinyaglilar/zeytinyagli-enginar.webp",
+    "archive": 1,
+    "sha256": "78413c1ca1462b539394e5039d41ea18c4d655c9a4cbeebe771e522d0032d5f9",
+    "selected": true
+  },
+  {
+    "id": "outlet-07-06",
+    "source": "menu-images/25-milkshake/red-berry-smoothie.webp",
+    "archive": 1,
+    "sha256": "d583796c392df4260ed91cfdba8f2125a752fe0d249c13a5a5aeb6bebc4b27e7",
+    "selected": false
+  },
+  {
+    "id": "tr-13-08",
+    "source": "menu-images/13-kahvalti/tahin-pekmez.webp",
+    "archive": 1,
+    "sha256": "2f7de54b39d55413604ed146033ef5cb798022a90ef4fa78ef58c6b0c900c0e4",
+    "selected": true
+  },
+  {
+    "id": "tr-07-08",
+    "source": "menu-images/07-deniz-urunleri/izgara-somon.webp",
+    "archive": 1,
+    "sha256": "7dc7bbb726b1594f336228f90c7122c8b8a5a9d5938671fca6723dbf0791a95b",
+    "selected": true
+  },
+  {
+    "id": "tr-02-08",
+    "source": "menu-images/02-doner-durum/tavuk-tantuni-durum.webp",
+    "archive": 1,
+    "sha256": "b815c10006a5d3602a09debc278ef3ae79f0360a3d4e2158be0f32c5ee8e9271",
+    "selected": true
+  },
+  {
+    "id": "tr-16-08",
+    "source": "menu-images/15-turk-icecekleri/ev-yapimi-limonata.webp",
+    "archive": 1,
+    "sha256": "e5b2eca08b31f2fed59929386166984aa40f8d0e2f3d84f142cf7fb90a13e961",
+    "selected": true
+  },
+  {
+    "id": "outlet-09-01",
+    "source": "menu-images/27-tatli-kek/carrot-walnut-cake.webp",
+    "archive": 1,
+    "sha256": "f85feceb73aeeb5a2681a1a29a36bc72e52a61e18fd71b46146d6893bc5128c0",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-04",
+    "source": "menu-images/23-sicak-icecek/french-press.webp",
+    "archive": 1,
+    "sha256": "993fa36158e18c777c1bb2e97c61624ebaa3acd7c256fd79317cc5372de87245",
+    "selected": false
+  },
+  {
+    "id": "tr-15-08",
+    "source": "menu-images/16-cay-kahve/adacayi.webp",
+    "archive": 1,
+    "sha256": "0440c696ed1dfa0459e63e7791fefe4b8817df934bc3cf04892da8dcc8aa8643",
+    "selected": true
+  },
+  {
+    "id": "tr-03-08",
+    "source": "menu-images/03-kofteler/kadinbudu-kofte.webp",
+    "archive": 1,
+    "sha256": "540e83e92dd941985c8b12fa85d562adaa28e1ee9f6c937567f0f37d6c82ca93",
+    "selected": true
+  },
+  {
+    "id": "tr-06-08",
+    "source": "menu-images/06-turk-yemekleri/kayseri-mantisi.webp",
+    "archive": 1,
+    "sha256": "bbb3169944f314f799ae33ce8598bb6fd8efd53d62fb6a5781f92b6313aec993",
+    "selected": true
+  },
+  {
+    "id": "tr-11-08",
+    "source": "menu-images/11-zeytinyaglilar/zeytinyagli-taze-fasulye.webp",
+    "archive": 1,
+    "sha256": "aec5b270f99d2e39241d7276ef5fbabd5342475d982d759358749364aa25fdec",
+    "selected": true
+  },
+  {
+    "id": "tr-01-08",
+    "source": "menu-images/01-kebaplar/cag-kebabi.webp",
+    "archive": 1,
+    "sha256": "d2c8f212530083ef7556e4ab90377355f47420c76322c3d4c231886046083815",
+    "selected": true
+  },
+  {
+    "id": "us-13-03",
+    "source": "menu-images/23-sicak-icecek/vanilla-latte.webp",
+    "archive": 1,
+    "sha256": "4db6562a41bbaf33e2016273d213490ff2809acca466a670f94578156c1e7bcc",
+    "selected": false
+  },
+  {
+    "id": "outlet-09-02",
+    "source": "menu-images/27-tatli-kek/lemon-cake.webp",
+    "archive": 1,
+    "sha256": "fc364f5cfcebabe425970d47966723f4bcadca42d317ebb73758ef51bbb4d501",
+    "selected": false
+  },
+  {
+    "id": "outlet-05-01",
+    "source": "menu-images/16-cay-kahve/elma-cayi.webp",
+    "archive": 1,
+    "sha256": "e2b0a122eafba1cd655dd44e03c411b878a36acb17a1c3790e79cc193bc4805c",
+    "selected": true
+  },
+  {
+    "id": "us-13-04",
+    "source": "menu-images/23-sicak-icecek/caffe-mocha.webp",
+    "archive": 1,
+    "sha256": "b6b78d641f1e0d5d7d676429814f455c9558366fbdbb112d51e3af04538e2f5a",
+    "selected": false
+  },
+  {
+    "id": "outlet-09-03",
+    "source": "menu-images/27-tatli-kek/chocolate-chip-cookie.webp",
+    "archive": 1,
+    "sha256": "7e11dc6e948e0edfce2c1a37929dd6c2a604ad6ae28738b4c3231a67f611a596",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-05",
+    "source": "menu-images/23-sicak-icecek/classic-hot-chocolate.webp",
+    "archive": 1,
+    "sha256": "d5b535c23e7a2744de59bf5c78b3d668c0af3cc1aceaabcd4bfb4d7d2c5111ff",
+    "selected": false
+  },
+  {
+    "id": "outlet-05-02",
+    "source": "menu-images/16-cay-kahve/papatya-cayi.webp",
+    "archive": 1,
+    "sha256": "b5dec8167eb6bc05dde98281cae3875e4f77fe47ca182f47f57bd5979b68733c",
+    "selected": true
+  },
+  {
+    "id": "outlet-09-04",
+    "source": "menu-images/27-tatli-kek/butter-croissant.webp",
+    "archive": 1,
+    "sha256": "d7286901e8e0143d747f8118210f6301677488d7b4a76dbc3cf04a459e67553d",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-06",
+    "source": "menu-images/23-sicak-icecek/hot-white-chocolate.webp",
+    "archive": 1,
+    "sha256": "b7d2c127bd33074d0ede61551e3eb3a39a9036470bd3135a8325cfb8c6517959",
+    "selected": false
+  },
+  {
+    "id": "outlet-05-03",
+    "source": "menu-images/16-cay-kahve/kusburnu-cayi.webp",
+    "archive": 1,
+    "sha256": "26fa8fe183eddef769eda0b7e13c3275c31c4a23d763b8a8942b83be109bad97",
+    "selected": true
+  },
+  {
+    "id": "outlet-09-05",
+    "source": "menu-images/27-tatli-kek/fruit-chocolate-waffle.webp",
+    "archive": 1,
+    "sha256": "7fa9bf534ed6d07789870a3cdea37cac0a991ce4452e603bac88b7dc6830ab30",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-07",
+    "source": "menu-images/23-sicak-icecek/masala-chai.webp",
+    "archive": 1,
+    "sha256": "558bcebe6fba2baecadd548317ee2bde462a72d79cf24aba3cf5253b937361e9",
+    "selected": false
+  },
+  {
+    "id": "food-15-16",
+    "source": "menu-images/27-tatli-kek/seasonal-fruit-plate.webp",
+    "archive": 1,
+    "sha256": "1a08a4fb4337d1e284e907828d7053fabc83b12df50c44eae7bf6864eaa70e4d",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-08",
+    "source": "menu-images/23-sicak-icecek/balli-sicak-sut.webp",
+    "archive": 1,
+    "sha256": "d10528fb6e783330f44e1dab7fb5fe6e68aa0c058917511af5a17cf25edccf01",
+    "selected": false
+  },
+  {
+    "id": "food-18-01",
+    "source": "menu-images/14-pizzalar/margarita-pizza.webp",
+    "archive": 2,
+    "sha256": "ddd6aef804fcd9bc6772c5e07428decb12e2390dbbf67ac50f7d9edc4f9afa59",
+    "selected": false
+  },
+  {
+    "id": "tr-10-01",
+    "source": "menu-images/09-salatalar/coban-salatasi.webp",
+    "archive": 2,
+    "sha256": "39c9ce1539209181c62a595f53f6c67df723634894896bb9e5041597c08a77f0",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-penne-alfredo",
+    "source": "menu-images/18-makarnalar/penne-alfredo.webp",
+    "archive": 2,
+    "sha256": "e448440e495a8fb497ae6e46afd1d857a22221f7ec8d10d88e673f430e3a5cd8",
+    "selected": true
+  },
+  {
+    "id": "tr-14-01",
+    "source": "menu-images/12-tatlilar/fistikli-baklava.webp",
+    "archive": 2,
+    "sha256": "7d10582d59a836eb79d6fd7f93adfd1680dff4e7836aebc4ac347653ab73d212",
+    "selected": false
+  },
+  {
+    "id": "food-12-09",
+    "source": "menu-images/08-mezeler/humus.webp",
+    "archive": 2,
+    "sha256": "2c83a8d2379a0c04b35a8826e3d94affd0393aea82d7559273a2bd9a6ff96526",
+    "selected": false
+  },
+  {
+    "id": "tr-15-02",
+    "source": "menu-images/19-turk-kahvesi/turk-kahvesi.webp",
+    "archive": 2,
+    "sha256": "47ab7d20c48bcc0304400eb754f78302f3468d12a2af885d08f06b7174e55df3",
+    "selected": false
+  },
+  {
+    "id": "tr-06-01",
+    "source": "menu-images/06-turk-yemekleri/hunkar-begendi.webp",
+    "archive": 2,
+    "sha256": "b2f0baa68fe5e90d521c76adb506d9593c321772931db7c423d48ceaa41592ff",
+    "selected": false
+  },
+  {
+    "id": "tr-01-01",
+    "source": "menu-images/01-kebaplar/adana-kebabi.webp",
+    "archive": 2,
+    "sha256": "e7a686c6fdbf2bb4c9ec1fdc0b9905fc661e097b6c40094efdfc77b6bceb53f1",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-izgara-alabalik",
+    "source": "menu-images/10-deniz-urunleri/izgara-alabalik.webp",
+    "archive": 2,
+    "sha256": "a52ded3aaa22585112274b64eca322fe75d8008ea473afe920521df2adec4712",
+    "selected": true
+  },
+  {
+    "id": "us-04-04",
+    "source": "menu-images/16-tavuk/tavuk-strips.webp",
+    "archive": 2,
+    "sha256": "f031a4f1ba2c927cb8dd643907e3c04638f88c083f8ef9cb58093c830192b156",
+    "selected": false
+  },
+  {
+    "id": "tr-03-01",
+    "source": "menu-images/03-kofteler/inegol-kofte.webp",
+    "archive": 2,
+    "sha256": "73f343f54105eb099c82c7b16768bb78fd83283d70ae209a79fa61cb8f51d498",
+    "selected": false
+  },
+  {
+    "id": "us-14-02",
+    "source": "menu-images/22-milkshake/cikolatali-milkshake.webp",
+    "archive": 2,
+    "sha256": "4b038d57ce0bb2581dd058c6a41ee0b0900c9b39859271b24341d8d5c3555094",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-02",
+    "source": "menu-images/21-soguk-kahve/iced-latte.webp",
+    "archive": 2,
+    "sha256": "3e9d5fc48e83db77115ecf75798d838f0f43c432972f6546ee90a9e60857094e",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-peynir-tabagi",
+    "source": "menu-images/27-lounge-tabak/peynir-tabagi.webp",
+    "archive": 2,
+    "sha256": "e1ba274d87119b23137a4730f51071c0f0aa2cbd118f8ee5bfa33a3885d33381",
+    "selected": true
+  },
+  {
+    "id": "us-01-01",
+    "source": "menu-images/13-burgerler/klasik-burger.webp",
+    "archive": 2,
+    "sha256": "0e6accd433213ad20c0a7c008efdf5ef6e359dc3c33bb7e1ca475f86424bb93f",
+    "selected": false
+  },
+  {
+    "id": "food-11-07",
+    "source": "menu-images/17-atistirmalik/patates-kizartmasi.webp",
+    "archive": 2,
+    "sha256": "6e47915c5b83e9e282bbb5306eebd19ae2273198c4d841ce86b80867bd3f167b",
+    "selected": false
+  },
+  {
+    "id": "tr-08-01",
+    "source": "menu-images/07-corbalar/mercimek-corbasi.webp",
+    "archive": 2,
+    "sha256": "a03473d5f505f894acd65c0bd572021cbcea65a750de317113553fa9c2b4870a",
+    "selected": false
+  },
+  {
+    "id": "us-02-04",
+    "source": "menu-images/15-sandvicler/club-sandvic.webp",
+    "archive": 2,
+    "sha256": "6f43281afd13c86763ae6bf17dfe361e43409a9de22284104621f77272a2d69c",
+    "selected": true
+  },
+  {
+    "id": "it-12-01",
+    "source": "menu-images/20-espresso/espresso.webp",
+    "archive": 2,
+    "sha256": "8ad0e7ac1be279f59f7058cef8cf80bb1471ccfd031c721b24985703d82ebf82",
+    "selected": false
+  },
+  {
+    "id": "tr-04-01",
+    "source": "menu-images/04-pide-lahmacun/kiymali-pide.webp",
+    "archive": 2,
+    "sha256": "6b03973b287f4f7c060ec6e5c6452a4c9713c4ca4628312166ec12bbe2e8af3e",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-iki-elma-nargile",
+    "source": "menu-images/26-nargile/iki-elma-nargile.webp",
+    "archive": 2,
+    "sha256": "7c74fb337787fc7a13887f12d7f4a2e2ddbaf9cd10546328436a35bb7c285f22",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-yesil-cay",
+    "source": "menu-images/25-bitki-cayi/yesil-cay.webp",
+    "archive": 2,
+    "sha256": "cf37ad0dd2daa3dc8e1034413d79cfdb229eac8bc1b0a5731082845b109cde18",
+    "selected": true
+  },
+  {
+    "id": "tr-05-01",
+    "source": "menu-images/05-borek-gozleme/su-boregi.webp",
+    "archive": 2,
+    "sha256": "52c0ff6e0950a98f5b0afa6cfeaa16190a74cc31078f9a6c2b761fc685aaecef",
+    "selected": false
+  },
+  {
+    "id": "tr-16-08",
+    "source": "menu-images/23-soguk-icecek/limonata.webp",
+    "archive": 2,
+    "sha256": "87766327daef67d73d7c8d0518afc1d3c9739cb0bedf14ed44139fc2decce066",
+    "selected": false
+  },
+  {
+    "id": "es-10-04",
+    "source": "menu-images/24-kekler/san-sebastian-cheesecake.webp",
+    "archive": 2,
+    "sha256": "ac5412271b29e515d8933baf22f830da8e9050fa4b6dc4f8a9c81acd44233a33",
+    "selected": false
+  },
+  {
+    "id": "tr-02-01",
+    "source": "menu-images/02-doner-durum/et-doner-porsiyon.webp",
+    "archive": 2,
+    "sha256": "659dbc13bb2fb99c308889243b130f51dc05e2665d2db4638d49e074ee5638fd",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-blue-lagoon",
+    "source": "menu-images/28-kokteyl/blue-lagoon.webp",
+    "archive": 2,
+    "sha256": "dfc4a004ffa8096803e442424eca78ee3e7b43f90477b5802b0e9226adf0c6b0",
+    "selected": true
+  },
+  {
+    "id": "tr-13-05",
+    "source": "menu-images/11-kahvalti/serpme-kahvalti.webp",
+    "archive": 2,
+    "sha256": "1586b27dbf863c0db391787fd65d1ddbe7f017462141811bfa8c89c7e815d830",
+    "selected": false
+  },
+  {
+    "id": "food-18-02",
+    "source": "menu-images/14-pizzalar/pepperoni-pizza.webp",
+    "archive": 2,
+    "sha256": "f43fbc518d26ac58c821743445bc4a1bc5e081f5d6e6822326d867a570ba48d6",
+    "selected": false
+  },
+  {
+    "id": "tr-10-07",
+    "source": "menu-images/09-salatalar/mevsim-salatasi.webp",
+    "archive": 2,
+    "sha256": "580f4f05e57b2128a064b6e41ce4e20269ca88276903fe15e7fe8f5398cd4151",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-spagetti-bolonez",
+    "source": "menu-images/18-makarnalar/spagetti-bolonez.webp",
+    "archive": 2,
+    "sha256": "4902072aa81a79fcc4840f722881c5421a878e05e86ebbebf3a30bd05c380414",
+    "selected": true
+  },
+  {
+    "id": "tr-14-03",
+    "source": "menu-images/12-tatlilar/kunefe.webp",
+    "archive": 2,
+    "sha256": "9a39fbdc5d6641b8a9d35005f6cdbaf17f2e7c2e7b54519385874d6341b69b9d",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-duble-turk-kahvesi",
+    "source": "menu-images/19-turk-kahvesi/duble-turk-kahvesi.webp",
+    "archive": 2,
+    "sha256": "4ed77eb8f8567c4e8cd3ceb7e2a8d3a00932625d924e64d91b266f14acd4d77b",
+    "selected": true
+  },
+  {
+    "id": "tr-01-02",
+    "source": "menu-images/01-kebaplar/urfa-kebabi.webp",
+    "archive": 2,
+    "sha256": "a6280d3afe916dd234643d5bc899cecea1f29949feef17b1d313bc2c404f2297",
+    "selected": false
+  },
+  {
+    "id": "tr-06-02",
+    "source": "menu-images/06-turk-yemekleri/karniyarik.webp",
+    "archive": 2,
+    "sha256": "cecd5af0c133d30649a24e6e30f2089e9baa8399be4c9418ebcc417acde7fe3b",
+    "selected": false
+  },
+  {
+    "id": "outlet-07-01",
+    "source": "menu-images/22-milkshake/cilekli-milkshake.webp",
+    "archive": 2,
+    "sha256": "2d940e49795dfefae8602c7d0ffa6f918413fbe4abae0d154407900cd364bcd9",
+    "selected": false
+  },
+  {
+    "id": "tr-07-01",
+    "source": "menu-images/10-deniz-urunleri/levrek-izgara.webp",
+    "archive": 2,
+    "sha256": "d9ce8d3b52f84dad52d76e3add71f82ad87c9ac2d940144a457fab63a19d959a",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-citir-kanat",
+    "source": "menu-images/16-tavuk/citir-kanat.webp",
+    "archive": 2,
+    "sha256": "9e05f457b1d7eb0c200369e5e86bebe4918212f79ef6f26bedfd7f2b04d2dc49",
+    "selected": true
+  },
+  {
+    "id": "food-15-16",
+    "source": "menu-images/27-lounge-tabak/meyve-tabagi.webp",
+    "archive": 2,
+    "sha256": "20a049897e99171f67b950b3e76549a62ec62d196b94a41735e1f48882340455",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-01",
+    "source": "menu-images/21-soguk-kahve/iced-americano.webp",
+    "archive": 2,
+    "sha256": "e37e05ca3bddd65addaaa875233593c95456e777998046d4c816765106882b6b",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-01",
+    "source": "menu-images/20-espresso/americano.webp",
+    "archive": 2,
+    "sha256": "baf734f3a1f835c31636a2fe161c162a0dc3636edd851a427cd677006f0ce691",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-elma-dilim-patates",
+    "source": "menu-images/17-atistirmalik/elma-dilim-patates.webp",
+    "archive": 2,
+    "sha256": "e509bd5c5f382220c5e17f11032ef744bee95866b72d6994ea6bee84d3788a12",
+    "selected": true
+  },
+  {
+    "id": "tr-08-02",
+    "source": "menu-images/07-corbalar/ezogelin-corbasi.webp",
+    "archive": 2,
+    "sha256": "63bf4817ee84a3112a74f57c8e07e9f255d23ae814c555642a6410f08f25c39b",
+    "selected": false
+  },
+  {
+    "id": "tr-09-01",
+    "source": "menu-images/08-mezeler/haydari.webp",
+    "archive": 2,
+    "sha256": "54ce2e94c34440e6fc61dd5ba9a3f050e73a96eb332ea6646a9c992f49cc39cd",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-karisik-tost",
+    "source": "menu-images/15-sandvicler/karisik-tost.webp",
+    "archive": 2,
+    "sha256": "091f42fbbf65ac76910af89b823194e5b2996233e9548cf26ae2373418f19998",
+    "selected": true
+  },
+  {
+    "id": "tr-03-02",
+    "source": "menu-images/03-kofteler/akcaabat-kofte.webp",
+    "archive": 2,
+    "sha256": "adab7ca65af5b281da3efb6743739137f7c37d11b4392465995ee5e993802391",
+    "selected": false
+  },
+  {
+    "id": "us-01-02",
+    "source": "menu-images/13-burgerler/cheeseburger.webp",
+    "archive": 2,
+    "sha256": "072e27ebdab9e6f5c8a04cb2caeebd31825a96b843fcae8d7da437223b7c88cb",
+    "selected": false
+  },
+  {
+    "id": "tr-04-02",
+    "source": "menu-images/04-pide-lahmacun/kusbasili-pide.webp",
+    "archive": 2,
+    "sha256": "9a8b1a93203bbcadc471e1f7622b1158a4ab34a1249eeb277d11c271098340fa",
+    "selected": false
+  },
+  {
+    "id": "tr-05-02",
+    "source": "menu-images/05-borek-gozleme/sigara-boregi.webp",
+    "archive": 2,
+    "sha256": "9c7fbe82994f724ccc5bbe9ac3ada500f80346296d010cf2e040af94d1198440",
+    "selected": false
+  },
+  {
+    "id": "outlet-05-02",
+    "source": "menu-images/25-bitki-cayi/papatya-cayi.webp",
+    "archive": 2,
+    "sha256": "fd84693ded838994a8e6fc209b814b9afbb9039773c09316df6578b8ac133220",
+    "selected": false
+  },
+  {
+    "id": "outlet-08-01",
+    "source": "menu-images/23-soguk-icecek/virgin-mojito.webp",
+    "archive": 2,
+    "sha256": "82ac340b8edfbe514a3efbeb8e25274ebe2b70cd72751b0ec03f60687d0db735",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-naneli-nargile",
+    "source": "menu-images/26-nargile/naneli-nargile.webp",
+    "archive": 2,
+    "sha256": "91b932bd86be5588313d6a501f0798a3de518321a512d3f2dec25aa1a60dca21",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-brownie",
+    "source": "menu-images/24-kekler/brownie.webp",
+    "archive": 2,
+    "sha256": "cf71d8912c43ceb4d1def98528fa053fd5dcce6217e3383e628f4b722f392a28",
+    "selected": true
+  },
+  {
+    "id": "tr-02-02",
+    "source": "menu-images/02-doner-durum/tavuk-doner-porsiyon.webp",
+    "archive": 2,
+    "sha256": "e277016c3d5ddbf57be1c23be7bf5aef161327415bc59f252fb118de507b174e",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-passion-fruit-mocktail",
+    "source": "menu-images/28-kokteyl/passion-fruit-mocktail.webp",
+    "archive": 2,
+    "sha256": "e52f12b3feff85d5b9485fd8d9628015811101f5e2927b7eba81c1ffe20ec73d",
+    "selected": true
+  },
+  {
+    "id": "tr-13-01",
+    "source": "menu-images/11-kahvalti/menemen.webp",
+    "archive": 2,
+    "sha256": "9e1202203c3ef72bdc6176091140dcef730c412c49d6ecb962c53c9e9a7ceb7c",
+    "selected": false
+  },
+  {
+    "id": "tr-10-02",
+    "source": "menu-images/09-salatalar/gavurdagi-salatasi.webp",
+    "archive": 2,
+    "sha256": "1e5a27d2d4985cb5f32a0d91b7750a4d54abbd25abdfe51d05b67a28da43f05e",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-sucuklu-pizza",
+    "source": "menu-images/14-pizzalar/sucuklu-pizza.webp",
+    "archive": 2,
+    "sha256": "32e3ff37a59b59d0a535f5f96152c590b694ef1d0fa60bd0ba1850b99b498481",
+    "selected": true
+  },
+  {
+    "id": "it-03-06",
+    "source": "menu-images/18-makarnalar/penne-arrabiata.webp",
+    "archive": 2,
+    "sha256": "69ec7a20d755929f310b5893e7b92fbacdaeae5ec288268585b84668b1e10461",
+    "selected": true
+  },
+  {
+    "id": "tr-15-05",
+    "source": "menu-images/19-turk-kahvesi/menengic-kahvesi.webp",
+    "archive": 2,
+    "sha256": "5c2efec02b4a1b7a4be30b985541cab0e116bc5aa2499f660c78427a13cefb74",
+    "selected": false
+  },
+  {
+    "id": "tr-14-04",
+    "source": "menu-images/12-tatlilar/firin-sutlac.webp",
+    "archive": 2,
+    "sha256": "1946b61a72631859e30281cff880d5580f3e539c2eab971b6c1606d526d84108",
+    "selected": false
+  },
+  {
+    "id": "tr-06-03",
+    "source": "menu-images/06-turk-yemekleri/tas-kebabi.webp",
+    "archive": 2,
+    "sha256": "7862976a1ca66d7ac19767f4c44f7d92f583de370ee286a455e143db6694d83d",
+    "selected": false
+  },
+  {
+    "id": "tr-01-03",
+    "source": "menu-images/01-kebaplar/kuzu-sis-kebab.webp",
+    "archive": 2,
+    "sha256": "b200a1e08a5b2b608db9a0e3d21be233c07999b3dcd5b22451f71c408d6cf308",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-tavuk-nugget",
+    "source": "menu-images/16-tavuk/tavuk-nugget.webp",
+    "archive": 2,
+    "sha256": "b31d57e3a5f418347f431c7c0681fd18980fa96eb649cf2d05968c868970ab38",
+    "selected": true
+  },
+  {
+    "id": "us-14-01",
+    "source": "menu-images/22-milkshake/vanilyali-milkshake.webp",
+    "archive": 2,
+    "sha256": "c993535df65a363f914a7c1122b9216bc7aa27528828802675f550733467aa49",
+    "selected": false
+  },
+  {
+    "id": "tr-07-02",
+    "source": "menu-images/10-deniz-urunleri/cupra-izgara.webp",
+    "archive": 2,
+    "sha256": "1752261312237b9887e9f44509d60ca85e571ec83381e295374327288b7ea6e8",
+    "selected": false
+  },
+  {
+    "id": "us-13-02",
+    "source": "menu-images/21-soguk-kahve/cold-brew.webp",
+    "archive": 2,
+    "sha256": "bb902f9fe3f9ad31a57f4bf5c8835f1ada2e7c4bed9a79362e23865c90d67423",
+    "selected": false
+  },
+  {
+    "id": "it-12-02",
+    "source": "menu-images/20-espresso/cappuccino.webp",
+    "archive": 2,
+    "sha256": "d381af4323386e4dc3baf52483148eda97da70f5da0ffb18e1b859bf59ddf1af",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-kuruyemis-tabagi",
+    "source": "menu-images/27-lounge-tabak/kuruyemis-tabagi.webp",
+    "archive": 2,
+    "sha256": "61ec27c25fdafbf2571df1db55771d7ec1a283ab7084aaa3daf0593830b62688",
+    "selected": true
+  },
+  {
+    "id": "food-11-11",
+    "source": "menu-images/17-atistirmalik/sogan-halkasi.webp",
+    "archive": 2,
+    "sha256": "69a50ad0687cad10fbb1aebe961b8a34638ac4c7b019480c65b90c0909e7d36a",
+    "selected": false
+  },
+  {
+    "id": "tr-09-08",
+    "source": "menu-images/08-mezeler/atom.webp",
+    "archive": 2,
+    "sha256": "ac1a131d3b35265f11b14c6b6090e714f6a8adac69283969dfd6839432a778f5",
+    "selected": false
+  },
+  {
+    "id": "tr-08-04",
+    "source": "menu-images/07-corbalar/yayla-corbasi.webp",
+    "archive": 2,
+    "sha256": "17fda7fb8cca42235461452860ff4dbec3eb005c0901d68143e75bdb56072dd3",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-sosisli-sandvic",
+    "source": "menu-images/15-sandvicler/sosisli-sandvic.webp",
+    "archive": 2,
+    "sha256": "c8750bf2fc2e77337e26dea8a9b02a215d3d0afffc2b3d2d3eafdbaccf98201b",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-double-burger",
+    "source": "menu-images/13-burgerler/double-burger.webp",
+    "archive": 2,
+    "sha256": "9a0f0ebad976ca05bc577e24b9b901402ccb1b5003c0acdd1a68a67901601279",
+    "selected": true
+  },
+  {
+    "id": "tr-03-03",
+    "source": "menu-images/03-kofteler/izmir-kofte.webp",
+    "archive": 2,
+    "sha256": "7bcc2ed45f5a9fff3e2f5d2b328698fb1ac5d4f66a8271be40622b302df29abf",
+    "selected": false
+  },
+  {
+    "id": "tr-04-03",
+    "source": "menu-images/04-pide-lahmacun/kasarli-pide.webp",
+    "archive": 2,
+    "sha256": "1e308a6d6e3944c3b2c32e296a2cbc7479b5736d50416accdb6cc8aa09f00744",
+    "selected": false
+  },
+  {
+    "id": "tr-15-07",
+    "source": "menu-images/25-bitki-cayi/ihlamur.webp",
+    "archive": 2,
+    "sha256": "c45b903b0a93d07a37112514a21f5a66046bae76a96475f4fcdd5bfbf8b1c3ec",
+    "selected": false
+  },
+  {
+    "id": "tr-05-03",
+    "source": "menu-images/05-borek-gozleme/kiymali-kol-boregi.webp",
+    "archive": 2,
+    "sha256": "98394749a61fca19a301a8ac5757f572a91b4b576d8406659c31a60b3fd6c54c",
+    "selected": false
+  },
+  {
+    "id": "food-16-06",
+    "source": "menu-images/24-kekler/tiramisu.webp",
+    "archive": 2,
+    "sha256": "a5680030f7a1e71a3cf22f0362eae6583f5237481d78a0083a48ccc5c74149cc",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-limon-nane-nargile",
+    "source": "menu-images/26-nargile/limon-nane-nargile.webp",
+    "archive": 2,
+    "sha256": "d4449ab868aa51547bbff6da84f11446faee05e6fa09481c4bd046e8144b592c",
+    "selected": true
+  },
+  {
+    "id": "tr-16-01",
+    "source": "menu-images/23-soguk-icecek/ayran.webp",
+    "archive": 2,
+    "sha256": "5ed8833b61d9f422e95abea692bc8618013304cae997f9e2501352c94daaeccb",
+    "selected": false
+  },
+  {
+    "id": "tr-02-03",
+    "source": "menu-images/02-doner-durum/et-durum.webp",
+    "archive": 2,
+    "sha256": "9ec5d9463fee09cfde7a58bed4b79b045fd2b3f93a4e9ce18660fc772e37bb25",
+    "selected": false
+  },
+  {
+    "id": "outlet-08-03",
+    "source": "menu-images/28-kokteyl/virgin-pina-colada.webp",
+    "archive": 2,
+    "sha256": "5654a47088e2e40c77e93d8f4faa8dbd3c42ef43265c7b6b643bcfa0fbd2b14e",
+    "selected": false
+  },
+  {
+    "id": "tr-13-02",
+    "source": "menu-images/11-kahvalti/sucuklu-yumurta.webp",
+    "archive": 2,
+    "sha256": "07cf047f9ef3674a0e145147c29de2c9fe5645dfc106cc3d1c8ed30b6146a401",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-dibek-kahvesi",
+    "source": "menu-images/19-turk-kahvesi/dibek-kahvesi.webp",
+    "archive": 2,
+    "sha256": "27afacf02b6eb8c4a6b5105ba970beb395ac960341833f7e65151cd373819eae",
+    "selected": true
+  },
+  {
+    "id": "food-18-03",
+    "source": "menu-images/14-pizzalar/karisik-pizza.webp",
+    "archive": 2,
+    "sha256": "16fbc9f9e139000a8afd64d90a734c7bf300f7d11b3b6e16755107582c3aa772",
+    "selected": false
+  },
+  {
+    "id": "tr-10-04",
+    "source": "menu-images/09-salatalar/kisir.webp",
+    "archive": 2,
+    "sha256": "04691a13f6fd16f80120206621e7211f6a12e3925fbd28a97c0eb425dd71456f",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-tavuklu-fettuccine",
+    "source": "menu-images/18-makarnalar/tavuklu-fettuccine.webp",
+    "archive": 2,
+    "sha256": "ac563c6b84c12484e02024cd19d336c4bd575ad3a0b8bdb89fc4660fbbf9c880",
+    "selected": true
+  },
+  {
+    "id": "tr-14-05",
+    "source": "menu-images/12-tatlilar/kazandibi.webp",
+    "archive": 2,
+    "sha256": "b560c5d78ad21c2baf2c1d136c0ca93452909ad3e93d3b12e51f7e8de446d8a3",
+    "selected": false
+  },
+  {
+    "id": "us-04-03",
+    "source": "menu-images/16-tavuk/buffalo-kanat.webp",
+    "archive": 2,
+    "sha256": "e78427f0c0ed87706cef6fb2fa9a69d121d4376c6f5cae870a224bfa41dee4cd",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-oreo-milkshake",
+    "source": "menu-images/22-milkshake/oreo-milkshake.webp",
+    "archive": 2,
+    "sha256": "90f4bea44148514dd95f82ea752d36cbfa4d7e42a01abe20da12e8bea8ad3987",
+    "selected": true
+  },
+  {
+    "id": "tr-07-04",
+    "source": "menu-images/10-deniz-urunleri/balik-ekmek.webp",
+    "archive": 2,
+    "sha256": "2658c7083e8cdceba995e93ee04a31008f55c14794743bebbf772745b905e9a5",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-04",
+    "source": "menu-images/21-soguk-kahve/frappe.webp",
+    "archive": 2,
+    "sha256": "7a83325ff752e147527821a2aa93d52dd16759f7d27bc3779cd11b2d79225073",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-02",
+    "source": "menu-images/20-espresso/caffe-latte.webp",
+    "archive": 2,
+    "sha256": "5098401624247735dbaa548610cc9944c81ade16822f3e9e8545e31b7d59ba2e",
+    "selected": false
+  },
+  {
+    "id": "tr-01-04",
+    "source": "menu-images/01-kebaplar/tavuk-sis-kebab.webp",
+    "archive": 2,
+    "sha256": "ec4ed125533f4e5b347825f532778f8361d91c1a172f97c970a2c553c6661100",
+    "selected": false
+  },
+  {
+    "id": "tr-06-04",
+    "source": "menu-images/06-turk-yemekleri/etli-guvec.webp",
+    "archive": 2,
+    "sha256": "c431ede46109e918938807d7187f8b55d792f07c1f7b61a556779dd901b540d9",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-karpuz-nargile",
+    "source": "menu-images/26-nargile/karpuz-nargile.webp",
+    "archive": 2,
+    "sha256": "f13188ced00e483b04cf1a94edf81daa5112004bf2f0e4c9b30796db01633965",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-karisik-atistirmalik",
+    "source": "menu-images/27-lounge-tabak/karisik-atistirmalik.webp",
+    "archive": 2,
+    "sha256": "5528c1aaf935e9655715f9883b0c7cf4f410d5c9e9a44e9155822a0724762f34",
+    "selected": true
+  },
+  {
+    "id": "food-11-10",
+    "source": "menu-images/17-atistirmalik/sarimsakli-ekmek.webp",
+    "archive": 2,
+    "sha256": "7c1514eca4d1987d54fdf9c4dd8b41cb7317ad02368f3a3a7dbf09cbd0759d69",
+    "selected": false
+  },
+  {
+    "id": "us-01-05",
+    "source": "menu-images/13-burgerler/mantarli-burger.webp",
+    "archive": 2,
+    "sha256": "113df0490051e3cab790a712b985ece72ac6859215e27956d6e77416b708a957",
+    "selected": false
+  },
+  {
+    "id": "tr-09-02",
+    "source": "menu-images/08-mezeler/acili-ezme.webp",
+    "archive": 2,
+    "sha256": "09a28f9c4d5b2410006035ff97868563806861ab9f2fa68f7864e534b4a12511",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-kumpir",
+    "source": "menu-images/15-sandvicler/kumpir.webp",
+    "archive": 2,
+    "sha256": "aebf632cbc41e0880319a6a7b920035843f7fc7b81952829fa43c0244211e043",
+    "selected": true
+  },
+  {
+    "id": "tr-08-06",
+    "source": "menu-images/07-corbalar/kelle-paca-corbasi.webp",
+    "archive": 2,
+    "sha256": "3289d84381423e583441548430dd4d9cfdccd42b2fae305197c51e221a70eed8",
+    "selected": false
+  },
+  {
+    "id": "tr-03-04",
+    "source": "menu-images/03-kofteler/kasarli-kofte.webp",
+    "archive": 2,
+    "sha256": "4c83b0256aeb4064c921dbcc2c45c198b21fe31ebb2ec9e276103ca575ab12cb",
+    "selected": false
+  },
+  {
+    "id": "tr-04-04",
+    "source": "menu-images/04-pide-lahmacun/sucuklu-pide.webp",
+    "archive": 2,
+    "sha256": "cf2891ce0e97f55aeb424b25aa228c126b2267d1d018f9e3d64be49584183dc8",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-nane-limon",
+    "source": "menu-images/25-bitki-cayi/nane-limon.webp",
+    "archive": 2,
+    "sha256": "21c86070d9a8e8a053f1301a60349f77161af88e648c25a21bed0d1f710af198",
+    "selected": true
+  },
+  {
+    "id": "tr-05-04",
+    "source": "menu-images/05-borek-gozleme/peynirli-borek.webp",
+    "archive": 2,
+    "sha256": "2f4d34fb6673d870c2f0d04762734f69ae62bcf05dd7bcce942e4c409ed25237",
+    "selected": false
+  },
+  {
+    "id": "food-16-08",
+    "source": "menu-images/24-kekler/cikolatali-pasta.webp",
+    "archive": 2,
+    "sha256": "944de96c9284f05bec087a3662b8af1f0d2585728e45d4f84b91b2df32cc16d1",
+    "selected": false
+  },
+  {
+    "id": "tr-16-03",
+    "source": "menu-images/23-soguk-icecek/salgam.webp",
+    "archive": 2,
+    "sha256": "5a8b4a8616a3fe6c4759d2904e5df0f75057856186eed8580e64f5a33c57151b",
+    "selected": false
+  },
+  {
+    "id": "tr-02-04",
+    "source": "menu-images/02-doner-durum/tavuk-durum.webp",
+    "archive": 2,
+    "sha256": "444aa83d6ddedce77484154a4a1f046ca9d826397762678deee0580dca4996c1",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-strawberry-mocktail",
+    "source": "menu-images/28-kokteyl/strawberry-mocktail.webp",
+    "archive": 2,
+    "sha256": "dd3fdb35f36c82635de606aefecfb1fbd9f392e7d60dca319890075c3494d309",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-tavuklu-pizza",
+    "source": "menu-images/14-pizzalar/tavuklu-pizza.webp",
+    "archive": 2,
+    "sha256": "a70c8fa80d136579c742f2a6c15ddbdd7c2ce818eda9d12934a3763390324609",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-sogan-salatasi",
+    "source": "menu-images/09-salatalar/sogan-salatasi.webp",
+    "archive": 2,
+    "sha256": "41775978b083909af4ab3332cfb329e3bc284397ea0562a1e360770926fa47dd",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-muzlu-smoothie",
+    "source": "menu-images/22-milkshake/muzlu-smoothie.webp",
+    "archive": 2,
+    "sha256": "7ed70b52d177f76b9d98a0f7834e08b1478c28fe067bb4c64a327cabb21f0af1",
+    "selected": true
+  },
+  {
+    "id": "tr-15-01",
+    "source": "menu-images/19-turk-kahvesi/turk-cayi.webp",
+    "archive": 2,
+    "sha256": "186ff9f7e841e46910d600171c6c8a227fe4ed7646395b52e02e1838be739b71",
+    "selected": false
+  },
+  {
+    "id": "tr-13-03",
+    "source": "menu-images/11-kahvalti/cilbir.webp",
+    "archive": 2,
+    "sha256": "469f29af9bf3e6aa2ebcca9a54050d5de81016382a44b2cf8ac6823a1d324ed9",
+    "selected": false
+  },
+  {
+    "id": "outlet-10-02",
+    "source": "menu-images/12-tatlilar/trilece.webp",
+    "archive": 2,
+    "sha256": "3a7f26130554233c60868387e31b0707605d81d0e9dae7ad4ccdda09b5b10236",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-lazanya",
+    "source": "menu-images/18-makarnalar/lazanya.webp",
+    "archive": 2,
+    "sha256": "e4345b5cf48a65423ee9683d421416266e66e501e290422b5bf3012b9602ddcf",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-uzum-nargile",
+    "source": "menu-images/26-nargile/uzum-nargile.webp",
+    "archive": 2,
+    "sha256": "a9d3bdec08573515736f162638507c58efbf65ede071a2bd96a3d86b78f975b7",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-kova-tavuk",
+    "source": "menu-images/16-tavuk/kova-tavuk.webp",
+    "archive": 2,
+    "sha256": "e9f9e9fe45c1ee1463569c2d82d8f1b6cc7ba084f7ac67946bdff8cc7bbeec45",
+    "selected": true
+  },
+  {
+    "id": "tr-01-05",
+    "source": "menu-images/01-kebaplar/beyti-kebab.webp",
+    "archive": 2,
+    "sha256": "b8b8d9122c41b9c1886d461255789d297b6498c1839d0b7d80698eb75dcd4307",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-03",
+    "source": "menu-images/21-soguk-kahve/iced-mocha.webp",
+    "archive": 2,
+    "sha256": "aae08068ed4a52c56b2e7a402b06bdf4a6de2b56b5932b409180743bec140562",
+    "selected": false
+  },
+  {
+    "id": "tr-07-05",
+    "source": "menu-images/10-deniz-urunleri/kalamar-tava.webp",
+    "archive": 2,
+    "sha256": "7a25043b3d99be85edba881734da279f6d842b459f30fb1f66de7fe629684c63",
+    "selected": false
+  },
+  {
+    "id": "tr-03-05",
+    "source": "menu-images/03-kofteler/sulu-kofte.webp",
+    "archive": 2,
+    "sha256": "8e277a2fc0f21fe3afdd90ad149573d33aa7f0c2ece22ad846e998b0077e9c49",
+    "selected": false
+  },
+  {
+    "id": "tr-06-05",
+    "source": "menu-images/06-turk-yemekleri/sac-kavurma.webp",
+    "archive": 2,
+    "sha256": "4b6a4872bbe24a8a09b2db21c5c0e4c8ee7b6de92d87cc575e8e930bd805f8a5",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-babagannus",
+    "source": "menu-images/08-mezeler/babagannus.webp",
+    "archive": 2,
+    "sha256": "b300d53d0260a29943b7968f588c10b037586d7c03e2d1eccdb539104cb37d53",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-meze-tabagi",
+    "source": "menu-images/27-lounge-tabak/meze-tabagi.webp",
+    "archive": 2,
+    "sha256": "f69a77ca38d307af3c75a2fea169bce974950660ed137cd01113523115dfd0d8",
+    "selected": true
+  },
+  {
+    "id": "outlet-09-04",
+    "source": "menu-images/24-kekler/kruvasan.webp",
+    "archive": 2,
+    "sha256": "fb812b15fc8eea94add57bd3a862319b97467dd7b80158f87f9f67af8c1af8bb",
+    "selected": false
+  },
+  {
+    "id": "food-17-17",
+    "source": "menu-images/23-soguk-icecek/taze-portakal-suyu.webp",
+    "archive": 2,
+    "sha256": "80bf8a61375c5255c649b4909f829900578d498550751e43f5660bb893e2f621",
+    "selected": false
+  },
+  {
+    "id": "us-10-03",
+    "source": "menu-images/17-atistirmalik/mozzarella-stick.webp",
+    "archive": 2,
+    "sha256": "ecc12c9d173ef1b2710573a3fb56392a98a4008811a073db8578a3d7b597d049",
+    "selected": false
+  },
+  {
+    "id": "tr-04-05",
+    "source": "menu-images/04-pide-lahmacun/karisik-pide.webp",
+    "archive": 2,
+    "sha256": "31fcdde31513f9bafec2b1ecfccebd70a98bde6768d9f277e08fe034b4bd81f3",
+    "selected": false
+  },
+  {
+    "id": "tr-05-05",
+    "source": "menu-images/05-borek-gozleme/ispanakli-borek.webp",
+    "archive": 2,
+    "sha256": "aaac493da996b05a2ee0384d1070d75fbfa1213f5dc307a4de008416c14564e7",
+    "selected": false
+  },
+  {
+    "id": "us-04-06",
+    "source": "menu-images/13-burgerler/citir-tavuk-burger.webp",
+    "archive": 2,
+    "sha256": "fd0ad5a32ff3e81e52d56bc98627d19313d6dafbf3bdfee1679152ef86bbcb1b",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-steak-sandvic",
+    "source": "menu-images/15-sandvicler/steak-sandvic.webp",
+    "archive": 2,
+    "sha256": "5758b9994bbde926a4b7f6f14f35a4918ffa591a278403c271b341513b987aa4",
+    "selected": true
+  },
+  {
+    "id": "tr-02-05",
+    "source": "menu-images/02-doner-durum/iskender-kebap.webp",
+    "archive": 2,
+    "sha256": "f1005e82bff77f283ed4708174fbd10920b885c23da7c479a75127a363bce539",
+    "selected": false
+  },
+  {
+    "id": "us-13-04",
+    "source": "menu-images/20-espresso/caffe-mocha.webp",
+    "archive": 2,
+    "sha256": "0eb70c1fddc93ef534135a66cd54e516f4c579c879f75195f9164a96c1a04ac2",
+    "selected": false
+  },
+  {
+    "id": "tr-08-07",
+    "source": "menu-images/07-corbalar/tavuk-suyu-corbasi.webp",
+    "archive": 2,
+    "sha256": "00a3e801a84a46729b502a6a4e7a0f80b0fff88987b2c1f63dfa7a692f9ce766",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-biberiye-cayi",
+    "source": "menu-images/25-bitki-cayi/biberiye-cayi.webp",
+    "archive": 2,
+    "sha256": "15b12d6f660ca6adc0803ac21ed135c6e5842dfa14890341ecb5670a5b99774f",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-sunrise-mocktail",
+    "source": "menu-images/28-kokteyl/sunrise-mocktail.webp",
+    "archive": 2,
+    "sha256": "6e71d6ff3d197f594c1ef2ba012efc941f9b66dff0911bec37774a914418a391",
+    "selected": true
+  },
+  {
+    "id": "food-18-09",
+    "source": "menu-images/14-pizzalar/vejetaryen-pizza.webp",
+    "archive": 2,
+    "sha256": "f3e2d4f7a1c0b7587d4b592c8f5b72e2d89b2b80c458d98af7e70634ae70486c",
+    "selected": false
+  },
+  {
+    "id": "outlet-07-06",
+    "source": "menu-images/22-milkshake/orman-meyveli-smoothie.webp",
+    "archive": 2,
+    "sha256": "af46f2718d3548226fd440f1be4e71ec561d904d7d2448810676e8babfc53d74",
+    "selected": false
+  },
+  {
+    "id": "outlet-05-01",
+    "source": "menu-images/19-turk-kahvesi/elma-cayi.webp",
+    "archive": 2,
+    "sha256": "670b4eaf73d89bbb1defcc3e14f89392a8db601212af1aa7c42b5edb00972f1a",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-sezar-salata",
+    "source": "menu-images/09-salatalar/sezar-salata.webp",
+    "archive": 2,
+    "sha256": "15229b787a1245636df5b83d0559b158da28643bdfb07059a92774cb009f0c05",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-simit",
+    "source": "menu-images/11-kahvalti/simit.webp",
+    "archive": 2,
+    "sha256": "fa7fd2eeae2b211ee903cfd497c6a26c4ba937b42cf60f29b30ec14201020bab",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-pesto-makarna",
+    "source": "menu-images/18-makarnalar/pesto-makarna.webp",
+    "archive": 2,
+    "sha256": "fd6bba2e0a83e8184f738f51023edfa223a017cad10dd240e1ebc26e7e1c2a37",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-kadayif",
+    "source": "menu-images/12-tatlilar/kadayif.webp",
+    "archive": 2,
+    "sha256": "5544198f0f3c1f65a450f502a92f66679c25b04a471ccababc6422cfa1c5aa06",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-yaban-mersini-nargile",
+    "source": "menu-images/26-nargile/yaban-mersini-nargile.webp",
+    "archive": 2,
+    "sha256": "041d451b4931029131ca1d1a7d3343e5418c7cb045e983e22670a03cdd571c20",
+    "selected": true
+  },
+  {
+    "id": "it-11-09",
+    "source": "menu-images/21-soguk-kahve/affogato.webp",
+    "archive": 2,
+    "sha256": "e3ceba85381e7dc5f637e82be199f96031e81373e1f4a0f192bcb41e08270337",
+    "selected": false
+  },
+  {
+    "id": "tr-01-06",
+    "source": "menu-images/01-kebaplar/ali-nazik-kebab.webp",
+    "archive": 2,
+    "sha256": "664fc6d70f52df6cb36cbae3f3f8a8802f79798e2c516bd471ccd1921b105567",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-citir-baget",
+    "source": "menu-images/16-tavuk/citir-baget.webp",
+    "archive": 2,
+    "sha256": "27ffd625feb7e1275632165883ce6abcbbd7ac45de5a08395a4fea678440138a",
+    "selected": true
+  },
+  {
+    "id": "tr-07-06",
+    "source": "menu-images/10-deniz-urunleri/karides-guvec.webp",
+    "archive": 2,
+    "sha256": "95d72d8be167a22d82de48ed88dc967907374c5d1b419b462ac11544a0147788",
+    "selected": false
+  },
+  {
+    "id": "tr-03-06",
+    "source": "menu-images/03-kofteler/tekirdag-kofte.webp",
+    "archive": 2,
+    "sha256": "fe706255ba2dc70bdbdd2c1ec3cd85e3190b4adc7ba103d7bbbb051adb5f99a4",
+    "selected": false
+  },
+  {
+    "id": "tr-06-06",
+    "source": "menu-images/06-turk-yemekleri/tavuk-sote.webp",
+    "archive": 2,
+    "sha256": "16f31932a2ce0c39e96c9d8fade5c03612e24533c36674cdc30d8c3e2a68fa45",
+    "selected": false
+  },
+  {
+    "id": "tr-09-05",
+    "source": "menu-images/08-mezeler/cacik.webp",
+    "archive": 2,
+    "sha256": "b4205994059dbe541df85d642c18361a425b670cddb0d49b30120a511587805c",
+    "selected": false
+  },
+  {
+    "id": "outlet-09-05",
+    "source": "menu-images/24-kekler/waffle.webp",
+    "archive": 2,
+    "sha256": "8bb517ae86da697127b3dd53d44fae9e210c98c1c2749252619e19226b5d7d9b",
+    "selected": false
+  },
+  {
+    "id": "outlet-06-05",
+    "source": "menu-images/23-soguk-icecek/seftalili-ice-tea.webp",
+    "archive": 2,
+    "sha256": "64471e0ba4f04ae3f19bb12b04c3057f50dae5ef9548f7086501fc7f38402787",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-nachos",
+    "source": "menu-images/17-atistirmalik/nachos.webp",
+    "archive": 2,
+    "sha256": "32819bed68dbb4939e1935879aa3109426c476336cbe78a3d36af6e540f1806c",
+    "selected": true
+  },
+  {
+    "id": "tr-04-06",
+    "source": "menu-images/04-pide-lahmacun/ispanakli-pide.webp",
+    "archive": 2,
+    "sha256": "f9825cdfbefc19f3bc6bfe7163ce276a20e440dfd781b53dff0eb6c890df48cb",
+    "selected": false
+  },
+  {
+    "id": "tr-05-06",
+    "source": "menu-images/05-borek-gozleme/peynirli-gozleme.webp",
+    "archive": 2,
+    "sha256": "8a1f2d089d39106b1534e432055e2de8115784ba07c1cb2a770d9d24de6d617a",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-barbeku-burger",
+    "source": "menu-images/13-burgerler/barbeku-burger.webp",
+    "archive": 2,
+    "sha256": "a8462884764e84693108b1d320cb4dda15ef5f01ab4a3984a8515ca0f4944899",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-waffle-sandvic",
+    "source": "menu-images/15-sandvicler/waffle-sandvic.webp",
+    "archive": 2,
+    "sha256": "9238a12dbfaabde15d260589250d00b3c2d85f9d28afd86b68f30533849d9029",
+    "selected": true
+  },
+  {
+    "id": "tr-02-06",
+    "source": "menu-images/02-doner-durum/pilav-ustu-doner.webp",
+    "archive": 2,
+    "sha256": "3854383bb56cfba17d3f12fa809fcd85a45c69e833c229fcc331f97e537f9e7c",
+    "selected": false
+  },
+  {
+    "id": "it-12-03",
+    "source": "menu-images/20-espresso/macchiato.webp",
+    "archive": 2,
+    "sha256": "ead23a5d2abbf8430771cc6e412fd48ff9fd0bdaba0c605cf4abe52c1e048793",
+    "selected": false
+  },
+  {
+    "id": "tr-08-08",
+    "source": "menu-images/07-corbalar/domates-corbasi.webp",
+    "archive": 2,
+    "sha256": "ccadb5d6e405a2fd681cfa209d90285fc06cddd8117643378011c4c8c1a20b83",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-zencefil-cayi",
+    "source": "menu-images/25-bitki-cayi/zencefil-cayi.webp",
+    "archive": 2,
+    "sha256": "e54e02a6f91f6b7479b0da569d46b4061d06e4db00e2e2b3b49ed4da78f6b57f",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-lici-mocktail",
+    "source": "menu-images/28-kokteyl/lici-mocktail.webp",
+    "archive": 2,
+    "sha256": "f75afe98ffd7796f42a96fdfa4312c5c5219bc37c4c53097639d2df9fbe29379",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-mangolu-smoothie",
+    "source": "menu-images/22-milkshake/mangolu-smoothie.webp",
+    "archive": 2,
+    "sha256": "66bb4e2a23c3b3fa415aad30ba6c2a9c5a6005ddb7c16c9a681ebe1301622ac2",
+    "selected": true
+  },
+  {
+    "id": "tr-15-06",
+    "source": "menu-images/19-turk-kahvesi/sahlep.webp",
+    "archive": 2,
+    "sha256": "1c78244b07d7a464870f73e0b6db3bdeda31a823db02866330847acd772d96c4",
+    "selected": false
+  },
+  {
+    "id": "food-10-10",
+    "source": "menu-images/09-salatalar/yunan-salatasi.webp",
+    "archive": 2,
+    "sha256": "3a44619f1b81283d0d14c4cc586b08ebd5057701a027c49c427548354f4195ad",
+    "selected": false
+  },
+  {
+    "id": "food-18-10",
+    "source": "menu-images/14-pizzalar/dort-peynirli-pizza.webp",
+    "archive": 2,
+    "sha256": "d78355c3b64e9868271171af95cb6abd31164425e19da2f1173c20ac8fa18990",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-tatli-tabagi",
+    "source": "menu-images/27-lounge-tabak/tatli-tabagi.webp",
+    "archive": 2,
+    "sha256": "143cc972e4e7ca16fc33506283eb3a4ef7b1b02d21f119a1b1432cafab11ce32",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-citir-manti",
+    "source": "menu-images/18-makarnalar/citir-manti.webp",
+    "archive": 2,
+    "sha256": "2365dfaeb6157f835abc1c3a2f8f5a7949df03cdda57fe94e3f9fcc65bca8eac",
+    "selected": true
+  },
+  {
+    "id": "outlet-10-04",
+    "source": "menu-images/11-kahvalti/pogaca.webp",
+    "archive": 2,
+    "sha256": "522a868ecb59d048a79be5d08fa94c5fb8e9dd0be137a477a29a14341f28e5ea",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-ozel-karisim-nargile",
+    "source": "menu-images/26-nargile/ozel-karisim-nargile.webp",
+    "archive": 2,
+    "sha256": "113509b9042ce29de9d585f6dd2611b70e27542ea14a6e549760c86a04c6b30c",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-lokum",
+    "source": "menu-images/12-tatlilar/lokum.webp",
+    "archive": 2,
+    "sha256": "9f44645920a0415bcbe0973004f1f8b1389d5b3594cfcc534aa1f318b8e9b457",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-iced-caramel-latte",
+    "source": "menu-images/21-soguk-kahve/iced-caramel-latte.webp",
+    "archive": 2,
+    "sha256": "eb32ee2388024d57658216f90d5f59d787701a6b82ff5cdcee4162e7f4911edb",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-popcorn-tavuk",
+    "source": "menu-images/16-tavuk/popcorn-tavuk.webp",
+    "archive": 2,
+    "sha256": "1433bf2a13170bd2e17f5dd616dbc8362b59d814874dffd4c24382334bef00d5",
+    "selected": true
+  },
+  {
+    "id": "tr-01-07",
+    "source": "menu-images/01-kebaplar/patlican-kebabi.webp",
+    "archive": 2,
+    "sha256": "b53649dd1456d04eb8b8a93f72cd1b409e0e9c3c095157496d740c11d1c075ca",
+    "selected": false
+  },
+  {
+    "id": "tr-07-07",
+    "source": "menu-images/10-deniz-urunleri/midye-dolma.webp",
+    "archive": 2,
+    "sha256": "ca3bf51d598f8220b9d4cde3d3c0c8a03742c4be1c6593f6aea19b69c2e84aa5",
+    "selected": false
+  },
+  {
+    "id": "tr-03-07",
+    "source": "menu-images/03-kofteler/izgara-kofte.webp",
+    "archive": 2,
+    "sha256": "2309a6c7d6d629a01d2781475011dcd1bec3d2351f959173935624873d2f2997",
+    "selected": false
+  },
+  {
+    "id": "tr-06-07",
+    "source": "menu-images/06-turk-yemekleri/kuzu-tandir.webp",
+    "archive": 2,
+    "sha256": "47d9b46b7b64fa44ab8fdfbedde5dec7512b78d0301e4ed8133d0b1ecc5c8bd7",
+    "selected": false
+  },
+  {
+    "id": "tr-09-07",
+    "source": "menu-images/08-mezeler/saksuka.webp",
+    "archive": 2,
+    "sha256": "f7037c31b0b9731df93b67dbd8e83741fa9524297128150207909f9f75d69ff6",
+    "selected": false
+  },
+  {
+    "id": "outlet-09-01",
+    "source": "menu-images/24-kekler/havuclu-kek.webp",
+    "archive": 2,
+    "sha256": "5732fc43bd792dd465a7f0df03e88d7f859b03a697dd0ef10a3c3e68a10fd789",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-meyveli-soda",
+    "source": "menu-images/23-soguk-icecek/meyveli-soda.webp",
+    "archive": 2,
+    "sha256": "0fc20c0e698784da9d86db0669aab68a52d281dda60e8131d0e028b75e0df97e",
+    "selected": true
+  },
+  {
+    "id": "food-11-09",
+    "source": "menu-images/17-atistirmalik/peynirli-patates.webp",
+    "archive": 2,
+    "sha256": "952bb2832b72db978d5453119865fb68b4fe53026ef9f7a576bef542a84de1ca",
+    "selected": false
+  },
+  {
+    "id": "tr-04-07",
+    "source": "menu-images/04-pide-lahmacun/etli-ekmek-konya.webp",
+    "archive": 2,
+    "sha256": "6ca97f0bae20425ccf46241dabb1fbb1ece020607cafb61493a1718b03369c1b",
+    "selected": false
+  },
+  {
+    "id": "tr-05-07",
+    "source": "menu-images/05-borek-gozleme/patatesli-gozleme.webp",
+    "archive": 2,
+    "sha256": "065fb4b9fb90613173dfbadd90385dcdee23d67e5b9aaac8bb1d06012c0cd21c",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-smash-burger",
+    "source": "menu-images/13-burgerler/smash-burger.webp",
+    "archive": 2,
+    "sha256": "14f502fa86bf6ef22a137237ba6562a1222da0091e198c6b84a3f4a61122dcfb",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-kokorec",
+    "source": "menu-images/15-sandvicler/kokorec.webp",
+    "archive": 2,
+    "sha256": "fa378ba3028fefa593dcd166a1f60e856f9dde5eec5cedb322b85faf61e8122d",
+    "selected": true
+  },
+  {
+    "id": "tr-02-07",
+    "source": "menu-images/02-doner-durum/et-tantuni-durum.webp",
+    "archive": 2,
+    "sha256": "be63a9cb707e1c4ea8c28fbdb82fea186c7cb1b7d39bfd076519de975a25f326",
+    "selected": false
+  },
+  {
+    "id": "outlet-03-03",
+    "source": "menu-images/20-espresso/flat-white.webp",
+    "archive": 2,
+    "sha256": "ecd731089c00e2f2423163c702ae027f9fb7a60ff9ff609f39057cc99340c2fe",
+    "selected": false
+  },
+  {
+    "id": "tr-08-03",
+    "source": "menu-images/07-corbalar/tarhana-corbasi.webp",
+    "archive": 2,
+    "sha256": "2e5208fa191042988b831fd38d4f3bdb82fd3f72b6298cabd78a072f02244b2a",
+    "selected": false
+  },
+  {
+    "id": "outlet-08-05",
+    "source": "menu-images/28-kokteyl/salatalik-nane-mocktail.webp",
+    "archive": 2,
+    "sha256": "d3349e75ee5f66bc1af9ae19081fd13012cb0118e01443b7d429f47779f1d1f1",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-meyve-cayi",
+    "source": "menu-images/25-bitki-cayi/meyve-cayi.webp",
+    "archive": 2,
+    "sha256": "7857b8e6566685d8aa69e67a9979ad0e539c4282d3122b2fc80025ce55833dec",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-tavuklu-salata",
+    "source": "menu-images/09-salatalar/tavuklu-salata.webp",
+    "archive": 2,
+    "sha256": "30292cfde5a031ab45c2822f00bc56e803ffba326c41ec0b68e0d0acc3686cbf",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-semaver-cay",
+    "source": "menu-images/19-turk-kahvesi/semaver-cay.webp",
+    "archive": 2,
+    "sha256": "bbb87d280cc7f5b0b3dc63f86c256cc99e5859991cc9679b9e6b7351b14a5f0b",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-mantarli-pizza",
+    "source": "menu-images/14-pizzalar/mantarli-pizza.webp",
+    "archive": 2,
+    "sha256": "d3ddf0af45b34f3e576f4e698c2ee5f5fa79e3534bbd9c6da3368f44e00cf7e1",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-cips-dip",
+    "source": "menu-images/27-lounge-tabak/cips-dip.webp",
+    "archive": 2,
+    "sha256": "005928d8ff64fba2c2da2931e863b5218d058560aba5ce3477b9ebdf3f868035",
+    "selected": true
+  },
+  {
+    "id": "tr-13-07",
+    "source": "menu-images/11-kahvalti/bal-kaymak.webp",
+    "archive": 2,
+    "sha256": "72ba8151b5f211e1e92514f7e70c7e944b9e8fb9a01ba8ecad6272296f04b085",
+    "selected": false
+  },
+  {
+    "id": "tr-14-08",
+    "source": "menu-images/12-tatlilar/maras-dondurmasi.webp",
+    "archive": 2,
+    "sha256": "fa49b3d4f8ae16d423a94ae3bc2599649f1f474631cb18c0013d40ccb440b143",
+    "selected": false
+  },
+  {
+    "id": "tr-01-08",
+    "source": "menu-images/01-kebaplar/cag-kebabi.webp",
+    "archive": 2,
+    "sha256": "d2c8f212530083ef7556e4ab90377355f47420c76322c3d4c231886046083815",
+    "selected": false
+  },
+  {
+    "id": "tr-03-08",
+    "source": "menu-images/03-kofteler/kadinbudu-kofte.webp",
+    "archive": 2,
+    "sha256": "540e83e92dd941985c8b12fa85d562adaa28e1ee9f6c937567f0f37d6c82ca93",
+    "selected": false
+  },
+  {
+    "id": "tr-06-08",
+    "source": "menu-images/06-turk-yemekleri/kayseri-mantisi.webp",
+    "archive": 2,
+    "sha256": "bbb3169944f314f799ae33ce8598bb6fd8efd53d62fb6a5781f92b6313aec993",
+    "selected": false
+  },
+  {
+    "id": "tr-07-03",
+    "source": "menu-images/10-deniz-urunleri/hamsi-tava.webp",
+    "archive": 2,
+    "sha256": "7afd3a3dfad4c2092d2c778ca49f50a5bde2ef9099ded53b50ccd745238b3dfa",
+    "selected": false
+  },
+  {
+    "id": "tr-09-04",
+    "source": "menu-images/08-mezeler/muhammara.webp",
+    "archive": 2,
+    "sha256": "076e5d8aa678b0f98ed23abf1fa5c641af7d5b8002c51d2638870fb3a3b28f23",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-meyve-basli-nargile",
+    "source": "menu-images/26-nargile/meyve-basli-nargile.webp",
+    "archive": 2,
+    "sha256": "e1bfab0c4bdac7e97475ed551e8d43b5f42d94724b65b766b4cff303ab33693a",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-cilekli-limonata",
+    "source": "menu-images/23-soguk-icecek/cilekli-limonata.webp",
+    "archive": 2,
+    "sha256": "df9bf01f8fc20d43a2331dfefbdcec9a131dcffce02ef2074380c58b295ba425",
+    "selected": true
+  },
+  {
+    "id": "tr-04-08",
+    "source": "menu-images/04-pide-lahmacun/lahmacun.webp",
+    "archive": 2,
+    "sha256": "be27b4a017873c272c3cb58ebf908ed159a7e9d779fad7f3ec15dcc9965c48ce",
+    "selected": false
+  },
+  {
+    "id": "tr-05-08",
+    "source": "menu-images/05-borek-gozleme/kiymali-gozleme.webp",
+    "archive": 2,
+    "sha256": "b4b6f67b7d3c171292981b66a47b03cb3f48c03eba190d318cd0897e1e6b7214",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-caramel-macchiato",
+    "source": "menu-images/20-espresso/caramel-macchiato.webp",
+    "archive": 2,
+    "sha256": "d672163dc3f6cccdfcc6075085bfc62bc23fe71a3fcfbdc4b5e32c432746f410",
+    "selected": true
+  },
+  {
+    "id": "tr-02-08",
+    "source": "menu-images/02-doner-durum/tavuk-tantuni-durum.webp",
+    "archive": 2,
+    "sha256": "b815c10006a5d3602a09debc278ef3ae79f0360a3d4e2158be0f32c5ee8e9271",
+    "selected": false
+  },
+  {
+    "id": "tr-extra-ayran-asi",
+    "source": "menu-images/07-corbalar/ayran-asi.webp",
+    "archive": 2,
+    "sha256": "ad7c696329eae2c8c1143a22a204e34465179327e9ea241b2ed476936e4d0f4b",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-vegan-burger",
+    "source": "menu-images/13-burgerler/vegan-burger.webp",
+    "archive": 2,
+    "sha256": "e97433334ccf372780864f3666c9f9f017c9b14d745fa7c75e0ff095e0dd2862",
+    "selected": true
+  },
+  {
+    "id": "tr-extra-pisi",
+    "source": "menu-images/11-kahvalti/pisi.webp",
+    "archive": 2,
+    "sha256": "20a3b25bfc178159fe8d4f19b60fa94f50f088d3f141dda6dca58e67f156b8dc",
+    "selected": true
+  }
+]

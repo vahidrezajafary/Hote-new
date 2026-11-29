@@ -256,7 +256,7 @@ function Overview({ onPick }: { onPick: (id: string) => void }) {
   return (
     <div className="space-y-6">
       <div className={cn("grid grid-cols-2 gap-4", accommodationEnabled ? "lg:grid-cols-5" : "lg:grid-cols-3")}>
-        {stats.map(([l, v], i) => { const Icon = [ClipboardList, AlertTriangle, Coins, Users][i] ?? BarChart3; return <Card key={l} className="admin-stat animate-fade-up"><div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{l}</span><Icon className="h-5 w-5 text-primary" /></div><div className="mt-5 break-words text-2xl font-semibold sm:text-3xl" dir="auto">{v}</div><div className="admin-stat-rule mt-5 h-0.5 w-10 rounded-full bg-primary" /></Card>; })}
+        {stats.map(([l, v], i) => { const Icon = [ClipboardList, AlertTriangle, Coins, Hotel, Users][i] ?? BarChart3; return <Card key={l} className="admin-stat animate-fade-up"><div className="flex items-center justify-between gap-3"><span className="text-sm text-muted-foreground">{l}</span><Icon className="h-5 w-5 text-primary" /></div><div className="mt-5 break-words text-2xl font-semibold sm:text-3xl" dir="auto">{v}</div><div className="admin-stat-rule mt-5 h-0.5 w-10 rounded-full bg-primary" /></Card>; })}
       </div>
       <AdminCharts />
       <section>

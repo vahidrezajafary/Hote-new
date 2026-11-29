@@ -1,0 +1,14 @@
+# 2026.11.29.1
+
+- Manager overview counts occupied rooms and checked-in people, independent of login accounts.
+- Active stays exclude checked-out/cancelled/no-show records by default. History remains accessible.
+- Stay billing records nightly rate and cumulative paid amount in the hotel currency. Booked nights determine the total; overpayment is shown as guest credit. Early checkout does not silently change the contracted dates or price.
+- Payment adjustments are audited, version checked and idempotent. Existing stays have an unset rate until an operator supplies it.
+- Independent Vite/TanStack/Nitro build; removed hosted editor telemetry, preview auth broker and vendor build dependency.
+- Restored previous visual design; the canceled frontend redesign is not a new feature of this release.
+
+## Release control
+
+Every release records its Git commit, image tag and migration checksums. Database backups are taken before migration. The previous image is retained. Application rollback preserves additive billing columns and payment history.
+
+The initial Git snapshot is a recovered working-source snapshot, not a claim that its contents exactly match the previous production image. The production baseline is `ely/app:2026.11.27.6`.

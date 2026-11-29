@@ -1,0 +1,44 @@
+{
+ admin unix//admin/caddy.sock
+ auto_https disable_redirects
+}
+(supabase_routes) {
+ handle_path /auth/v1/* {
+  reverse_proxy auth:9999
+ }
+ handle_path /rest/v1/* {
+  reverse_proxy rest:3000
+ }
+ handle_path /storage/v1/* {
+  reverse_proxy storage:5000
+ }
+ handle {
+  respond "Not found" 404
+ }
+}
+(app_routes) {
+ handle_path /secure-ai/ws/* {
+  rewrite * /ws{path}
+  reverse_proxy secure-link:9091
+ }
+ handle /supabase/auth/v1/admin* {
+  respond "Not found" 404
+ }
+ handle_path /supabase/* {
+  import supabase_routes
+ }
+ handle {
+  reverse_proxy app:3000
+ }
+}
+:8080 {
+ import supabase_routes
+}
+:8081 {
+ import app_routes
+}
+:80 {
+ header Cache-Control "no-store"
+ header Content-Security-Policy "default-src 'none'; frame-ancestors 'none'"
+ respond "Hotel server installed. Complete private setup through the administrator SSH tunnel, then activate HTTPS. / سرور هتل نصب شد؛ تنظیمات امن اولیه را از اتصال مدیریتی تکمیل کنید." 200
+}

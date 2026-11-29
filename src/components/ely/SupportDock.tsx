@@ -79,10 +79,10 @@ export function SupportDock() {
   const start = (deptId: string) => guest && update((d) => newTicket(d, { guestId: guest.id, guestLang: lang, deptId, items: [], presets: [], note: "" }));
   return <>
     {showWait && <div role="status" className="guest-wait-reaction"><span aria-hidden="true">⏳</span><span>{t("still_waiting")} · #{waiting.code}</span></div>}
-    <Button variant="ghost" onClick={() => { void ringHotelBell(); setTab(unread || !hasAssistant ? "chat" : "bot"); if (incoming[0]) openDepartment(incoming[0].deptId); else setDept(null); setOpen(true); }} aria-label={t(hasAssistant?"sup_bot":"sup_title")} aria-describedby={unread > 0 ? unreadDescriptionId : undefined} title={t(hasAssistant?"sup_bot":"sup_title")} aria-expanded={open} aria-haspopup="dialog" data-support-launcher="true" className="assistant-launcher group fixed bottom-5 end-5 z-40 h-14 w-14 rounded-2xl border border-border bg-card p-0 shadow-lg hover:bg-accent">
-      <span className="assistant-launcher-label pointer-events-none absolute bottom-full end-0 mb-2 whitespace-nowrap text-xs font-medium">{t(hasAssistant?"sup_bot":"sup_title")}</span>
+    <Button variant="ghost" onClick={() => { void ringHotelBell(); setTab(unread || !hasAssistant ? "chat" : "bot"); if (incoming[0]) openDepartment(incoming[0].deptId); else setDept(null); setOpen(true); }} aria-label={t(hasAssistant?"sup_bot":"sup_title")} aria-describedby={unread > 0 ? unreadDescriptionId : undefined} title={t(hasAssistant?"sup_bot":"sup_title")} aria-expanded={open} aria-haspopup="dialog" className="assistant-launcher group fixed bottom-5 end-5 z-40 h-auto flex-col gap-0 p-0 hover:bg-transparent">
+      <span className="assistant-launcher-label text-xs font-medium">{t(hasAssistant?"sup_bot":"sup_title")}</span>
       {hasAssistant?<AssistantMascot compact />:<MessagesSquare className="size-12 rounded-full bg-primary p-3 text-primary-foreground"/>}
-      {unread > 0 && <span aria-hidden="true" className="absolute -top-1 -end-1 grid h-6 min-w-6 place-items-center rounded-full bg-destructive px-1 text-[11px] text-destructive-foreground">{unread}</span>}
+      {unread > 0 && <span aria-hidden="true" className="absolute -top-1 -end-1 grid h-5 min-w-5 place-items-center rounded-full bg-destructive px-1 text-[11px] text-destructive-foreground animate-pulse">{unread}</span>}
     </Button>
     <span id={unreadDescriptionId} className="sr-only" role="status" aria-live="polite" aria-atomic="true">{unread > 0 ? `${unread} ${t("new_message")}` : ""}</span>
     <Sheet open={open} onOpenChange={setOpen}>

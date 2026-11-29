@@ -10,7 +10,6 @@ bun run dev
 bun test
 ```
 
-پیش‌نمایش Lovable از Lovable Cloud استفاده می‌کند. سورس و تنظیمات عمومی در GitHub قابل‌نگهداری است؛ دادهٔ مشتری، رمزها و فایل `runtime.env` نباید وارد مخزن شوند.
 
 ## نصب مستقل Ubuntu
 

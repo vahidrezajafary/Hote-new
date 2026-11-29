@@ -2,7 +2,7 @@ import { apiTicketTranslation } from "@/lib/api.functions";
 import { useMoney } from "@/lib/money";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { LogOut, KeyRound, Send, Languages, UserRound, ChevronDown } from "lucide-react";
+import { LogOut, KeyRound, Send, Languages } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 import { useLang, type TKey } from "@/lib/i18n";
 import { useStore } from "@/lib/store";
@@ -13,7 +13,6 @@ import { Logo } from "./Logo";
 import { LangSwitch } from "./LangSwitch";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuItem } from "@/components/ui/dropdown-menu";
 import type { TranslatedMessage } from "@/lib/translation";
 import { ExperienceThemeButton } from "./GlassExperience";
 
@@ -31,31 +30,24 @@ export function PanelTop({ subtitle, right }: { subtitle?: string; right?: React
   const { t } = useLang();
   const nav = useNavigate();
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-card">
-      <div className="mx-auto flex min-h-[76px] max-w-[1500px] flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-3 sm:px-6">
-        <div className="flex min-w-0 items-center gap-3">
+    <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <div className="flex items-center gap-4">
           <Logo />
-          {subtitle && <span className="hidden border-s border-border ps-3 text-sm text-muted-foreground lg:inline">{subtitle}</span>}
+          {subtitle && <span className="hidden rounded-full border border-primary/30 px-3 py-1 text-xs text-primary sm:inline">{subtitle}</span>}
         </div>
-        <div className="flex min-w-0 flex-wrap items-center justify-end gap-2">
+        <div className="flex items-center gap-2 sm:gap-3">
           {right}
           <ExperienceThemeButton />
           <LangSwitch />
-          {user && <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button variant="outline" className="gap-2" aria-label={user.name}>
-                <UserRound className="size-4" />
-                <span className="hidden max-w-32 truncate sm:inline">{user.name}</span>
-                <ChevronDown className="size-3" />
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" className="min-w-56">
-              <DropdownMenuLabel><span className="block">{user.name}</span><span className="block text-xs font-normal text-muted-foreground">{hotel.hotelName}</span></DropdownMenuLabel>
-              <DropdownMenuSeparator />
-              {!user.managedStay && <DropdownMenuItem className="min-h-11 gap-2" onSelect={() => nav({to:"/change-password"})}><KeyRound className="size-4" />{t("change_password")}</DropdownMenuItem>}
-              <DropdownMenuItem className="min-h-11 gap-2 text-destructive" onSelect={async () => { await logout(); nav({to:"/login",replace:true}); }}><LogOut className="size-4 rtl:rotate-180" />{t("nav_logout")}</DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>}
+          <div className="hidden text-end md:block">
+            <div className="text-sm font-medium">{user?.name}</div>
+            <div className="text-xs text-muted-foreground">{hotel.hotelName}</div>
+          </div>
+          {user && !user.managedStay && <button onClick={()=>nav({to:"/change-password"})} title={t("change_password")} className="flex h-10 max-w-40 items-center gap-2 rounded-full border border-border px-3 text-sm text-muted-foreground transition-colors hover:border-primary hover:text-primary"><KeyRound className="h-4 w-4 shrink-0"/><span className="truncate">{user.name}</span></button>}
+          {user && <button onClick={async () => { await logout(); nav({ to: "/login", replace: true }); }} title={t("nav_logout")} className="grid h-10 w-10 place-items-center rounded-full border border-border text-muted-foreground transition-colors hover:border-destructive hover:text-destructive">
+            <LogOut className="h-4 w-4 rtl:rotate-180" />
+          </button>}
         </div>
       </div>
     </header>

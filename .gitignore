@@ -15,6 +15,13 @@ dist-ssr
 .tanstack/**
 .nitro
 *.local
+.env
+.env.*
+!.env.example
+runtime.env
+deploy/import/
+*.dump
+*.pem
 
 # Wrangler / Cloudflare
 .wrangler/

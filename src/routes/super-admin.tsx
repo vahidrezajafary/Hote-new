@@ -189,16 +189,16 @@ function Installation() {
     );
   if (!me || !launch?.installer)
     return (
-      <main dir="rtl" className="app-surface mx-auto my-12 max-w-xl space-y-5 p-8">
+      <main dir="rtl" className="mx-auto max-w-xl space-y-4 p-8">
         <h1 className="text-2xl font-bold">راه‌اندازی مجموعه</h1>
         <p>با حساب مجاز نصب وارد شوید.</p>
-        <Button asChild><Link to="/login" search={{ installer: true }}>ورود مسئول نصب</Link></Button>
+        <Link to="/login" search={{ installer: true }}>ورود مسئول نصب</Link>
       </main>
     );
   return (
-    <div dir="rtl" className="setup-workspace min-h-screen bg-background text-foreground">
+    <div dir="rtl" className="min-h-screen bg-background text-foreground">
       <header className="border-b border-border bg-card">
-        <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-4 px-5 py-5">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-5 py-5">
           <div className="flex items-center gap-3">
             <span className="rounded-xl bg-primary/15 p-3 text-primary">
               <ShieldCheck />
@@ -210,13 +210,13 @@ function Installation() {
           </div>
           <div className="flex items-center gap-4 text-sm">
             <span>{rules.country === "IR" ? "ایران · تومان" : "ترکیه · لیر"}</span>
-            <Link to="/admin" className="inline-flex min-h-11 items-center rounded-xl border border-border px-4 font-medium hover:bg-accent">
+            <Link to="/admin" className="underline underline-offset-4">
               پنل مجموعه
             </Link>
           </div>
         </div>
       </header>
-      <main className="mx-auto max-w-[1320px] p-4 pb-8 sm:p-6">
+      <main className="mx-auto max-w-[1440px] p-4 sm:p-6">
         {review?.activatedAt && <p role="status" className="mb-5 rounded-xl border border-primary/30 bg-primary/10 p-4 text-sm text-primary">برنامه فعال است و مهمان و کارکنان به آن دسترسی دارند. ویرایش تنظیمات، برنامه را دوباره نمی‌بندد.</p>}
         {error && (
           <div
@@ -225,7 +225,7 @@ function Installation() {
           >
             {error}
             {!review && (
-              <Button variant="outline" className="ms-3" onClick={() => setRetry((n) => n + 1)}>
+              <Button variant="outline" className="mr-3" onClick={() => setRetry((n) => n + 1)}>
                 تلاش دوباره
               </Button>
             )}
@@ -233,16 +233,16 @@ function Installation() {
         )}
         {!review && !error && <p>در حال دریافت وضعیت نصب…</p>}
         {review && (
-          <div className="grid items-start gap-5 lg:grid-cols-[256px_minmax(0,1fr)]">
-            <aside className="setup-navigation min-w-0 space-y-4 lg:sticky lg:top-5">
-              <nav aria-label="مراحل راه‌اندازی" className="setup-step-list flex gap-2 overflow-x-auto pb-2 lg:grid lg:grid-cols-1 lg:pb-0">
+          <div className="grid items-start gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
+            <aside className="space-y-4 lg:sticky lg:top-5">
+              <nav aria-label="مراحل راه‌اندازی" className="grid grid-cols-2 gap-2 lg:grid-cols-1">
                 {SETUP_STEPS.map((label, i) => (
                   <button
                     key={label}
                     disabled={busy}
                     onClick={() => void navigate(i)}
                     aria-current={step === i ? "step" : undefined}
-                    className={`flex min-h-14 shrink-0 items-center gap-3 rounded-xl border p-3 text-start text-sm font-medium transition-colors disabled:opacity-60 lg:w-full ${step === i ? "border-primary bg-primary/10 text-primary" : "border-border bg-card hover:border-primary/50"}`}
+                    className={`flex items-center gap-3 rounded-xl border p-3 text-start text-sm ${step === i ? "border-primary bg-primary/10 text-primary" : "border-border bg-card hover:border-primary/50"}`}
                   >
                     <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-current text-xs">
                       {i + 1}
@@ -251,7 +251,7 @@ function Installation() {
                   </button>
                 ))}
               </nav>
-              <div className="rounded-xl border border-border bg-card p-4 text-xs leading-6 text-muted-foreground">
+              <div className="rounded-xl border border-border p-4 text-xs leading-6 text-muted-foreground">
                 ذخیرهٔ هر فرم، همان بخش را اعمال می‌کند. جابه‌جایی بین مراحل فقط جای ادامهٔ کار را
                 ذخیره می‌کند؛ پیش از خروج از صفحه، تغییرات فرم‌ها را ذخیره کنید.
               </div>
@@ -264,12 +264,12 @@ function Installation() {
               </p>
             </aside>
             <div className="min-w-0 space-y-5">
-              <section className="app-surface border-s-4 border-s-primary p-5 sm:p-7">
-                <p className="mb-2 text-sm font-semibold text-primary">مرحلهٔ {step + 1} از ۷</p>
+              <section className="rounded-2xl border border-border bg-card p-5 sm:p-7">
+                <p className="mb-2 text-xs text-primary">مرحلهٔ {step + 1} از ۷</p>
                 <h2 className="text-2xl font-bold">{SETUP_STEPS[step]}</h2>
                 <p className="mt-3 text-sm leading-7 text-muted-foreground">{hints[step]}</p>
               </section>
-              <section className="setup-editor app-surface p-4 sm:p-6">
+              <section className="rounded-2xl border border-border bg-card p-4 sm:p-6">
                 <Pages key={rules.country} active={step}>
                   {[
                     <div key="market" className="space-y-6"><BusinessSetup/><InstallationMarketStep /></div>,
@@ -348,9 +348,9 @@ function Installation() {
                           آزمون‌های انجام‌شده توسط نصاب
                         </legend>
                         {Object.entries(HANDOVER_CHECKS).map(([key, label]) => (
-                          <label key={key} className="flex min-h-12 cursor-pointer items-start gap-3 rounded-xl border border-border p-3 text-sm leading-7 hover:bg-muted">
+                          <label key={key} className="flex items-start gap-3 text-sm leading-7">
                             <input
-                              className="mt-1 h-5 w-5 shrink-0 accent-primary"
+                              className="mt-2 h-4 w-4 shrink-0 accent-primary"
                               type="checkbox"
                               checked={state.checks[key as keyof typeof HANDOVER_CHECKS]}
                               onChange={(e) =>
@@ -435,7 +435,7 @@ function Installation() {
                   {notice}
                 </p>
               )}
-              <footer className="setup-save-bar sticky bottom-0 z-30 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-border bg-card p-3 shadow-lg sm:p-4">
+              <footer className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-card p-4">
                 <Button
                   variant="outline"
                   disabled={busy || step === 0}
@@ -444,7 +444,7 @@ function Installation() {
                   <ChevronRight />
                   قبلی
                 </Button>
-                <Button variant="secondary" disabled={busy} onClick={() => void save(false)}>
+                <Button variant="ghost" disabled={busy} onClick={() => void save(false)}>
                   {busy ? "در حال ذخیره…" : "ذخیرهٔ پیشرفت"}
                 </Button>
                 <Button disabled={busy || step === 6} onClick={() => void navigate(step + 1)}>
@@ -493,7 +493,7 @@ function ServiceStep() {
     [dept, setDept] = useState(db.depts[0]?.id ?? "");
   return (
     <div className="space-y-5">
-      <div className="flex flex-wrap gap-2">
+      <div className="flex gap-2">
         <Button variant={section === 0 ? "default" : "outline"} onClick={() => setSection(0)}>
           بخش‌های مجموعه
         </Button>

@@ -34,7 +34,7 @@ import { matchesStayStatus } from "@/lib/occupancy";
 
 const input =
   "w-full min-w-0 rounded-xl border border-input bg-background px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-primary/30";
-const tile = "rounded-xl border border-border bg-card p-4";
+const tile = "rounded-2xl border border-border bg-background/80 p-4";
 type Draft = Record<string, string | number | boolean | null>;
 export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: string }) {
   const { db, me, loadAccommodation, accommodationAction } = useStore();
@@ -52,10 +52,6 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
     [search, setSearch] = useState(""),
     [filter, setFilter] = useState("all"),
     [stayFilter, setStayFilter] = useState("active");
-  // Choose a compact starting view once; resizing never overrides the user's tab.
-  useEffect(() => {
-    if (initialTab === "calendar" && window.matchMedia("(max-width: 767px)").matches) setTab("rooms");
-  }, [initialTab]);
   const [dialog, setDialog] = useState<"room" | "stay" | "detail" | "confirm" | "billing" | null>(null),
     [draft, setDraft] = useState<Draft>({}),
     [selected, setSelected] = useState<Stay | null>(null),
@@ -494,14 +490,14 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
             ))}
           </nav>
           {manage && ["calendar", "stays", "reports"].includes(visibleTab) && (
-            <div className="flex flex-wrap items-end gap-3 rounded-xl border border-border bg-card p-3">
+            <div className="flex flex-wrap items-center gap-2">
               <Button
                 size="icon"
                 variant="outline"
                 aria-label={l("بازه قبل","Önceki dönem","Previous period")}
                 onClick={() => setFrom(addDays(from, -days))}
               >
-                <ArrowRight className="ltr:rotate-180" />
+                <ArrowRight />
               </Button>
               <label className="text-xs text-muted-foreground">
                 {l("از تاریخ","Başlangıç","Start")}
@@ -533,7 +529,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                 aria-label={l("بازه بعد","Sonraki dönem","Next period")}
                 onClick={() => setFrom(addDays(from, days))}
               >
-                <ArrowLeft className="ltr:rotate-180" />
+                <ArrowLeft />
               </Button>
               <Button variant="ghost" onClick={() => setFrom(today)}>
                 {l("امروز","Bugün","Today")}
@@ -559,11 +555,11 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                   {l("برای رزرو، خانه خالی تقویم را بزنید.","Rezervasyon için boş hücreye tıklayın.","Select an empty cell to reserve a room.")}
                 </span>
               </div>
-              <div className="max-h-[65dvh] overflow-auto rounded-xl border border-border" role="region" tabIndex={0} aria-label={l("تقویم اتاق‌ها؛ برای دیدن روزهای بیشتر حرکت کنید","Oda takvimi; diğer günler için kaydırın","Room calendar; scroll to see more dates")}>
+              <div className="overflow-x-auto rounded-2xl border border-border" role="region" tabIndex={0} aria-label={l("تقویم اتاق‌ها؛ برای دیدن روزهای بیشتر حرکت کنید","Oda takvimi; diğer günler için kaydırın","Room calendar; scroll to see more dates")}>
                 <table className="w-full border-collapse text-sm">
                   <thead>
                     <tr>
-                      <th scope="col" className="sticky start-0 top-0 z-30 min-w-28 bg-card p-3 text-start">
+                      <th scope="col" className="sticky start-0 z-10 min-w-28 bg-background p-3 text-start">
                         {l("اتاق","Oda","Room")}
                       </th>
                       {dateList.map((day) => (
@@ -571,8 +567,8 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                           key={day}
                           scope="col"
                           className={
-                            "sticky top-0 z-20 min-w-28 border-s border-border p-2 text-xs " +
-                            (day === today ? "bg-accent text-accent-foreground" : "bg-card")
+                            "min-w-28 border-s border-border p-2 text-xs " +
+                            (day === today ? "bg-primary/10 text-primary" : "bg-background")
                           }
                         >
                           <span className="block">
@@ -591,7 +587,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                       .filter((r) => r.active || data.allocations.some((a) => a.room_id === r.id))
                       .map((r) => (
                         <tr key={r.id}>
-                          <th scope="row" className="sticky start-0 z-10 border-t border-border bg-card p-3 text-start">
+                          <th scope="row" className="sticky start-0 z-10 border-t border-border bg-background p-3 text-start">
                             <span className="block">{r.number}</span>
                             <span className={conditionClass(r)}>
                               {status(r.condition)} {r.occupied && " · " + l("مقیم دارد","Dolu","Occupied")}

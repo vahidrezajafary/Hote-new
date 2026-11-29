@@ -1,0 +1,65 @@
+# Current request
+- [x] Make Ubuntu photo-storage initialization wait through service startup and report the actual HTTP error; syntax and simulated 503/404/private-bucket creation retry flow passed.
+- [x] Deliver a complete Ubuntu transfer bundle with current application data, all accounts, private photos and checksummed one-time import. Real PostgreSQL restore, exact order snapshots, repeat-import and standalone Node startup passed; full Docker service startup remains host-blocked by sandbox mount restrictions.
+- [x] Preserve four backup-account passwords and provision the 19 newer accounts with one installer-supplied temporary password; Gemini credential must be re-entered because its old encryption key is not exported.
+- [x] Document fresh-install versus current-hotel transfer and package the source without Git metadata, dependencies, build output, or plaintext secrets; recursive staging and manifest inspection passed.
+- [ ] Run the full Auth/Storage/Caddy service startup and real HTTPS issuance on the destination Ubuntu host; blocked here by sandbox mount restrictions. Node startup, real PostgreSQL restore, photo request flow, Caddy validation and 17 targeted tests passed.
+- [x] Removed the unreliable direct translated-call experience from guest and staff UI; dormant server records/code remain for a possible future TURN + verified interpreter implementation.
+- [x] Replaced the staff order split view with one centered compact table, filtered row numbers and full order/chat details in a dialog; real staff status persistence, desktop/mobile and 10 access/rule tests passed.
+- [x] Give direct calls their own assistant tab; authenticated guest request, single staff acceptance, automatic startup, end-call propagation and mobile view verified. Ten rule tests passed; signaling no longer waits for full ICE gathering or Gemini readiness.
+- [x] Direct translated calls abandoned by owner decision after interpreter failures and unreliable network media; visible entry points removed rather than presenting an unreliable feature.
+- [x] Harden order ownership/session boundaries: live guest impersonation, private chat, guest identity search, invalid-session and cross-department attempts denied; inserts no longer upsert existing orders and admin password resets revoke old tokens. Seventeen tests passed.
+- [x] Add delegated orders for admins/all departments and staff/supervisors/own department with immutable creator attribution and creation audit; real orders for all four roles persisted, admin creator shown in UI, staff chooser contains only laundry and mobile checked.
+- [x] Basic and deep security scans completed with no reported findings; basic checks repeated after changes. These checks do not guarantee absence of vulnerabilities.
+- [x] Verify theme-independent slideshow text contrast and connected mascot shoulders on desktop/mobile; day/night caption colors identical, screenshots checked, no mobile overflow and preview build OK.
+- [x] Create 16 test staff/supervisor accounts for eight current departments with requested password; persisted department/role assignments and both laundry logins plus supervisor finance access verified.
+- [x] Supply six missing laundry item photos through seed defaults, preserving manager overrides; all six loaded in administrator/guest menus and mobile verified. Twelve regression tests passed.
+- [x] Extend approved glass/day-night appearance to staff and guest experiences with six department-specific generated photos and reception lobby; 11 guest/public pages, mobile, persisted theme, login cart preservation and five real staff orders/details verified. Twelve regression tests passed.
+- [x] Replace nested language tabs with one hover/touch navigation row; department selection integrated. Restaurant hover, café mobile tap, robot/staff views and no overflow verified.
+- [x] Full 99-language catalog, staged save, elapsed activation and three language tabs verified. Swedish activated with complete menu fields and persisted interface translations; 29 tests passed.
+- [x] Enlarge and organize menu editor; desktop and mobile checked.
+- [x] Separate site/menu languages from assistant flags; global/per-department activation, coverage and persisted controls verified. Dutch laundry translation reached 12/12 fields through Gemini.
+- [x] Review ambiguous navigation labels and verify language flows; English disable/reload/restore passed.
+
+# Roadmap
+- [x] Remove repeated administrator page headings and unify readable glass surfaces with a browser-saved administrator transparency control; nine real orders, day/night and mobile verified.
+- [x] Refine the administrator-only glass sample with a sunlit photo, softer surfaces and three real-data charts; desktop/mobile and day/night verified.
+- [x] Build only an administrator-page glass/day-night design sample with grouped collapsible navigation; other pages wait for user approval.
+- [x] Add administrator-controlled hotel identity, logo, homepage slides and department photos without source edits.
+- [x] Package independent Docker services for application, PostgreSQL, authentication, private media, HTTPS and persistent volumes; runtime acceptance awaits an Ubuntu host.
+- [x] Add Ubuntu prerequisite installer, migration checksum ledger and first-admin bootstrap.
+- [ ] Complete verified updates and backup/restore; blocked on standalone Docker acceptance.
+- [x] Add safe initial IP status page, administrator domain/email setup, automatic ACME renewal, renewal check and certificate expiry display; actual issuance awaits host DNS/ports.
+- [x] Add graphical HTTPS/domain-only checklist and encrypted localhost setup tunnel; never expose administrator passwords over public HTTP.
+- [ ] Add administrator allowlist and host firewall with tested lockout rollback; blocked on Ubuntu host access.
+- [ ] Add host service health, disk and backup graphical operations; blocked on standalone host verification.
+- [ ] After independent deployment, add Gemini Live usage and estimated API cost reporting, clearly separate from actual provider billing.
+- [ ] Verify independent deployment with new-hotel configuration, sign-in, menu photos, orders and finance; external server access is required for host-specific verification.
+- [x] Add compact photo slideshows above department menus; public restaurant/café/lounge/spa/halls photos load, navigation changes the item, clicking opens matching details, desktop height is 320px and mobile 260px without horizontal overflow. Departments without photos omit the slideshow.
+- [x] Replace demo credentials with production username/password accounts; provision requested owner securely and remove demo entry buttons. Verification accounts are disabled.
+- [x] Implement server-authorized account management for main admins, department managers, staff and guests; revoke disabled sessions and protect the last administrator.
+- [x] Implement department cash/card sales reports with item quantities, reporting dates and administrator review.
+- [x] Implement recorded shift opening/closing and handover with immutable sales totals and audit trail.
+- [ ] Complete full payment/approval/handover end-to-end verification: login and password change, account creation, self-disable rejection and persisted discrepancy report passed; subsequent automated login was rejected, so the complete payment path is unverified. 16 targeted unit tests and preview build passed.
+- [x] Remove legacy conversation-language restrictions; preserve manager flags. 21 tests passed and authenticated guest token confirmed unrestricted policy including German/French; real spoken replies not verified.
+- [x] Freeze mascot flag to current spoken language during conversation; resume rotation on end. Persian/Arabic/English detection and timer/switching tests passed; real microphone session not verified.
+- [x] Replace OS-dependent emoji flags with local SVGs; compact admin country grid with search and select-all/disable-all. All 15 rule tests passed; browser confirmed 99 admin SVGs and guest SVG rendering.
+- [ ] Repeat full saved-selection and mobile browser check — automated preview interactions timed out; not fully verified in this turn.
+- [x] Correct mascot arm anatomy, move flag rotation into belly every three seconds, enable all country flags by default with manager display selection, and ring bell three times; browser and rule tests passed.
+- [x] Add hotel-bell tap sound, administrator-selected conversation languages and rotating flags; verify persistence and guest denial.
+- [x] Implement greeting arm, periodic blinking, audio-driven mouth and saved-order approval; verify visual states and desktop/mobile layout.
+- [ ] Verify mouth synchronization and approval during a real spoken order — requires live microphone/audio interaction; visual states and saved-order rules tested separately.
+- [x] Design a persistent animated guest assistant mascot and a distinct conversation space; verify opening, closing and mobile layout.
+- [x] Complete admin menu creation/editing for all departments, categories, photo upload/replacement/removal, and verify persisted guest display.
+- [x] Standardize supplied rice photos and add extra rice and dill rice to the shared restaurant menu with temporary prices.
+- [x] Add button inside enlarged photo with quantity
+- [x] Keep cart selections across login
+- [x] Staff/admin orders: default "submitted", newest first, wider list, status row colors, blinking new-order popup
+- [x] Admin overview dept click -> that dept's orders, hover effect
+- [x] Prices in toman; per-language currency; admin exchange rates (SAR 507, USD 260000)
+- [x] Automatic guest–staff message translation with configurable department language and guest-language replies
+- [x] Admin-only AI settings and secure replaceable Gemini credentials; never display stored secrets
+- [x] Gemini Live assistant and translated guest–staff call controls
+- [x] Verify department-language persistence and guest assistant controls in authenticated browser sessions
+- [ ] Verify actual translation, grounded spoken answers and two-party audio lifecycle — blocked by a fresh rotated Google key entered securely by the owner
+- [ ] Verify published voice calls across real networks; TURN relay may be needed for restrictive hotel networks

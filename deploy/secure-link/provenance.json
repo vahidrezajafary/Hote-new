@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/XTLS/Xray-core/releases/tag/v26.11.9",
+  "asset": "Xray-linux-64.zip",
+  "archiveSha256": "b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82",
+  "binary": "link-core",
+  "platform": "linux/amd64",
+  "license": "LICENSE"
+}
