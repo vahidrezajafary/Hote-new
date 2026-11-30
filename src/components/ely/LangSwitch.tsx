@@ -23,10 +23,15 @@ export function LangSwitch({ className }: { className?: string }) {
       const target = allowed.find(code => code === preferred) ?? allowed.find(code => code === staffLanguage) ?? "fa";
       if(lang !== target) setLang(target);
     }
-    else { const first=allowed[0]; if(first && !allowed.includes(lang))setLang(first); }
-  }, [ready, operational, preferenceKey, staffLanguage, lang, allowed.join(","), setLang]);
+    else if (me?.role === "guest") {
+      const saved=localStorage.getItem(`ely_guest_lang_${me.id}`);
+      const target=allowed.find(code=>code===saved) ?? allowed.find(code=>code===me.lang) ?? allowed[0];
+      if(target && target!==lang)setLang(target);
+    } else { const first=allowed[0]; if(first && !allowed.includes(lang))setLang(first); }
+  }, [ready, me?.id, me?.lang, operational, preferenceKey, staffLanguage, lang, allowed.join(","), setLang]);
   const choose = (next: Lang) => {
     if (operational) { try { localStorage.setItem(preferenceKey, next); } catch { /* browser storage unavailable */ } }
+    if(me?.role === "guest") { try { localStorage.setItem(`ely_guest_lang_${me.id}`,next); } catch { /* storage unavailable */ } }
     setLang(next);
   };
 

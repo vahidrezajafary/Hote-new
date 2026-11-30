@@ -1,3 +1,9 @@
+## 2026.11.30.3
+
+- Searchable guest nationality and passport/ID details in reservations.
+- Nationality sets initial account language; browser preferences are isolated by guest account.
+- Additive migration preserves existing stays and billing.
+
 ## 2026.11.30.2
 
 - Browser tab icon follows the configured hotel logo, including logo replacement and route changes.

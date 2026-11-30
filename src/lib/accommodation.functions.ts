@@ -1,3 +1,4 @@
+import { NATIONALITIES, nationalityLanguage } from "./guest-nationality";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { accommodationInput, isoDay, type AccommodationData } from "./accommodation";
@@ -55,6 +56,10 @@ export const apiAccommodationAction = createServerFn({ method: "POST" })
   .inputValidator((d: unknown) => accommodationInput.parse(d))
   .handler(async ({ data }) => {
     const { u, sb } = await actor(data.token);
+    if (data.action === "save_stay") {
+      const identity=z.object({nationality:z.string().refine(c=>NATIONALITIES.includes(c)),document_type:z.enum(["passport","id_card"]),document_number:z.string().trim().min(1).max(80)}).parse(data.data);
+      data.data={...data.data,...identity,guest_language:nationalityLanguage(identity.nationality)};
+    }
     const r = await sb.rpc(
       "hotel_accommodation_action" as never,
       {

@@ -44,6 +44,10 @@ export type Stay = {
   code: number;
   room_id: string;
   guest_name: string;
+  nationality?: string | null;
+  document_type?: "passport" | "id_card" | null;
+  document_number?: string | null;
+  guest_language?: string | null;
   phone: string;
   party_size: number;
   arrival: string;

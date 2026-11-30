@@ -1,3 +1,5 @@
+import { countryName } from "@/lib/guest-nationality";
+import { GuestIdentityFields } from "./GuestIdentityFields";
 import {ManualAccess,ReceptionDesk} from './ReceptionDesk';
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
@@ -249,6 +251,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
   }
   function saveWithBilling(action:"save_stay"|"save_billing") {
     try {
+      if(action === "save_stay" && (!draft["nationality"] || !draft["document_type"] || !String(draft["document_number"]||"").trim())) { toast.error(l("ملیت و مشخصات مدرک را تکمیل کنید","Uyruk ve belge bilgilerini doldurun","Complete nationality and document details")); return; }
       const {rateInput,paidInput,...payload}=draft;
       void run(action,{...payload,nightly_rate:parseMoneyInput(String(rateInput ?? ""),db.market),paid_amount:parseMoneyInput(String(paidInput ?? "0"),db.market)});
     } catch(e) { toast.error(errorText(e)); }
@@ -1163,6 +1166,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                   maxLength: 100,
                 })}
               </div>
+              <GuestIdentityFields value={draft} onChange={patch=>setDraft(d=>({...d,...patch}))}/>
               {field(l("تلفن","Telefon","Phone"), "phone", "tel", { maxLength: 40 })}
               {field(l("تعداد مهمان","Misafir sayısı","Number of guests"), "party_size", "number", {
                 required: true,
@@ -1205,6 +1209,7 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
                   {date(activeStay.arrival)} ← {date(activeStay.departure)} ·{" "}
                   {num(activeStay.party_size)} {l("نفر","kişi","guests")}
                 </p>
+                {activeStay.nationality && <p className="mt-2 text-sm">{l("ملیت","Uyruk","Nationality")}: {countryName(activeStay.nationality,lang)} · {activeStay.document_type === "passport" ? l("پاسپورت","Pasaport","Passport") : l("کارت شناسایی","Kimlik kartı","ID card")} · <b dir="ltr">{activeStay.document_number}</b></p>}
                 {activeStay.phone && (
                   <p className="mt-2 text-sm" dir="ltr">
                     {activeStay.phone}

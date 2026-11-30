@@ -27,7 +27,7 @@ function Login() {
   const Frame = launch?.active ? GlassExperience : "main";
   const installerLogin = Route.useSearch().installer;
   const { login, logout } = useAuth();
-  const { t } = useLang();
+  const { t, setLang } = useLang();
   const nav = useNavigate();
   const [u, setU] = useState("");
   const [p, setP] = useState("");
@@ -39,7 +39,10 @@ function Login() {
     const found = await login(un, pw).catch(() => null); setBusy(false);
     if (!found) { setErr(true); return; }
     if (installerLogin && !found.installer) { await logout(); setErr(true); return; }
-    // Keep the language the visitor already picked; don't switch to the account's default.
+    if(found.role === "guest") {
+      const preferred=localStorage.getItem(`ely_guest_lang_${found.id}`);
+      setLang((preferred || found.lang) as User["lang"]);
+    }
     const next = sessionStorage.getItem("ely_next"); sessionStorage.removeItem("ely_next");
     if (!found.mustChangePassword && found.role === "guest" && next?.startsWith("/guest")) { nav({ to: next as "/guest" }); return; }
     nav({ to: found.mustChangePassword ? "/change-password" : found.installer ? "/super-admin" : homeFor(found) });
