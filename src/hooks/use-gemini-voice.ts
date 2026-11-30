@@ -1,3 +1,4 @@
+import { voiceLanguageName } from "@/lib/voice-language";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import type { Session, LiveServerMessage } from "@google/genai";
@@ -137,7 +138,7 @@ export function useGeminiVoice(options: Options) {
         session.current.sendRealtimeInput({ audio: { data: btoa(raw), mimeType: "audio/pcm;rate=16000" } });
       };
       setState("listening");
-      if (!opts.callId) live.sendClientContent({ turns: [{ role: "user", parts: [{ text: `Begin with a short greeting and an opening question in ${({ en: "English", ar: "Arabic", fa: "Persian (Farsi)" } as Record<string, string>)[opts.lang] ?? "English"}. From then on, always answer in whatever language I speak in my latest message.` }] }], turnComplete: true });
+      if (!opts.callId) live.sendClientContent({ turns: [{ role: "user", parts: [{ text: `Begin with a short greeting and an opening question in ${voiceLanguageName(opts.lang)}. From then on, always answer in whatever language I speak in my latest message.` }] }], turnComplete: true });
     } catch (err) {
       if (run !== generation.current) return;
       const microphoneError = err instanceof DOMException && ["NotAllowedError", "NotFoundError"].includes(err.name);

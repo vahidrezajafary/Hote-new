@@ -13,5 +13,12 @@ export const apiMenuLocale = createServerFn({method:"GET"})
         if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
       }
     }
+    // Apply reviewed corrections only to the exact old translation, preserving later editor changes.
+    for (const dir of ["public/menu-locale-fixes", ".output/public/menu-locale-fixes"]) {
+      try {
+        const fixes=JSON.parse(await readFile(join(dir,data.lang+".json"),"utf8")) as Record<string,{before:string|null;after:string}>;
+        for(const [key,fix] of Object.entries(fixes))if((words[key]??null)===fix.before)words[key]=fix.after;
+      } catch(error) { if((error as NodeJS.ErrnoException).code!=="ENOENT")throw error; }
+    }
     return words;
   });

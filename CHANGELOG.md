@@ -1,3 +1,9 @@
+## 2026.11.30.5
+
+- Use the selected language in both assistant opening prompts for all 99 supported languages.
+- Correct 44 Urdu dictionary entries containing mixed scripts and two untranslated category labels; preserve later edited translations.
+- Audit production Urdu menu coverage and guest flow; original dish names still need linguistic review.
+
 ## 2026.11.30.4
 
 - Replace native number spinners with consistent touch-friendly minus/value/plus controls.
