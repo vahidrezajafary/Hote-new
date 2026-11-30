@@ -1,3 +1,8 @@
+## 2026.11.30.4
+
+- Replace native number spinners with consistent touch-friendly minus/value/plus controls.
+- Preserve native form validation, typed entry, limits, disabled states and decimal steps.
+
 ## 2026.11.30.3
 
 - Searchable guest nationality and passport/ID details in reservations.

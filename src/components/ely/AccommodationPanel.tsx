@@ -1,3 +1,4 @@
+import { Input } from "@/components/ui/input";
 import { countryName } from "@/lib/guest-nationality";
 import { GuestIdentityFields } from "./GuestIdentityFields";
 import {ManualAccess,ReceptionDesk} from './ReceptionDesk';
@@ -286,7 +287,8 @@ export function AccommodationPanel({ initialTab = "calendar" }: { initialTab?: s
   ) => (
     <label className="space-y-1.5 text-sm">
       <span className="block text-muted-foreground">{label}</span>
-      <input
+      <Input
+        aria-label={label}
         className={input}
         type={type}
         value={String(draft[key] ?? "")}

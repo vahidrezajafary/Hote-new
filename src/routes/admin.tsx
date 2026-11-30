@@ -1,3 +1,4 @@
+import { NumberInput } from "@/components/ui/number-input";
 import { apiDirtyRooms, apiCurrentOccupancy } from "@/lib/accommodation.functions";
 import {ReceptionAccessPanel} from "@/components/ely/ReceptionAccessPanel";
 import {AccommodationPanel} from "@/components/ely/AccommodationPanel";
@@ -307,9 +308,7 @@ function AlertsTab() {
           <div key={d.id} className={cn("admin-tile space-y-3 p-4", d.active === false && "admin-tile-off")}>
             <div className="flex min-w-0 items-center gap-3"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-primary/15 text-primary"><Icon className="h-5 w-5" /></span><span className="min-w-0 truncate font-semibold">{tl(d.name)}</span></div>
             <div className="flex items-center gap-2" dir="ltr">
-              <Button size="icon" variant="outline" aria-label={`- ${tl(d.name)}`} onClick={() => step(d.id, -10)}><Minus /></Button>
-              <input type="number" min={1} aria-label={`${t("alerts_tab")} ${tl(d.name)}`} value={v[d.id] ?? ""} onChange={(e) => setV({ ...v, [d.id]: e.target.value })} className={cn(field, "min-w-0 flex-1 text-center text-lg font-semibold tabular-nums")} />
-              <Button size="icon" variant="outline" aria-label={`+ ${tl(d.name)}`} onClick={() => step(d.id, 10)}><Plus /></Button>
+              <NumberInput min={1} aria-label={`${t("alerts_tab")} ${tl(d.name)}`} value={v[d.id] ?? ""} onChange={(e) => setV({ ...v, [d.id]: e.target.value })} className="w-full" />
             </div>
             <div className="text-center text-xs text-muted-foreground">{sec >= 60 ? adminTemplate(adminLang,"{0} {1} {2}",Math.floor(sec / 60),label("دقیقه", "دقيقة", "min"),sec % 60 ? `${sec % 60} ${t("seconds")}` : "") : `${sec} ${t("seconds")}`}</div>
           </div>

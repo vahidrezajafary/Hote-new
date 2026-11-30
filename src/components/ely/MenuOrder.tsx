@@ -1,3 +1,4 @@
+import { NumberInput } from "@/components/ui/number-input";
 import { DETAILS, type ItemDetails } from "@/lib/details";
 import { useNavigate } from "@tanstack/react-router";
 import { memo, useCallback, useEffect, useMemo, useState } from "react";
@@ -91,11 +92,7 @@ function Lightbox({ m, q, onSet, onClose }: { m: MenuItem; q: number; onSet: (id
         </div>
         <div className="shrink-0 border-t border-border/40 p-4 sm:px-6">
           <div className="flex flex-wrap items-center gap-3">
-            <div className="flex items-center gap-3 rounded-full bg-secondary/80 p-1.5">
-              <button aria-label={t("qty_down")} onClick={() => setN((x) => Math.max(1, x - 1))} disabled={n <= 1} className="grid h-11 w-11 place-items-center rounded-full hover:bg-muted active:scale-90 disabled:opacity-40"><Minus className="h-4 w-4" /></button>
-              <span className="w-8 text-center text-lg font-semibold tabular-nums">{n}</span>
-              <button aria-label={t("qty_up")} onClick={() => setN((x) => Math.min(20, x + 1))} className="grid h-11 w-11 place-items-center rounded-full bg-secondary ring-1 ring-primary/50 hover:bg-muted active:scale-90"><Plus className="h-4 w-4" /></button>
-            </div>
+            <NumberInput aria-label={t("quantity")} min={1} max={20} value={n} onChange={e=>setN(Math.max(1,Math.min(20,Number(e.target.value)||1)))} className="w-36 shrink-0"/>
             <button onClick={confirm} className="flex flex-1 items-center justify-between gap-3 rounded-full bg-gold px-6 py-3.5 font-semibold text-primary-foreground shadow-gold transition-transform hover:scale-[1.02] active:scale-[0.98]">
               <span className="flex items-center gap-2"><ShoppingBag className="h-5 w-5" />{q ? t("update_order") : t("add_to_order")}</span>
               <span>{money(m.price * n)}</span>

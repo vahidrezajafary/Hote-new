@@ -1,3 +1,4 @@
+import { NumberInput } from "@/components/ui/number-input";
 import { adminText, adminTemplate } from "@/lib/admin-text";
 import { useLang as useAdminLocale } from "@/lib/i18n";
 import { marketRules, moneyInputValue, parseMoneyInput } from "@/lib/market";
@@ -149,7 +150,7 @@ export function MenuEditor({ item, close }: { item: MenuItem; close: () => void 
     {row(t("short_desc"), draft.desc, (desc) => setDraft({ ...draft, desc }), true)}
     {row(t("full_desc"), draft.details.about, (about) => setDraft({ ...draft, details: { ...draft.details, about } }), true)}
     {row(t("contents"), draft.details.contents, (contents) => setDraft({ ...draft, details: { ...draft.details, contents } }), true)}
-    <div className="grid grid-cols-2 gap-3">{(["mins"] as const).map((key) => <label key={key} className="space-y-1 text-sm">{t("minutes")}<input className={field} type="number" min={0} max={100000} value={draft.details[key] ?? ""} onChange={(e) => setDraft({ ...draft, details: { ...draft.details, [key]: e.target.value === "" ? undefined : Number(e.target.value) } })} /></label>)}</div>
+    <div className="grid grid-cols-2 gap-3">{(["mins"] as const).map((key) => <label key={key} className="space-y-1 text-sm">{t("minutes")}<NumberInput className={field} type="number" min={0} max={100000} value={draft.details[key] ?? ""} onChange={(e) => setDraft({ ...draft, details: { ...draft.details, [key]: e.target.value === "" ? undefined : Number(e.target.value) } })} /></label>)}</div>
     <div className="sticky bottom-0 flex justify-end gap-2 border-t border-border bg-background py-3"><Button variant="outline" disabled={busy || uploading} onClick={close}>{t("cancel")}</Button><Button disabled={busy || uploading} onClick={() => void save()}>{busy && <Loader2 className="animate-spin" />}{t(busy ? "menu_saving" : "save")}</Button></div>
   </div>;
 }
