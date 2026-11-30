@@ -17,6 +17,7 @@ import { StoreProvider } from "../lib/store";
 import { AuthProvider } from "../lib/auth";
 import { InstallationGate } from "../components/ely/InstallationGate";
 import { Toaster } from "../components/ui/sonner";
+import { BrandFavicon } from "../components/ely/BrandFavicon";
 
 function NotFoundComponent() {
   return (
@@ -96,7 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
@@ -128,6 +129,7 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <LangProvider>
         <StoreProvider>
+          <BrandFavicon />
           <AuthProvider>
             <InstallationGate><Outlet /></InstallationGate>
             <Toaster position="top-center" />

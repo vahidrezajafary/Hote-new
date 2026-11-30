@@ -1,3 +1,8 @@
+## 2026.11.30.2
+
+- Browser tab icon follows the configured hotel logo, including logo replacement and route changes.
+- Removed inherited favicon.ico. Before settings load, use an independent E icon; without a logo, use the hotel initial.
+
 ## 2026.11.30.1
 
 - Guest menu categories use a horizontally scrollable photo rail with selected states and keyboard access.
