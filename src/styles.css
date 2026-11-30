@@ -503,3 +503,13 @@ input,button,select,textarea { font-family: inherit; }
  .guest-wait-reaction { animation:guest-wait-pass 4.8s both; }
  @keyframes guest-wait-pass { 0%{opacity:0;transform:translate(-85%,8px)} 14%,78%{opacity:1;transform:translate(-50%,0)} 100%{opacity:0;transform:translate(-15%,-5px)} }
 }
+
+/* Compact category rail: keep every category reachable without a native dropdown. */
+.guest-menu-navigation { min-width: 0; flex-wrap: wrap; }
+.guest-category-strip { display:flex; gap:.5rem; width:100%; min-width:0; overflow-x:auto; padding:.25rem .125rem .625rem; overscroll-behavior-x:contain; scrollbar-width:thin; scroll-padding-inline:.25rem; }
+.guest-category-chip { display:flex; flex:none; align-items:center; gap:.625rem; min-height:64px; padding:.5rem .875rem; border:1px solid var(--border); border-radius:1rem; background:var(--card); color:var(--foreground); font-weight:600; white-space:nowrap; }
+.guest-category-chip:hover { border-color:var(--primary); }
+.guest-category-chip.is-active { border-color:var(--primary); background:var(--primary); color:var(--primary-foreground); }
+.guest-category-chip:focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
+.guest-delivery-select { color-scheme:dark; }
+.guest-delivery-select option { background:#0b1220; color:#fff; }

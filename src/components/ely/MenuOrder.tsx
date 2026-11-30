@@ -202,10 +202,16 @@ function MenuOrderContent({ deptId, groups, pickup, timeLabel, timeType = "time"
           {query && <button onClick={() => setQuery("")} aria-label={t("assistant_clear_search")} className="absolute end-2 top-1 grid h-10 w-10 place-items-center"><X className="h-4 w-4" /></button>}
         </div>
         <div className="guest-menu-navigation">
-          <select aria-label={t("menu")} value={selected ?? ""} onChange={e => setCategory(e.target.value || null)} className="h-12 w-full rounded-xl border border-border bg-background px-4 text-sm font-semibold sm:max-w-sm">
-            <option value="">{t("all")} · {items.length}</option>
-            {categoryKeys.map(key => <option key={key} value={key}>{groupLabel(key)} · {items.filter(m => groupKey(m) === key).length}</option>)}
-          </select>
+          <div className="guest-category-strip" role="group" aria-label={t("menu")}>
+            <button type="button" aria-pressed={!selected} onClick={()=>setCategory(null)} className={cn("guest-category-chip",!selected&&"is-active")}><LayoutGrid className="h-8 w-8 shrink-0"/><span>{t("all")}</span></button>
+            {categoryKeys.map(key => {
+              const photo=items.find(m=>groupKey(m)===key && m.image)?.image;
+              return <button type="button" key={key} aria-pressed={selected===key} className={cn("guest-category-chip",selected===key&&"is-active")} onClick={e=>{setCategory(key);e.currentTarget.scrollIntoView({block:"nearest",inline:"nearest"});}}>
+                {photo?<img src={photo} alt="" loading="lazy" decoding="async" className="h-11 w-11 shrink-0 rounded-full object-cover"/>:<ShoppingBag className="h-8 w-8 shrink-0"/>}
+                <span>{groupLabel(key)}</span>
+              </button>;
+            })}
+          </div>
           <span className="text-sm text-muted-foreground">{selected ? groupLabel(selected) : t("all")} · {new Intl.NumberFormat(lang).format(visible.length)}</span>
         </div>
       </div>}
@@ -248,7 +254,7 @@ function MenuOrderContent({ deptId, groups, pickup, timeLabel, timeType = "time"
               </div>
             ); })}
           </div>
-          {food && <label className="mt-4 block">{t("delivery_location")} <select className="rounded-lg border p-2" value={delivery} onChange={e=>setDelivery(e.target.value)}>{(["room","lobby","pool","restaurant","other"] as const).map(k=><option key={k} value={k}>{t(`delivery_${k}`)}</option>)}</select></label>}
+          {food && <label className="mt-4 block">{t("delivery_location")} <select className="guest-delivery-select rounded-lg border border-input bg-background p-2 text-foreground" value={delivery} onChange={e=>setDelivery(e.target.value)}>{(["room","lobby","pool","restaurant","other"] as const).map(k=><option key={k} value={k} style={{backgroundColor:"#0b1220",color:"#ffffff"}}>{t(`delivery_${k}`)}</option>)}</select></label>}
           {food && delivery==="other" && <label>{t("delivery_room_number")} <input value={otherRoom} maxLength={30} onChange={e=>setOtherRoom(e.target.value)}/></label>}
           {pickup && <label className="mt-4 block text-sm text-muted-foreground">{timeLabel ?? t("pickup_time")}<input type={timeType} value={time} onChange={(e) => setTime(e.target.value)} className="mt-1 h-11 w-full rounded-xl border border-input bg-background/60 px-3 text-foreground" /></label>}
           <textarea aria-label={t("note_ph")} value={note} onChange={(e) => setNote(e.target.value)} placeholder={t("note_ph")} rows={2} className="mt-4 w-full rounded-xl border border-input bg-background/60 p-3 text-sm outline-none focus:border-primary" />

@@ -1,3 +1,8 @@
+## 2026.11.30.1
+
+- Guest menu categories use a horizontally scrollable photo rail with selected states and keyboard access.
+- Delivery location options have explicit readable text/background colors in native dropdowns. All five locations remain selectable.
+
 ## 2026.11.29.2
 
 - Completed stay charges use actual recorded check-in/out dates in the hotel time zone, including early and late departure. Same-day stays have zero overnight nights.
