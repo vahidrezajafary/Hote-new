@@ -16,6 +16,7 @@ import { Route as GuestRouteImport } from './routes/guest'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as StaffRouteImport } from './routes/staff'
 import { Route as SuperAdminRouteImport } from './routes/super-admin'
+import { Route as ApiBackupRouteImport } from './routes/api/backup'
 import { Route as GuestIndexRouteImport } from './routes/guest.index'
 import { Route as GuestCafeRouteImport } from './routes/guest.cafe'
 import { Route as GuestHallsRouteImport } from './routes/guest.halls'
@@ -62,6 +63,11 @@ const StaffRoute = StaffRouteImport.update({
 const SuperAdminRoute = SuperAdminRouteImport.update({
   id: '/super-admin',
   path: '/super-admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiBackupRoute = ApiBackupRouteImport.update({
+  id: '/api/backup',
+  path: '/api/backup',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GuestIndexRoute = GuestIndexRouteImport.update({
@@ -133,6 +139,7 @@ export interface FileRoutesByFullPath {
   '/login': typeof LoginRoute
   '/staff': typeof StaffRoute
   '/super-admin': typeof SuperAdminRoute
+  '/api/backup': typeof ApiBackupRoute
   '/guest/cafe': typeof GuestCafeRoute
   '/guest/halls': typeof GuestHallsRoute
   '/guest/laundry': typeof GuestLaundryRoute
@@ -153,6 +160,7 @@ export interface FileRoutesByTo {
   '/login': typeof LoginRoute
   '/staff': typeof StaffRoute
   '/super-admin': typeof SuperAdminRoute
+  '/api/backup': typeof ApiBackupRoute
   '/guest/cafe': typeof GuestCafeRoute
   '/guest/halls': typeof GuestHallsRoute
   '/guest/laundry': typeof GuestLaundryRoute
@@ -175,6 +183,7 @@ export interface FileRoutesById {
   '/login': typeof LoginRoute
   '/staff': typeof StaffRoute
   '/super-admin': typeof SuperAdminRoute
+  '/api/backup': typeof ApiBackupRoute
   '/guest/cafe': typeof GuestCafeRoute
   '/guest/halls': typeof GuestHallsRoute
   '/guest/laundry': typeof GuestLaundryRoute
@@ -198,6 +207,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/staff'
     | '/super-admin'
+    | '/api/backup'
     | '/guest/cafe'
     | '/guest/halls'
     | '/guest/laundry'
@@ -218,6 +228,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/staff'
     | '/super-admin'
+    | '/api/backup'
     | '/guest/cafe'
     | '/guest/halls'
     | '/guest/laundry'
@@ -239,6 +250,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/staff'
     | '/super-admin'
+    | '/api/backup'
     | '/guest/cafe'
     | '/guest/halls'
     | '/guest/laundry'
@@ -261,6 +273,7 @@ export interface RootRouteChildren {
   LoginRoute: typeof LoginRoute
   StaffRoute: typeof StaffRoute
   SuperAdminRoute: typeof SuperAdminRoute
+  ApiBackupRoute: typeof ApiBackupRoute
   ApiPublicAuthConfigRoute: typeof ApiPublicAuthConfigRoute
   ApiPublicPrintAgentRoute: typeof ApiPublicPrintAgentRoute
 }
@@ -314,6 +327,13 @@ declare module '@tanstack/react-router' {
       path: '/super-admin'
       fullPath: '/super-admin'
       preLoaderRoute: typeof SuperAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/backup': {
+      id: '/api/backup'
+      path: '/api/backup'
+      fullPath: '/api/backup'
+      preLoaderRoute: typeof ApiBackupRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guest/': {
@@ -439,6 +459,7 @@ const rootRouteChildren: RootRouteChildren = {
   LoginRoute: LoginRoute,
   StaffRoute: StaffRoute,
   SuperAdminRoute: SuperAdminRoute,
+  ApiBackupRoute: ApiBackupRoute,
   ApiPublicAuthConfigRoute: ApiPublicAuthConfigRoute,
   ApiPublicPrintAgentRoute: ApiPublicPrintAgentRoute,
 }

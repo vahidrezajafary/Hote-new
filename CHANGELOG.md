@@ -1,3 +1,8 @@
+# 2026.12.01.1
+
+- Installer-only backup download/upload and same-installation restore panel, private Unix-socket worker, signed ZIP validation, isolated database restore checks and pre-restore safety snapshot.
+- Restore retains rollback data and requires printer re-pairing to prevent old print jobs replaying.
+
 ## 2026.11.30.5
 
 - Use the selected language in both assistant opening prompts for all 99 supported languages.

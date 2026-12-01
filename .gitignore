@@ -37,3 +37,6 @@ deploy/import/
 *.njsproj
 *.sln
 *.sw?
+
+__pycache__/
+*.pyc

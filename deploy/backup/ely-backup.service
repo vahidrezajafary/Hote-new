@@ -1,0 +1,14 @@
+[Unit]
+Description=ELY private backup and restore worker
+After=docker.service
+Requires=docker.service
+[Service]
+Type=simple
+EnvironmentFile=/opt/ely/instances/main/runtime.env
+ExecStart=/usr/bin/python3 /opt/ely/backup/service.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=1800
+UMask=0077
+[Install]
+WantedBy=multi-user.target

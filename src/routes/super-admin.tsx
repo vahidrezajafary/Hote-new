@@ -30,6 +30,7 @@ const CurrencyRates = lazy(() => import("@/components/ely/CurrencyRates").then(m
 const PrintersTab = lazy(() => import("@/components/ely/PrintersTab").then(m => ({ default: m.PrintersTab })));
 const DeploymentTab = lazy(() => import("@/components/ely/DeploymentTab").then(m => ({ default: m.DeploymentTab })));
 const HomeSlidesTab = lazy(() => import("@/components/ely/HomeSlidesTab").then(m => ({ default: m.HomeSlidesTab })));
+const BackupPanel = lazy(() => import("@/components/ely/BackupPanel").then(m => ({ default: m.BackupPanel })));
 export const Route = createFileRoute("/super-admin")({ component: Installation });
 type Review = Awaited<ReturnType<typeof apiSetupLoad>>;
 const hints = [
@@ -64,6 +65,7 @@ function Installation() {
   useEffect(() => {
     if (ready && me && lang !== "fa") setLang("fa");
   }, [ready, me?.id, lang, setLang]);
+  const [backupOpen, setBackupOpen] = useState(false);
   const [review, setReview] = useState<Review | null>(null),
     [state, setState] = useState<SetupState>(EMPTY_SETUP);
   const [step, setStep] = useState(0),
@@ -210,6 +212,7 @@ function Installation() {
           </div>
           <div className="flex items-center gap-4 text-sm">
             <span>{rules.country === "IR" ? "ایران · تومان" : "ترکیه · لیر"}</span>
+            <Button variant="outline" onClick={()=>setBackupOpen(v=>!v)}>{backupOpen ? "بازگشت به راه‌اندازی" : "بکاپ و بازیابی"}</Button>
             <Link to="/admin" className="underline underline-offset-4">
               پنل مجموعه
             </Link>
@@ -217,6 +220,7 @@ function Installation() {
         </div>
       </header>
       <main className="mx-auto max-w-[1440px] p-4 sm:p-6">
+        {backupOpen && <Suspense fallback={<p>در حال بارگذاری…</p>}><BackupPanel /></Suspense>}
         {review?.activatedAt && <p role="status" className="mb-5 rounded-xl border border-primary/30 bg-primary/10 p-4 text-sm text-primary">برنامه فعال است و مهمان و کارکنان به آن دسترسی دارند. ویرایش تنظیمات، برنامه را دوباره نمی‌بندد.</p>}
         {error && (
           <div
@@ -232,7 +236,7 @@ function Installation() {
           </div>
         )}
         {!review && !error && <p>در حال دریافت وضعیت نصب…</p>}
-        {review && (
+        {review && !backupOpen && (
           <div className="grid items-start gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
             <aside className="space-y-4 lg:sticky lg:top-5">
               <nav aria-label="مراحل راه‌اندازی" className="grid grid-cols-2 gap-2 lg:grid-cols-1">
