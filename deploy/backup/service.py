@@ -25,7 +25,10 @@ def writers():
  return [n for n in names if n.startswith(PREFIX+'-') and n not in [PREFIX+'-db-1',PREFIX+'-gateway-1']]
 def stop():
  names=writers()
- if names:docker('stop','-t','20',*names)
+ if names:
+  try:docker('stop','-t','20',*names)
+  except:
+   docker('start',*names);raise
  return names
 def start(names):
  if names:docker('start',*names)

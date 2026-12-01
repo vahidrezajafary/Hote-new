@@ -26,4 +26,9 @@ class ArchiveTests(unittest.TestCase):
   with zipfile.ZipFile(p,'a') as z:
    i=zipfile.ZipInfo('link');i.external_attr=0o120777<<16;z.writestr(i,'/etc/passwd')
   with self.assertRaisesRegex(ValueError,'unsafe_archive'):m.validate(p,self.root/'out')
+class RecoveryTests(unittest.TestCase):
+ def test_partial_stop_restarts_writers(self):
+  with patch.object(m,'writers',return_value=['ely_main-app-1']),patch.object(m,'docker',side_effect=[RuntimeError('stop failed'),None]) as d:
+   with self.assertRaises(RuntimeError):m.stop()
+   self.assertEqual(d.call_args_list[1].args,('start','ely_main-app-1'))
 if __name__=='__main__':unittest.main()
